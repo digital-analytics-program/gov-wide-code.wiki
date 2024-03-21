@@ -1,1 +1,0 @@
-The DAP team wants to ensure users are are able to smoothly migrate from Universal Analytics to Google Analytics 4 (GA4). We will use this wiki as a space to provide resources, trainings and instructions. 
