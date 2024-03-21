@@ -4,10 +4,10 @@ This page provides instructions for two options to export data from your Univers
 
 1. Open the Universal Analytics standard report you need and customize it accordingly. 
 * Example: I need to export my referral reports from Jan 2022 - March 2024 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/24ae6693-fcac-4b9d-8b06-b7fbf3e5b477)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/bae91db8-1d16-4030-821e-c7c8ce8ce585)
 
 2. Click EXPORT in the upper right corner and select your preferred file extension (.pdf, .xlsv, .csv)
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8205d474-27b5-4cef-ac98-2ba2a32a4f9d)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/dabed25a-54b2-4784-a572-a2747647e4c5)
 
 # **Option B:**  Google Sheets Add-on
 
