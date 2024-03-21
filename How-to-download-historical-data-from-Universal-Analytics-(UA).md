@@ -9,7 +9,7 @@ This page provides instructions for two options to export data from your Univers
 2. Click EXPORT in the upper right corner and select your preferred file extension (.pdf, .xlsv, .csv)
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8205d474-27b5-4cef-ac98-2ba2a32a4f9d)
 
-# **Option 2:**  Google Sheets Add-on
+# **Option B:**  Google Sheets Add-on
 
 1. Another option is Install the [Google Sheets add-on for Analytics](https://workspace.google.com/marketplace/app/google_analytics/477988381226)
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/bf81eafa-c123-40e6-a48b-b8b90ee67b65)
