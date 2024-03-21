@@ -1,4 +1,4 @@
-This page provides instructions for two options to export data from your DAP Gov-wide Universal Analytics property.
+This page provides instructions for two options to export and download data from the DAP GA360 Gov-wide Universal Analytics property.
 
 # Option A: ​​Export Your Data Manually (Note: this option has a limitation of 5000 rows)
 
