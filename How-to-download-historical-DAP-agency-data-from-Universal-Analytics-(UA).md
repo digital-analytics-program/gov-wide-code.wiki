@@ -2,7 +2,7 @@ This page provides instructions for two options to export data from your DAP Gov
 
 # Option A: ​​Export Your Data Manually (Note: this option has a limitation of 5000 rows)
 
-1. Open the Universal Analytics standard report you need and customize it accordingly. 
+1. Open the DAP Universal Analytics standard report of interest in your agency profile and customize it accordingly. 
 * Example: I need to export my referral reports from Jan 2022 - March 2024 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/bae91db8-1d16-4030-821e-c7c8ce8ce585)
 
