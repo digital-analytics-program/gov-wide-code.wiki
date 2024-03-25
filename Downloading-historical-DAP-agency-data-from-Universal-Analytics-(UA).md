@@ -7,7 +7,8 @@ This page provides instructions for two options to export and download data from
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/bae91db8-1d16-4030-821e-c7c8ce8ce585)
 
 2. Click EXPORT in the upper right corner and select your preferred file extension (.pdf, .xlsv, .csv)
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/dabed25a-54b2-4784-a572-a2747647e4c5)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/4daa23f4-3ca3-4dcf-b48b-b50a99e2db16)
+
 
 # **Option B:**  Google Sheets Add-on
 
