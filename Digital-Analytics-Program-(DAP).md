@@ -1,1 +1,1 @@
- The Digital Analytics Program (DAP) team wants to ensure users are are able to smoothly migrate from Universal Analytics to Google Analytics 4 (GA4). We will use this wiki as a space to provide specific technical instructions. 
+The Digital Analytics Program (DAP) team wants to ensure users are able to migrate from Universal Analytics to Google Analytics 4 (GA4) as smoothly as possible. We will use this wiki as a space to provide specific technical instructions. 
