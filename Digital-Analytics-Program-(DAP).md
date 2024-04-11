@@ -3,5 +3,5 @@ The Digital Analytics Program (DAP) team wants to ensure users are able to migra
 ### DAP GA4 Training Documentation:
 
 1. [How to access DAP and find your agency data in GA4](https://github.com/digital-analytics-program/gov-wide-code/blob/master/documentation/DAP_Video1_GA4.pdf) (pdf)
-2. How to find information on user devices, regions, and languages
+2. [How to find information on user devices, regions, and languages](https://github.com/digital-analytics-program/gov-wide-code/blob/master/documentation/DAP_GA4_Video2.pdf) (pdf)
 3. How to find information on traffic, engagement, and downloads
