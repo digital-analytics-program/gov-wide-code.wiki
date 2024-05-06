@@ -117,8 +117,7 @@ below.
 If the website is also part of a sub-agency, the sub-agency value should be specified as
 follows:
 
-**Scenario A (Optional)**: The agency is implementing the PUA tracker, PGA4 tracker, and a
-visitor cookie expiration of 6 months.
+**Scenario A (Optional)**: The agency is implementing the PUA tracker, PGA4 tracker, and a visitor cookie expiration of 6 months.
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8cc2561f-77f4-4d11-895e-6760aac30e98)
 
 **Scenario B (Optional)**: The agency is implementing additional Custom Search Parameters(sp), Download Extensions (exts), and Demographics.
