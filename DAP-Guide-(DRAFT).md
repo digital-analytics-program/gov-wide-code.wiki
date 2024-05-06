@@ -32,7 +32,7 @@ including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov,etc.) and on-
 3) Insert the Federated Analytics Script Block in the <head> of all pages on your site. The best location for the script block is directly before the closing </head> tag. The script block must be inserted in a way that it appears on every page across the entire site,
 including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov, etc.) and on-site search sub-domains (e.g.: find.ed.gov, searchjustice.usdoj.gov,search.nasa.gov)
 
-**Note: **To load the DAP code asynchronously add the “async” attribute to the Federated Script block, like this:
+**Note:** To load the DAP code asynchronously add the “async” attribute to the Federated Script block, like this:
 
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/d4d938f6-7904-4c27-93fa-1aad01f04cee)
