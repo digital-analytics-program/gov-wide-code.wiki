@@ -95,3 +95,50 @@ Summary & Reference” guide.
 Note that at this stage, the DAP code will not start to send data to Google Analytics until you **publish** your GTM container. Here is an example of what your GTM tag may look like:
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/46cebd1b-1837-4c88-95b8-7fbc11c8e48f)
+
+## DAP Script Implementation Examples/Scenarios
+Agencies must use the basic DAP script block implementation at a minimum and can add additional customization as part of the script block as needed. Several examples of customizations are provided in this section (Scenarios A and B) to demonstrate the use of
+other custom parameters.
+
+See the Query String Parameters & Default Values Reference at the bottom of this Quick Guide for the complete list of allowed customization parameters. For a more in-depth understanding of how these customizations relate to available DAP code features, read the “DAP Code Capabilities Summary & Reference” guide.
+
+_**Default Scenario: Basic DAP script block implementation (minimum requirement).**_
+
+* All sites’ script blocks will have these attributes: id="_fed_an_ua_tag"
+language="text/javascript"
+* All script blocks require an src, which will be either the central host URL
+(shown below) or the local file path, to be specified.
+* All script blocks must specify their agency’s standard abbreviation as shown
+below.
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/09dede98-b979-48d3-8f47-b88d666f5e9b)
+
+If the website is also part of a sub-agency, the sub-agency value should be specified as
+follows:
+
+**Scenario A (Optional)**: The agency is implementing the PUA tracker, PGA4 tracker, and a
+visitor cookie expiration of 6 months.
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8cc2561f-77f4-4d11-895e-6760aac30e98)
+
+**Scenario B (Optional)**: The agency is implementing additional Custom Search Parameters(sp), Download Extensions (exts), and Demographics.
+
+**Example 1**: Adding a single custom search parameter and a single custom download extension.
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ec80f7ed-602d-4187-882c-1e8b4f2ef1f0)
+
+**Example 2**: Adding multiple custom search parameters and multiple download extensions.
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/c210a93a-fe02-4204-944c-74002b0daefb)
+
+_**Scenario C (Optional): The agency is implementing the PUA tracker, PGA4 tracker, site topic, and site platform.**_
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/20c94d52-52b0-4a45-b0e9-dfb1914330cd)
+
+**Note**
+
+1. The code is **not** case sensitive, e.g. Agency, agenCY, agency or agencY will all work properly.
+2. The order of the querystring parameters does not matter, e.g. the sp parameter can come before exts and agency.
+
+## Dynamically Inject DAP Library
+You can use this alternate format of the DAP script tag when you want to dynamically build and inject the JavaScript library. A good example of this; if you want to include the YouTube tracking parameter (yt=true) on pages that match a specific condition. Here is an example:
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/4bfefa8b-88bc-4260-a9c4-b28724255c63)
+
+# Query String Parameters & Default Values Reference
+
