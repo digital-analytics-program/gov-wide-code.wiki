@@ -139,6 +139,7 @@ _**Scenario C (Optional): The agency is implementing the PUA tracker, PGA4 track
 
 ## Dynamically Inject DAP Library
 You can use this alternate format of the DAP script tag when you want to dynamically build and inject the JavaScript library. A good example of this; if you want to include the YouTube tracking parameter (yt=true) on pages that match a specific condition. Here is an example:
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/4bfefa8b-88bc-4260-a9c4-b28724255c63)
 
 # Query String Parameters & Default Values Reference
