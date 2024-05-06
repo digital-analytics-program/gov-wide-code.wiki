@@ -57,6 +57,7 @@ such as custurl=true, custitle=true **AND** set a variable containing the desire
 * **The custom_dap_data must be added before the DAP code script tag**
 
 **Example:**
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/d8f082ed-baa4-43fa-a745-67e67acf4721)
 
 # Google Tag Manager
