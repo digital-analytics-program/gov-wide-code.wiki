@@ -45,4 +45,7 @@
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/1c50ef38-3e65-46ef-98c1-66593813baa2)
 
 
-
+## Trainning Vidoes
+* [How to access DAP and find your agency data](https://www.youtube.com/watch?v=tjvQlkVBCqQ&list=PLd9b-GuOJ3nEz1NYl66orgVZIu17laKba&index=2)
+* [How to find info on traffic, engagement, and downloads](https://www.youtube.com/watch?v=Wj3h_-ThPgA&list=PLd9b-GuOJ3nEz1NYl66orgVZIu17laKba&index=1)
+* [How to find info on user devices, regions, & languages](https://www.youtube.com/watch?v=pCW4jmTyKpU&list=PLd9b-GuOJ3nEz1NYl66orgVZIu17laKba&index=3)
