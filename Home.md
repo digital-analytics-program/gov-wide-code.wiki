@@ -15,6 +15,8 @@
 
 ## Requesting Access to DAP
 * Any federal employee or contractor who works for a participating agency may request access to DAP
+
 * Email dap@gsa.gov to request access to DAP
+
 * Your agency point of contact must approve access before the DAP team grants it.
 
