@@ -145,7 +145,7 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 # Query String Parameters & Default Values Reference
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | --- | --- |--- |--- |--- |
-| agency | String | unspecified:domain.com| Agency Custom dimension value | Agency CD show up as "unspecified:domain.co m" in the reporting interface |
+| agency | String | unspecified:domain.com | Agency Custom dimension value | Agency CD show up as "unspecified:domain.co m" in the reporting interface |
 | subagency | String | unspecified:domain.com domain.com | Sub Agency custom dimension value | Sub-agency CD show up as "unspecified:domain.co m – domain.com" in the reporting interface |
 | sitetopic | String unspecified:domain.com | Site Topic custom dimension value | "unspecified:domain.co m" in the reporting interface|
 | siteplatform | String | unspecified: domain.com | Site Platform custom |dimension value "unspecified:domain.co m" in the reporting interface |
