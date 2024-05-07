@@ -159,7 +159,15 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | Query String Parameter | String | Default Value | Description | Default Behavior |
 | autotracker | boolean | true | Enable/Disable | AutoTracker Downloads and outbound links are automatically tracked. |
 | parallelcd | boolean | false | Send Custom Dimensions – Parallel Tracker (true/false)| The following 3 Custom Dimensions will be sent to the Parallel Tracker account. |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| palagencydim | number (custom dimension slot number) | 1 | Agency Custom Dimension Slot # (Parallel Tracker) | 1 | 
+| palsubagencydim | number (custom dimension slot number) | 2 | Sub Agency Custom Dimension Slot # (Parallel Tracker) | 2 |
+| palversiondim | number (custom dimension slot number) | 3 | Code Version Custom (Parallel Tracker) Dimension Slot # | 3 |
+| paltopicdim | number (custom dimension slot number) | 4 | Site Topic Custom (Parallel Tracker) Dimension Slot # | 4 |
+| palplatformdim | number | (custom dimension slot number) | 5 | Site Platform Custom (Parallel Tracker) Dimension Slot # | 5 |
+| palscriptsrcdim | number (custom dimension slot number) | 6 | Script Source Slot # (Parallel Tracker) | 6 |
+| palurlprotocoldim | number (custom dimension slot number) | 7 | URL Protocol Slot # (Parallel Tracker) | 7 |
+| palinteractiontypedim | number (custom dimension slot number) | 8 | Interaction Type Slot # (Parallel Tracker) | 8 |
+| cto | Integer (of months) | 24 | Ga cookie expiration in months | GA cookie expires from user's system after 2 of not being updated. **Note:** For Chrome it shouldn’t be more than 400 days ~ 13 months. |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
