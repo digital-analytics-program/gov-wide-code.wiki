@@ -145,6 +145,7 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 # Query String Parameters & Default Values Reference
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | --- | --- |--- |--- |--- |
+| agency | String | unspecified:domain.com| Agency Custom dimension value | Agency CD show up as "unspecified:domain.co m" in the reporting interface |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
@@ -157,5 +158,11 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
