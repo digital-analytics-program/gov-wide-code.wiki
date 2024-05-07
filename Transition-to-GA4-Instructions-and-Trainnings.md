@@ -1,6 +1,8 @@
+# Downloading historical DAP agency data from Universal Analytics (UA)
+
 This page provides instructions for two options to export and download data from the DAP GA360 Gov-wide Universal Analytics property.
 
-# Option A: ​​Export Your Data Manually (Note: this option has a limitation of 5000 rows)
+## Option A: ​​Export Your Data Manually (Note: this option has a limitation of 5000 rows)
 
 1. Open the DAP Universal Analytics standard report of interest in your agency profile and customize it accordingly. 
 * Example: I need to export my referral reports from Jan 2022 - March 2024 
@@ -10,7 +12,7 @@ This page provides instructions for two options to export and download data from
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/4daa23f4-3ca3-4dcf-b48b-b50a99e2db16)
 
 
-# **Option B:**  Google Sheets Add-on
+## **Option B:**  Google Sheets Add-on
 
 1. Another option is Install the [Google Sheets add-on for Analytics](https://workspace.google.com/marketplace/app/google_analytics/477988381226)
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/bf81eafa-c123-40e6-a48b-b8b90ee67b65)
