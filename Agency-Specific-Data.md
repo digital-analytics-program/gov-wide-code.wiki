@@ -1,5 +1,7 @@
 # How to Find Your Agency's Data
 
+Please watch this [YouTube video](https://www.youtube.com/watch?v=tjvQlkVBCqQ&list=PLd9b-GuOJ3nEz1NYl66orgVZIu17laKba&index=3) to get trained on creating custom reports and finding your agency's data!
+
 ## Agency metrics report
 * Views, sessions, uses, and other metrics **_by agency and sub-agency_**
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/2f9ee5ad-5255-4f9f-99d0-a2842d26597b)
