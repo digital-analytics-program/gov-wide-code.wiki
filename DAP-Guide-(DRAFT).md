@@ -150,7 +150,7 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | sitetopic | String | unspecified:domain.com | Site Topic custom dimension value | "unspecified:domain.co m" in the reporting interface|
 | siteplatform | String | unspecified: domain.com | Site Platform custom | dimension value "unspecified:domain.co m" in the reporting interface |
 | sp | Comma separated string |  | Additional search parameter | By default, these search parameters are automatically tracked: q, query, nasaInclude, k,querytext, keys, qt, search_input, search, globalSearch, goog, s, gsearch, search_keywords, SearchableText, sp_q, qs, psnetsearch, vlocate, lookup, search_api_views_fulltext, keywords,request,_3_keywords,searchString |
-| exts | Comma separated string | | Additional download extensions | By default, these file extensions will be included as downloads "doc|docx|xls|xlsx|xlsm|ppt|pptx|exe|zip|pdf|js|txt|csv|dxf|dwgd|rfa|rvt|dwfx|dwg|wmv|jpg|msi|7z|gz|tgz|wma|mov|avi|mp3|mp4|csv|mobi|epub|swf|rar" |
+| exts | Comma separated string |  | Additional download extensions | By default, these file extensions will be included as downloads "doc, docx, xls, xlsx, xlsm, ppt, pptx, exe, zip, pdf, js, txt, csv, dxf, dwgd, rf, rvt, dwfx, dwg, wmv, jpg, msi, 7z, gz, tgz, wma, mov, avi, mp3, mp4, csv, mobi, epub, swf, rar |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
