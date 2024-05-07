@@ -144,3 +144,7 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 
 # Query String Parameters & Default Values Reference
 
+| First Header  | Second Header || First Header  | Second Header || First Header  |
+| ------------- | ------------- || ------------- | ------------- || ------------- | 
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
