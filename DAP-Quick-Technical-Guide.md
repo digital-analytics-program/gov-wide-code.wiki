@@ -72,7 +72,7 @@ access an existing account).
 3. Add the container snippet to your site after the opening <body> tag.
 4. Remove any existing legacy Google Analytics code.
 
-See [See this link from Google](https://support.google.com/tagmanager/answer/14842164?hl=en&visit_id=638506209229939976-1880892495&rd=2&ref_topic=14841964) on creating a new Google Tag Manager container if you need further assistance.
+See [_this link from Google_](https://support.google.com/tagmanager/answer/14842164?hl=en&visit_id=638506209229939976-1880892495&rd=2&ref_topic=14841964) on creating a new Google Tag Manager container if you need further assistance.
 
 Here is an example of what your Google Tag Manager code may look like. **Do not use this example; use the code that you receive from the Google Tag Manager website for your account.**
 
@@ -82,10 +82,9 @@ Here is an example of what your Google Tag Manager code may look like. **Do not 
 
 These steps outline the placement of DAP code within a Google Tag Manager container.
 
-1. Click **New Tag **from the Container screen.
+1. Click **New Tag** from the Container screen.
 2. Select **“Custom HTML Tag”** as the tag type.
-3. Give the tag a name, like **“DAP 6.9 Google Analytics Code” **so that you can
-easily find it later if needed.
+3. Give the tag a name, like **“DAP 6.9 Google Analytics Code”** so that you can easily find it later if needed.
 4. Copy and paste the DAP code snippet into the textbox. Note that you may
 want to make some customizations based on the “DAP Script Implementation
 Examples/Scenarios” shown below, as well as the “DAP Code Capabilities
@@ -93,7 +92,9 @@ Summary & Reference” guide.
 5. Choose fire on **“All Pages”** as the triggering rule.
 6. Click **“Create Tag”** to save.
 
-Note that at this stage, the DAP code will not start to send data to Google Analytics until you **publish** your GTM container. Here is an example of what your GTM tag may look like:
+Note that at this stage, the DAP code will not start to send data to Google Analytics until you **publish** your GTM container. 
+
+Here is an example of what your GTM tag may look like:
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/46cebd1b-1837-4c88-95b8-7fbc11c8e48f)
 
