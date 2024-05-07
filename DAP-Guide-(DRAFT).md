@@ -153,8 +153,12 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | exts | Comma separated string |  | Additional download extensions | By default, these file extensions will be included as downloads "doc, docx, xls, xlsx, xlsm, ppt, pptx, exe, zip, pdf, js, txt, csv, dxf, dwgd, rf, rvt, dwfx, dwg, wmv, jpg, msi, 7z, gz, tgz, wma, mov, avi, mp3, mp4, csv, mobi, epub, swf, rar |
 | yt | boolean | false | Enable/Disable YouTube Tracker | YouTube videos will not be tracked. |
 | sdor | String | auto | If “auto” cookie will be set as subdomain.domain.com. If set to custom value i.e.'sub.domain.com or site.com', all sub-domains of the current domain will be linked and links between these portals will be considered internal links. | Sub-domains on the same domain will be treated as separate sites. |
+| pua | Tracking ID | | Parallel UA Trackers | No additional properties are tracked. |
+| pga4 | Measurement ID | | Parallel GA4 Trackers | No additional properties are tracked. |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
+| autotracker | boolean | true | Enable/Disable | AutoTracker Downloads and outbound links are automatically tracked. |
+| parallelcd | boolean | false | Send Custom Dimensions – Parallel Tracker (true/false)| The following 3 Custom Dimensions will be sent to the Parallel Tracker account. |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
