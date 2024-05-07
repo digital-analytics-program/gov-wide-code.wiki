@@ -1,7 +1,6 @@
 # Digital Analytics Program (DAP)
 
-![dap-logo](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b62576f3-2ee9-42b9-a7df-1809f5c88d0a)
-![analytics-usa-gov-logo](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/65f7291c-854e-44c5-934a-964905cda729)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/47deeff4-831d-4369-b306-7851eba9f2c5)
 
 ## What is DAP
 
