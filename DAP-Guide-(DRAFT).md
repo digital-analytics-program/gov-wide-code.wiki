@@ -152,7 +152,7 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | sp | Comma separated string |  | Additional search parameter | By default, these search parameters are automatically tracked: q, query, nasaInclude, k,querytext, keys, qt, search_input, search, globalSearch, goog, s, gsearch, search_keywords, SearchableText, sp_q, qs, psnetsearch, vlocate, lookup, search_api_views_fulltext, keywords,request,_3_keywords,searchString |
 | exts | Comma separated string |  | Additional download extensions | By default, these file extensions will be included as downloads "doc, docx, xls, xlsx, xlsm, ppt, pptx, exe, zip, pdf, js, txt, csv, dxf, dwgd, rf, rvt, dwfx, dwg, wmv, jpg, msi, 7z, gz, tgz, wma, mov, avi, mp3, mp4, csv, mobi, epub, swf, rar |
 | yt | boolean | false | Enable/Disable YouTube Tracker | YouTube videos will not be tracked. |
-| sdor | String | auto | If “auto” cookie will be set as subdomain.domain.com. If set to custom value <i.e. sub.domain.com or site.com>, all
+| sdor | String | auto | If “auto” cookie will be set as subdomain.domain.com. If set to custom value i.e. 'sub.domain.com or site.com', all
 sub-domains of the current domain will be linked and links between these portals will be considered internal links. | Sub-domains on the same domain will be treated as separate sites. |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
