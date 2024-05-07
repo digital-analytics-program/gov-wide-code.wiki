@@ -1,1 +1,20 @@
-Welcome to the gov-wide-code wiki!
+# Digital Analytics Program (DAP)
+
+![dap-logo](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b62576f3-2ee9-42b9-a7df-1809f5c88d0a)
+![analytics-usa-gov-logo](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/65f7291c-854e-44c5-934a-964905cda729)
+
+## What is DAP
+
+* GSA provides DAP as a no-cost, shared service for federal agencies. DAP is a comprehensive, easy-to-use web analytics tool for public facing websites and digital services.
+
+* Since 2012, DAP has provided agencies with access to Google Analytics. It is a scalable solution for measuring a broad range of .gov and .mil websites across the federal government. 
+
+* Use DAP to better understand user behavior and improve your websites and digital services
+
+* Agencies are required to participate in GSA's government-wide Digital Analytics Program (DAP). Participation in DAP does not preclude agencies from using other web analytics services. _- Office of Management and Budget in M-23-22, Delivering a Digital-First Public Experience_
+
+## Requesting Access to DAP
+* Any federal employee or contractor who works for a participating agency may request access to DAP
+* Email dap@gsa.gov to request access to DAP
+* Your agency point of contact must approve access before the DAP team grants it.
+
