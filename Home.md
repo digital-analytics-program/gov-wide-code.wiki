@@ -20,3 +20,11 @@
 
 * Your agency point of contact must approve access before the DAP team grants it.
 
+## How to Log into DAP
+
+1.  Go to [google.com/analytics](google.com/analytics).
+
+2.  Select **Government-Wide Account.**
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/be6c2825-49b6-4a83-9a10-8a92bc661773)
+
