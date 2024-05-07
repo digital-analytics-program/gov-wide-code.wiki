@@ -153,8 +153,7 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | exts | Comma separated string |  | Additional download extensions | By default, these file extensions will be included as downloads "doc, docx, xls, xlsx, xlsm, ppt, pptx, exe, zip, pdf, js, txt, csv, dxf, dwgd, rf, rvt, dwfx, dwg, wmv, jpg, msi, 7z, gz, tgz, wma, mov, avi, mp3, mp4, csv, mobi, epub, swf, rar |
 | yt | boolean | false | Enable/Disable YouTube Tracker | YouTube videos will not be tracked. |
 | sdor | String | auto | If “auto” cookie will be set as subdomain.domain.com If set to custom value <i.e. sub.domain.com or site.com>, all
-sub-domains of the current domain will be linked and links between these portals will be considered internal links.
-Sub-domains on the same domain will be treated as separate sites. |
+sub-domains of the current domain will be linked and links between these portals will be considered internal links. | Sub-domains on the same domain will be treated as separate sites. |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
