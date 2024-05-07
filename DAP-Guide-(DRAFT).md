@@ -143,7 +143,19 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/4bfefa8b-88bc-4260-a9c4-b28724255c63)
 
 # Query String Parameters & Default Values Reference
-| Command | Description |
-| --- | --- |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| --- | --- |--- |--- |--- |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
