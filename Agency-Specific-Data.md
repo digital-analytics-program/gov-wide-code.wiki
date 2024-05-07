@@ -1,6 +1,6 @@
-## How to Find Your Agency's Data
+# How to Find Your Agency's Data
 
-# Agency metrics report
+## Agency metrics report
 * Views, sessions, uses, and other metrics **_by agency and sub-agency_**
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/2f9ee5ad-5255-4f9f-99d0-a2842d26597b)
 
