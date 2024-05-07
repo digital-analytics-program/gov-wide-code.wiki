@@ -1,4 +1,4 @@
-# Downloading historical DAP agency data from Universal Analytics (UA)
+# How to Download historical DAP agency data from Universal Analytics (UA)
 
 This page provides instructions for two options to export and download data from the DAP GA360 Gov-wide Universal Analytics property.
 
