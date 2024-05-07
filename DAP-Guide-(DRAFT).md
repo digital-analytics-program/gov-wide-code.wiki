@@ -149,7 +149,7 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | subagency | String | unspecified:domain.com domain.com | Sub Agency custom dimension value | Sub-agency CD show up as "unspecified:domain.co m – domain.com" in the reporting interface |
 | sitetopic | String unspecified:domain.com | Site Topic custom dimension value | "unspecified:domain.co m" in the reporting interface|
 | siteplatform | String | unspecified: domain.com | Site Platform custom |dimension value "unspecified:domain.co m" in the reporting interface |
-| sp | Comma separated string | Additional search parameter | By default, these search parameters are automatically tracked: q, query, nasaInclude, k,querytext, keys, qt, search_input, search, globalSearch, goog,s,gsearch,search_keywords,SearchableText,sp_q,qs,psnetse
+| sp | Comma separated string |  | Additional search parameter | By default, these search parameters are automatically tracked: q, query, nasaInclude, k,querytext, keys, qt, search_input, search, globalSearch, goog,s,gsearch,search_keywords,SearchableText,sp_q,qs,psnetse
 arch,vlocate,lookup,search_api_views_fulltext,keywords,request,_3_keywords,searchString |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
 | Query String Parameter | String | Default Value | Description | Default Behavior |
