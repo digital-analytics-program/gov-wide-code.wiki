@@ -12,8 +12,8 @@ For agencies updating to the latest version of the DAP code, please read the lat
 
 # DAP Code Deployment Steps
 Agencies can choose one of the deployment options for the DAP code:
- 1) use DAP’s centrally hosted URL (recommended), or 
- 2) host the code locally... The DAP team strongly recommends that agencies use the [DAP Centrally hosted URL](https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js) to allow the DAP team to seamlessly push the latest versions of the DAP code to agencies. The DAP code gets frequent updates with new features, fixes, and enhancements, especially with the transition to GA4.
+ 1) Use DAP’s centrally hosted URL (recommended), or 
+ 2) Host the code locally. The DAP team strongly recommends that agencies use the [DAP Centrally hosted URL](https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js) to allow the DAP team to seamlessly push the latest versions of the DAP code to agencies. The DAP code gets frequent updates with new features, fixes, and enhancements, especially with the transition to GA4.
 
 ## DAP Centrally Hosted URL Implementation Instructions:
 1) Create the Federated Analytics script block using
