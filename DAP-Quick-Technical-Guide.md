@@ -118,11 +118,11 @@ below.
 If the website is also part of a sub-agency, the sub-agency value should be specified as
 follows:
 
-**Scenario A (Optional)**: The agency is implementing the PUA tracker, PGA4 tracker, and a visitor cookie expiration of 6 months.
+_**__Scenario A (Optional): The agency is implementing the PUA tracker, PGA4 tracker, and a visitor cookie expiration of 6 months.__**_
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8cc2561f-77f4-4d11-895e-6760aac30e98)
 
-**Scenario B (Optional)**: The agency is implementing additional Custom Search Parameters(sp), Download Extensions (exts), and Demographics.
+_**Scenario B (Optional): The agency is implementing additional Custom Search Parameters(sp), Download Extensions (exts), and Demographics.**_
 
 **Example 1**: Adding a single custom search parameter and a single custom download extension.
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ec80f7ed-602d-4187-882c-1e8b4f2ef1f0)
@@ -156,8 +156,6 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | sdor | String | auto | If “auto” cookie will be set as subdomain.domain.com. If set to custom value i.e.'sub.domain.com or site.com', all sub-domains of the current domain will be linked and links between these portals will be considered internal links. | Sub-domains on the same domain will be treated as separate sites. |
 | pua | Tracking ID | | Parallel UA Trackers | No additional properties are tracked. |
 | pga4 | Measurement ID | | Parallel GA4 Trackers | No additional properties are tracked. |
-| Query String Parameter | String | Default Value | Description | Default Behavior |
-| Query String Parameter | String | Default Value | Description | Default Behavior |
 | autotracker | boolean | true | Enable/Disable | AutoTracker Downloads and outbound links are automatically tracked. |
 | parallelcd | boolean | false | Send Custom Dimensions – Parallel Tracker (true/false)| The following 3 Custom Dimensions will be sent to the Parallel Tracker account. |
 | palagencydim | number (custom dimension slot number) | 1 | Agency Custom Dimension Slot # (Parallel Tracker) | 1 | 
