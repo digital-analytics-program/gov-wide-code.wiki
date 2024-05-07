@@ -168,19 +168,6 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | palurlprotocoldim | number (custom dimension slot number) | 7 | URL Protocol Slot # (Parallel Tracker) | 7 |
 | palinteractiontypedim | number (custom dimension slot number) | 8 | Interaction Type Slot # (Parallel Tracker) | 8 |
 | cto | Integer (of months) | 24 | Ga cookie expiration in months | GA cookie expires from user's system after 2 of not being updated. **Note:** For Chrome it shouldn’t be more than 400 days ~ 13 months. |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
-| Query String Parameter | Data Type | Default Value | Description | Default Behavior |
+| ytm | number (one of the numbers 10, 20, or 25) | 25 | Update YouTube Tracker Milestones. | If set to any value other than the preset list (10, 20, 25), it'll be defaulted to 25 |
+| custurl | Boolean | false | Customize page URL | Include only if custom URL is needed. This will impact all reports, so it should be used with caution, and in strictly limited scenarios |
+| custitle | Boolean | false | Customize page title | Include only if custom Title is needed. This will impact all reports, so it should be used with caution and in strictly limited scenarios |
