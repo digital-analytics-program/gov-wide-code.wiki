@@ -14,7 +14,7 @@ Conversions are now referred to as **"Key Events"**. An event that measures a sp
 * **A key event** is an event that you define to be important to your organization.
 * **Conversions** allow you to track the performance of your ads and optimize campaigns using Google Analytics events. [Not Applicable for DAP Events]
 
-## Key Event Configuration
+## Key event configuration
 In DAP GA4 Property,  we have marked the following events as Key Events. 
 
 * file_download
@@ -27,7 +27,7 @@ You can navigate to GA4 Admin -> Data Display to see all the key events.
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b4f0ff7c-5b49-450b-971e-e36a5ba6be53)
 
-## Key Event Reporting
+## Key event reporting
 
 In GA4 Standard/Custom Reports, the number of times users on your website initiated key events is shown in the Key Events metric column. You can choose the All events option to select a specific key event and check the number of times people triggered that key event. (Screenshot attached below)
 
