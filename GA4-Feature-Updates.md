@@ -1,4 +1,4 @@
-# Conversions and key events
+# Conversions and Key Events
 
 Conversions are now referred to as **"Key Events"**. An event that measures a specific action (key actions website users take) that's essential to your organization's performance is called a Key Event. 
 
@@ -9,7 +9,7 @@ Conversions are now referred to as **"Key Events"**. An event that measures a sp
 * Google Ads also uses the term "conversions" to refer to conversion data that is processed and measured differently than Analytics conversions.
 * The term "conversion" will now refer to the same item in all Google Analytics and Ads reports to avoid confusion and improve report consistency across all the Google products. 
 
-## Difference between Conversions and Key Events
+## Difference between conversions and key events
 
 * **A key event** is an event that you define to be important to your organization.
 * **Conversions** allow you to track the performance of your ads and optimize campaigns using Google Analytics events. [Not Applicable for DAP Events]
