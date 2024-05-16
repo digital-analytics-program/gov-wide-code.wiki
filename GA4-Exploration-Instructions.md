@@ -56,14 +56,15 @@ Google offers a gallery of templates within the exploration landing page. We wil
 # How to Access and Edit Exploration Reports Made by the DAP Team.
 
 * The DAP team has created the **File Download Report** and the **Search Term Report**. To access these, select the appropriate subproperty and click on explore. You will find them in the exploration landing page.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8b054481-d21c-45ef-a8fc-bfe78c98e900)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ae7f89e2-8f1c-413d-8103-855b17175d4a)
+
 
 * To edit the reports, you will need to make a copy since shared reports are read-only. To make a copy;
 
 1. Click on the three dots to the far right of the report name and select Duplicate.
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/cf83ca62-5d29-4ce5-b8be-235feaa8b0e4)
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b3c23b3a-87cf-49b7-97b3-f3d178091961)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/79a0dd71-727a-4012-bebb-5d6147f8ffa7)
+
 
 **Note:** Once you duplicate the report, a copy of the report will generate at the top of list with your name on it. Click on the three dots to the far right of the report name and select Duplicate.
 
