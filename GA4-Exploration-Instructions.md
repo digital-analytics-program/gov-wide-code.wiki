@@ -48,7 +48,8 @@ Google offers a gallery of templates within the exploration landing page. We wil
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/e3f70c23-c3c0-46a9-982d-351d984c03c4)
 
 **Note:**  You can also share the exploration you’ve customized, including the edits you’ve made. To do this, select the share icon. By sharing, it allows anyone to view your report int he explore landing page as read only.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/183862a9-3923-4e20-9473-3f50fccc625b)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/d7a56bd4-3d46-4240-acd1-09dcf0dcf4b2)
+
 
 # How to Access and Edit Exploration Reports Made by the DAP Team.
 
