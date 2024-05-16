@@ -2,7 +2,6 @@ This page provides an overview of how to access and edit explorations in Google 
 
 # How to Access Exploration Reports in GA4
 
-The DAP team has created a couple of Explore reports. Follow these instructions to access the Explore reports:
  
 1. [Sign in to Google Analytics](https://github.com/digital-analytics-program/gov-wide-code/wiki#how-to-log-into-dap)
 
