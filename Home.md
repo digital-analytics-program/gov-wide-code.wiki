@@ -1,7 +1,7 @@
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/0f8f712a-7da8-43bb-8199-b341f5100ba3)
 
-## What is DAP
+## Digital Analytics Program (DAP)
 
 * GSA provides DAP as a no-cost, shared service for federal agencies. DAP is a comprehensive, easy-to-use web analytics tool for public facing websites and digital services.
 
