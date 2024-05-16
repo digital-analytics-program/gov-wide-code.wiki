@@ -54,18 +54,22 @@ Google offers a gallery of templates within the exploration landing page. We wil
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7d3622e3-e406-4b33-aa1a-c158bf7cb37d)
 
-**Note:** By default, your report will be generated as a table. In the settings panel, you can choose the report to display the data as a bar chart, line graph, etc.
+
+**Note: By default, your report will be generated as a table. In the settings panel, you can choose the report to display the data as a bar chart, line graph, etc.**
+
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a195ffd3-0c25-4e6e-ba3d-673d70231684)
 
 
-**Note:**  You can export your report. The exploration interface limits the number of rows to 500 but exporting your data allows you to see the full data set.
+**Note: You can export your report. The exploration interface limits the number of rows to 500 but exporting your data allows you to see the full data set.**
+
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/e26e09d4-8e0c-42f9-bac0-47305b794970)
 
 
-**Note:**  You can also share the exploration you’ve customized, including the edits you’ve made. To do this, select the share icon. By sharing, it allows anyone to view your report int he explore landing page as read only.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5ac0e453-8ea5-4939-9a74-f031eadf5f8f)
+**Note: You can also share the exploration you’ve customized, including the edits you’ve made. To do this, select the share icon. By sharing, it allows anyone to view your report int he explore landing page as read only.**
 
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5ac0e453-8ea5-4939-9a74-f031eadf5f8f)
 
 
 # How to Access and Edit Exploration Reports Made by the DAP Team.
@@ -75,9 +79,10 @@ Google offers a gallery of templates within the exploration landing page. We wil
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ae7f89e2-8f1c-413d-8103-855b17175d4a)
 
 
+
 * To edit the reports, you will need to make a copy since shared reports are read-only. To make a copy;
 
-1. Click on the three dots to the far right of the report name and select Duplicate.
+**1. Click on the three dots to the far right of the report name and select Duplicate.**
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/79a0dd71-727a-4012-bebb-5d6147f8ffa7)
 
@@ -85,18 +90,18 @@ Google offers a gallery of templates within the exploration landing page. We wil
 **Note:** Once you duplicate the report, a copy of the report will generate at the top of list with your name on it. Click on the three dots to the far right of the report name and select Duplicate.
 
 
-2. Click on the report, and rename it something meaningful within the exploration name in the variables panel.
+**2. Click on the report, and rename it something meaningful within the exploration name in the variables panel.**
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/63af92dc-44c9-462e-8a98-fb0a02a857b5)
 
 
 
-3. Add hostname as a dimension in the variables panel.
+**3. Add hostname as a dimension in the variables panel.**
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8e5d0978-0917-4293-b78e-76bd91f49c35)
 
 
-4. Add the hostname dimension to the Filters in the settings panel and fill out the criteria. For example, I want the report to show the hostname to exactly match search.usa.gov.
+**4. Add the hostname dimension to the Filters in the settings panel and fill out the criteria. For example, I want the report to show the hostname to exactly match search.usa.gov.**
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5230fa00-9010-4b45-b7c6-51aa62c17f3e)
 
