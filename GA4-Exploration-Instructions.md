@@ -29,23 +29,29 @@ Google offers a gallery of templates within the exploration landing page. We wil
 
 
 2. In the variables column, click the + button to add dimensions and metrics.
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/86b712c0-e1e0-4d8b-baab-a228b54db710)
 
 
 3. Select the dimensions and metrics you’d like to explore and select import.
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ae4340c3-c47c-49f8-9539-3d3ee710d354)
 
 
 4. Drag and drop the dimensions and metrics you added from the variable panel to the settings panel.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/10d16f35-0c8a-40d5-b2f2-84f76f0835b4) 
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/10d16f35-0c8a-40d5-b2f2-84f76f0835b4)
+ 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ac1dba62-2cb4-42a8-bc4d-8c044bb2c3cf)
 
 
 5. Add filters to refine the data. In this example, we are refining the data to the hostname “analytics.usa.gov”.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/48a4d959-f272-48fa-b333-07a2342c442c)
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8829e93c-c4fd-49a7-979b-ab82680d1a7c)
 
 
 6. Adjust the dates in the variables column.
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7d3622e3-e406-4b33-aa1a-c158bf7cb37d)
 
 **Note:** By default, your report will be generated as a table. In the settings panel, you can choose the report to display the data as a bar chart, line graph, etc.
@@ -65,6 +71,7 @@ Google offers a gallery of templates within the exploration landing page. We wil
 # How to Access and Edit Exploration Reports Made by the DAP Team.
 
 * The DAP team has created the **File Download Report** and the **Search Term Report**. To access these, select the appropriate subproperty and click on explore. You will find them in the exploration landing page.
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ae7f89e2-8f1c-413d-8103-855b17175d4a)
 
 
@@ -79,14 +86,18 @@ Google offers a gallery of templates within the exploration landing page. We wil
 
 
 2. Click on the report, and rename it something meaningful within the exploration name in the variables panel.
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/63af92dc-44c9-462e-8a98-fb0a02a857b5)
 
 
 
 3. Add hostname as a dimension in the variables panel.
+
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8e5d0978-0917-4293-b78e-76bd91f49c35)
 
 
 4. Add the hostname dimension to the Filters in the settings panel and fill out the criteria. For example, I want the report to show the hostname to exactly match search.usa.gov.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/f4add7f9-d5cd-47d9-8779-621464081b5c)
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5230fa00-9010-4b45-b7c6-51aa62c17f3e)
+
 
