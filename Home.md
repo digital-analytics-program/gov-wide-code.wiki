@@ -1,5 +1,7 @@
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/0f8f712a-7da8-43bb-8199-b341f5100ba3)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/893a68d9-802d-4d52-8c24-be4e379c80b0)
+
+
 
 # Digital Analytics Program (DAP)
 
