@@ -1,4 +1,3 @@
-# Digital Analytics Program (DAP)
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/0f8f712a-7da8-43bb-8199-b341f5100ba3)
 
