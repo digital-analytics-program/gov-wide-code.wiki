@@ -88,4 +88,5 @@ Google offers a gallery of templates within the exploration landing page. We wil
 
 
 4. Add the hostname dimension to the Filters in the settings panel and fill out the criteria. For example, I want the report to show the hostname to exactly match search.usa.gov.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/63ab6b7a-e7e1-40a6-8eb5-f923c479f080)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/f4add7f9-d5cd-47d9-8779-621464081b5c)
+
