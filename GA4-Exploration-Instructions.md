@@ -39,7 +39,7 @@ Google offers a gallery of templates within the exploration landing page. We wil
 
 4. Drag and drop the dimensions and metrics you added from the variable panel to the settings panel.
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/10d16f35-0c8a-40d5-b2f2-84f76f0835b4)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/0ba3b904-b927-4e10-9726-0fa4346404ca)
  
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ac1dba62-2cb4-42a8-bc4d-8c044bb2c3cf)
 
