@@ -34,14 +34,15 @@ Google offers a gallery of templates within the exploration landing page. We wil
 
 3. Select the dimensions and metrics you’d like to explore and select import.
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ae4340c3-c47c-49f8-9539-3d3ee710d354)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/3f6be464-b03b-42d4-90bc-ab85de892cc1)
 
 
 4. Drag and drop the dimensions and metrics you added from the variable panel to the settings panel.
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/0ba3b904-b927-4e10-9726-0fa4346404ca)
- 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ac1dba62-2cb4-42a8-bc4d-8c044bb2c3cf)
+
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a5f14366-55a9-4fc8-ba88-17ba540134cf)
 
 
 5. Add filters to refine the data. In this example, we are refining the data to the hostname “analytics.usa.gov”.
