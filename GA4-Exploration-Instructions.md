@@ -91,7 +91,9 @@ The data quality icon is red or yellow if the results are currently sampled, and
 
 
 
-# How to Access and Edit Exploration Reports Made by the DAP Team.
+# Exploration Reports Shared by the DAP Team.
+
+## Access Shared Exploration Reports
 
 * The DAP team has created the **File Download Report** and the **Search Term Report**. To access these, select the appropriate subproperty and click on explore. You will find them in the exploration landing page.
 
