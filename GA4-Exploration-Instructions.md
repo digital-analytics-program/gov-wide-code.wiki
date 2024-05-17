@@ -77,7 +77,7 @@ You can also share the exploration youâ€™ve customized, including the edits youâ
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5ac0e453-8ea5-4939-9a74-f031eadf5f8f)
 
-## Un-sampled Results:
+## Un-sampled Results
 
 The data quality icon is red or yellow if the results are currently sampled, and green if unsampled. To request unsampled results;
 
@@ -97,9 +97,9 @@ The data quality icon is red or yellow if the results are currently sampled, and
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ae7f89e2-8f1c-413d-8103-855b17175d4a)
 
+## Edit Shared Reports
 
-
-* To edit the reports, you will need to make a copy since shared reports are read-only. To make a copy;
+To edit the reports, you will need to make a copy since shared reports are read-only. To make a copy;
 
 **1. Click on the three dots to the far right of the report name and select Duplicate.**
 
