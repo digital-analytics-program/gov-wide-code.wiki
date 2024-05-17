@@ -55,22 +55,39 @@ Google offers a gallery of templates within the exploration landing page. We wil
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7d3622e3-e406-4b33-aa1a-c158bf7cb37d)
 
 
-**Note: By default, your report will be generated as a table. In the settings panel, you can choose the report to display the data as a bar chart, line graph, etc.**
+## Explration Report Visuals 
+
+ By default, your report will be generated as a table. In the settings panel, you can choose the report to display the data as a bar chart, line graph, etc.**
 
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a195ffd3-0c25-4e6e-ba3d-673d70231684)
 
 
-**Note: You can export your report. The exploration interface limits the number of rows to 500 but exporting your data allows you to see the full data set.**
+## Export Exploration Report
+
+You can export your report. The exploration interface limits the number of rows to 500 but exporting your data allows you to see the full data set
 
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/e26e09d4-8e0c-42f9-bac0-47305b794970)
 
+## Share Exploration Report
 
-**Note: You can also share the exploration you’ve customized, including the edits you’ve made. To do this, select the share icon. By sharing, it allows anyone to view your report int he explore landing page as read only.**
+You can also share the exploration you’ve customized, including the edits you’ve made. To do this, select the share icon. By sharing, it allows anyone to view your report int he explore landing page as read only.
 
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5ac0e453-8ea5-4939-9a74-f031eadf5f8f)
+
+## Un-sampled Results:
+
+The data quality icon is red or yellow if the results are currently sampled, and green if unsampled. To request unsampled results;
+
+1. Click request unsampled results
+2. Click Proceed
+
+**Note: Sufficient tokens within the property are required for unsampled requests. Once requests are completed, you will receive an email.  [Learn more about unsampled explorations.](https://support.google.com/analytics/answer/10896953?hl=en#zippy=%2Cin-this-article)**
+
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/df60a8c6-eafd-42ba-9a15-6875016c1015)
 
 
 
