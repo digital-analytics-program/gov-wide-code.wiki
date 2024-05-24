@@ -4,7 +4,7 @@
 
 Not every government website is represented in these data. Currently, the Digital Analytics Program collects web traffic from more than 500 federal government second level domains, across approximately 7000 total hostnames, including every executive branch cabinet department. We continue to pursue and add more sites frequently; to add your site, [email the Digital Analytics Program](mailto:dap@gsa.gov).
 
-# Download Universal Analytics (UA) data ( January 2018 - June 2024)
+# Download Universal Analytics (UA) data (January 2018 - June 2024)
 
 You can [download the data here.](https://analytics.usa.gov/historical-data-download) Available in JSON and CSV format.
 
