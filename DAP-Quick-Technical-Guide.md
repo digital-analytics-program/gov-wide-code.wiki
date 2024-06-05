@@ -12,15 +12,22 @@ For agencies updating to the latest version of the DAP code, please read the lat
 
 # DAP Code Deployment Steps
 Agencies can choose one of the deployment options for the DAP code:
- 1) Use DAP’s centrally hosted URL (recommended), or 
+ 1) Use [DAP's Centrally Hosted URL](https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js) (recommended), or 
  2) Host the code locally. The DAP team strongly recommends that agencies use the [DAP Centrally hosted URL](https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js) to allow the DAP team to seamlessly push the latest versions of the DAP code to agencies. The DAP code gets frequent updates with new features, fixes, and enhancements, especially with the transition to GA4.
 
 ## DAP Centrally Hosted URL Implementation Instructions:
 1) Create the Federated Analytics script block using
 https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js as shown in the implementation examples below.
+
 2) Insert the Federated Analytics script block in the <head> of all pages on your site. The best location for the script block is directly before the closing </head> tag. The script block must be inserted in a way that it appears on every page across the entire site,
 including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov,etc.) and on-site search sub-domains (e.g.: find.ed.gov, searchjustice.usdoj.gov, search.nasa.gov).
+
+**<script async type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=AGENCY" id="_fed_an_ua_tag"></script>**
+
+ **Note:** Replace `AGENCY` with your agency's standard abbreviation, such as DHS or EPA.
+
 3) Please note that the script tag will not work correctly unless the src is specified with https://. The DAP code central host URL has been configured to only be called securely, and will not function unless being called over SSL.
+
 4) Please note that changing or removing the ID attribute of the DAP code script tag will cause the DAP code to stop functioning.
 
 ## Local Host Implementation Instructions:
@@ -28,14 +35,15 @@ including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov,etc.) and on-
 *  [Federated.js.map](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Federated.js.map)
 *  [Universal-Federated-Analytics-min.js](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics-Min.js)
 *  [Universal-Federated-Analytics.js](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics.js)
+
 2) Copy the files to the same location as your agency site's other JavaScript files (typically a folder called /scripts or /javascript, etc.). The three files should be on the same server as the site's other files, and all share the same location.
+
 3) Insert the Federated Analytics Script Block in the <head> of all pages on your site. The best location for the script block is directly before the closing </head> tag. The script block must be inserted in a way that it appears on every page across the entire site,
 including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov, etc.) and on-site search sub-domains (e.g.: find.ed.gov, searchjustice.usdoj.gov,search.nasa.gov)
 
-**Note:** To load the DAP code asynchronously add the “async” attribute to the Federated Script block, like this:
+**<script async type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=AGENCY" id="_fed_an_ua_tag"></script>**
 
-
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/d4d938f6-7904-4c27-93fa-1aad01f04cee)
+ **Note:** Replace `AGENCY` with your agency's standard abbreviation, such as DHS or EPA.
 
 # DAP in Dev Environments
 
