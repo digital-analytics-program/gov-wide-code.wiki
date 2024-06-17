@@ -17,7 +17,7 @@ This page provides instructions for two options to export and download data from
 1. Another option is Install the [Google Sheets add-on for Analytics](https://workspace.google.com/marketplace/app/google_analytics/477988381226)
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/bf81eafa-c123-40e6-a48b-b8b90ee67b65)
 
-2. Make a [this template report Google created](https://docs.google.com/spreadsheets/d/1zXEBEQQk6TPeGb7-Wm2J0uM0q0XnTdJqrfikCTmYs8c/copy)
+2. Make a copy of [this template report Google created](https://docs.google.com/spreadsheets/d/1zXEBEQQk6TPeGb7-Wm2J0uM0q0XnTdJqrfikCTmYs8c/copy)
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/142c87fd-da13-4f4c-9987-5e481c5aeae8)
 
 3. Replace the 'View ID' in Row 3 with the View ID for your property and also update the date ranges. Note that adding significantly large date ranges might cause the add-on to fail. 
