@@ -24,3 +24,6 @@ This page provides instructions for two options to export and download data from
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/528dd119-cb87-4aaf-b413-7fdd6ed5cf56)
 
 4. Then run the reports. This will export data for the most commonly used reports from the GA UI. You will need to repeat this process for every View of data you want to archive.
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/bed4cbe8-f01c-4c0e-8c79-7dd2f77d7c1c)
+
