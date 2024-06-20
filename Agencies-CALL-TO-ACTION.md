@@ -29,11 +29,11 @@ with “pga4” parameter and account information (example only)
 ## Instruction for finding your GA4 account number
 
 1. Click on the settings icon on the bottom left
-2. Click on Account
-3. Click on Account details
-4. Copy the Account Id under Basic Settings
-
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/c089e59c-28a7-4cc1-a796-60d91a13278c)
+2. Click on "Data streams" under "Data collection and modification"
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ce8fbae8-b830-4fa8-8d4d-093746bfba08)
+3. Click on arrow
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/82704048-6958-4313-841a-43e4807f8db2)
+4. Copy the Measurement under Web stream details
 
 
 For more information about the DAP code capabilities, see the[ DAP Quick Technical Guide](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Quick-Technical-Guide) or email [dap@gsa.gov](mailto:dap@gsa.gov).
