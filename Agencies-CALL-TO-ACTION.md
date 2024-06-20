@@ -33,7 +33,7 @@ with “pga4” parameter and account information (example only)
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/804daaea-8ebc-4b13-b028-9072a560a91d)
 
 3. Click on arrow
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/82704048-6958-4313-841a-43e4807f8db2)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/190568e4-4927-4c9b-8367-6159824c73ba)
 4. Copy the Measurement under Web stream details
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a5496a39-056f-45e1-b4dd-f785ee3314ee)
 
