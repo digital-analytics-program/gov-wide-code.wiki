@@ -31,11 +31,8 @@ with “pga4” parameter and account information (example only)
 1. Click on the settings icon on the bottom left
 2. Click on "Data streams" under "Data collection and modification"
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/804daaea-8ebc-4b13-b028-9072a560a91d)
-
 3. Click on arrow
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/190568e4-4927-4c9b-8367-6159824c73ba)
 4. Copy the Measurement under Web stream details
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a5496a39-056f-45e1-b4dd-f785ee3314ee)
-
-
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/f7833ea8-8054-4c67-bd35-96c0d53ccd0e)
 For more information about the DAP code capabilities, see the[ DAP Quick Technical Guide](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Quick-Technical-Guide) or email [dap@gsa.gov](mailto:dap@gsa.gov).
