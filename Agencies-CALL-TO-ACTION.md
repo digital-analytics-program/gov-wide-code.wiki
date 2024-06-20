@@ -30,7 +30,8 @@ with “pga4” parameter and account information (example only)
 
 1. Click on the settings icon on the bottom left
 2. Click on "Data streams" under "Data collection and modification"
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ce8fbae8-b830-4fa8-8d4d-093746bfba08)
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/804daaea-8ebc-4b13-b028-9072a560a91d)
+
 3. Click on arrow
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/82704048-6958-4313-841a-43e4807f8db2)
 4. Copy the Measurement under Web stream details
