@@ -26,7 +26,7 @@ with “pga4” parameter and account information (example only)
 
 <script async type="text/javascript" id="_fed_an_ua_tag" src=https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DHS&**pga4=G-111111**></script>
 
-## Instruction for finding your GA4 account number
+## Instruction for finding your GA4 Measurement ID:
 
 1. Click on the settings icon on the bottom left
 2. Click on "Data streams" under "Data collection and modification"
