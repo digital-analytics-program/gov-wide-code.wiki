@@ -4,7 +4,7 @@ On June 24, 2024, DAP will release a new major code version 8.0, focused primari
 
 # CALL TO ACTION: 
 
-## Centerally-hosted DAP code without "pua" (Parallel Universal Analytic)
+## Centerally-hosted DAP code without "pua" (Parallel Universal Analytics)
 
 For agencies using DAP code from the centrally-hosted location without “pua” parameter for parallel tracking for their own GA account(s):  **NO ACTION REQUIRED**
 
