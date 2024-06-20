@@ -31,7 +31,7 @@ with “pga4” parameter and account information (example only)
 1. Click on the settings icon on the bottom left
 2. Click on Account
 3. Click on Account details
-4. Copy the Accound Id under Basic Settings
+4. Copy the Account Id under Basic Settings
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/c089e59c-28a7-4cc1-a796-60d91a13278c)
 
