@@ -6,15 +6,15 @@ On June 24, 2024, DAP will release a new major code version 8.0, focused primari
 
 ## Centerally-hosted DAP code without "pua" (Parallel Universal Analytic)
 
-* For agencies using DAP code from the centrally-hosted location without “pua” parameter for parallel tracking for their own GA account(s):  **NO ACTION REQUIRED**
+For agencies using DAP code from the centrally-hosted location without “pua” parameter for parallel tracking for their own GA account(s):  **NO ACTION REQUIRED**
 
 ## Self-hosted DAP code
 
-* For agencies self-hosting the DAP code: agencies must [download the DAP v.8.0](https://github.com/digital-analytics-program/gov-wide-code) code from the [DAP Github repository](https://github.com/digital-analytics-program/gov-wide-code) on June 25, 2024 or shortly after and install it on their servers
+For agencies self-hosting the DAP code: agencies must [download the DAP v.8.0](https://github.com/digital-analytics-program/gov-wide-code) code from the [DAP Github repository](https://github.com/digital-analytics-program/gov-wide-code) on June 25, 2024 or shortly after and install it on their servers
 
 ## Parallel-tracking or "pua" (Parallel Universal Analytics) DAP Code
 
-* For agencies using DAP code with parallel-tracking or “pua” (stands for Parallel Universal Analytics): agencies should replace their “pua” parameter and Universal Analytics account number with a “pga4” (Measurement ID) parameter and your GA4 account number as soon as possible. See the example below:
+For agencies using DAP code with parallel-tracking or “pua” (stands for Parallel Universal Analytics): agencies should replace their “pua” parameter and Universal Analytics account number with a “pga4” (Measurement ID) parameter and your GA4 account number as soon as possible. See the example below:
 
 ### Example 
 
@@ -26,7 +26,7 @@ with “pga4” parameter and account information (example only)
 
 <script async type="text/javascript" id="_fed_an_ua_tag" src=https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DHS&**pga4=G-111111**></script>
 
-### Instruction for finding your GA4 account number
+## Instruction for finding your GA4 account number
 
 1. 
 
