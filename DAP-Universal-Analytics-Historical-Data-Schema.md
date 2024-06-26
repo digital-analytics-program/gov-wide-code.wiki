@@ -1,4 +1,4 @@
-# DAP Universal Analytics Historical Data Availability
+# DAP Universal Analytics Historical Data Structure
 
 Granularity | Start Date | End Date
 -- | -- | --
