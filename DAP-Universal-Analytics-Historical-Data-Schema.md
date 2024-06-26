@@ -3,7 +3,7 @@
 Granularity | Start Date | End Date
 -- | -- | --
 Weekly and Monthly | 01/01/2021 | 01/24/2024
-Monthly | 01/01/2021 | 06/24/2024
+Monthly | 01/01/2012 | 06/24/2024
 
 Events | Metrics |   |  
 -- | -- | -- | --
