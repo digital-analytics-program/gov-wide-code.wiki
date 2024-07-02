@@ -205,3 +205,4 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | ytm | number (one of the numbers 10, 20, or 25) | 25 | Update YouTube Tracker Milestones. | If set to any value other than the preset list (10, 20, 25), it'll be defaulted to 25 |
 | custurl | Boolean | false | Customize page URL | Include only if custom URL is needed. This will impact all reports, so it should be used with caution, and in strictly limited scenarios |
 | custitle | Boolean | false | Customize page title | Include only if custom Title is needed. This will impact all reports, so it should be used with caution and in strictly limited scenarios |
+| dapdev | Boolean | false | Drive traffic to DEV property | Include only if you want to enable DEV mode, where traffic will be reported to a TEST/DEV environment instead. Typical use case is to enable this mode in pre-production / testing / staging sites. |
