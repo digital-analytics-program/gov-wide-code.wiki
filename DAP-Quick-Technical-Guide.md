@@ -70,11 +70,11 @@ such as custurl=true, custitle=true **AND** set a variable containing the desire
 * **Don't change the variable the name of the variables(custom_dap_data, URL, title)**
 * **The custom_dap_data must be added before the DAP code script tag**
 
-**Code Snippet**
+`<script type="text/javascript">`
+`var custom_dap_data = {url : '/customURL?q=text', title : "custom --- title"};`
+`</script>`
 
-<script type="text/javascript">var custom_dap_data = {url : '/customURL?q=text', title : "custom --- title"};</script>
-
-<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&custurl=true&custitle=true"></script>
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&custurl=true&custitle=true"></script>`
 
 # Google Tag Manager
 DAP 3.0 supports implementing the DAP code from within Google Tag Manager. Follow the simple instructions below (and in the rest of this document) in order to use Google Tag Manager to load the DAP code.
@@ -92,7 +92,9 @@ See [_this link from Google_](https://support.google.com/tagmanager/answer/14842
 
 Here is an example of what your Google Tag Manager code may look like. **Do not use this example; use the code that you receive from the Google Tag Manager website for your account.**
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/fb1e6bb6-b15e-4ca4-a5f6-acca282e312d)
+`<!-- Google Tag Manager --> <noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-XYZ123" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`
+`<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.star t': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true; j.src= '//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.inser tBefore(j,f); })(window,document,'script','dataLayer','GTM- XYZ123');</script> <!-- End Google Tag Manager -->`
+
 
 ## DAP Code Placement in GTM
 
@@ -129,25 +131,36 @@ language="text/javascript"
 * All script blocks must specify their agency’s standard abbreviation as shown
 below.
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/09dede98-b979-48d3-8f47-b88d666f5e9b)
+`<script async type="text/javascript" id="_fed_an_ua_tag"`
+`src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS"></script>`
 
 If the website is also part of a sub-agency, the sub-agency value should be specified as
 follows:
 
-_**__Scenario A (Optional): The agency is implementing the PUA tracker, PGA4 tracker, and a visitor cookie expiration of 6 months.__**_
+`<script async type="text/javascript" id="_fed_an_ua_tag"`
+`src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js ?agency=HHS&`
+`subagency=FEMA"></script>`
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8cc2561f-77f4-4d11-895e-6760aac30e98)
+_**__Scenario A (Optional): The agency is implementing PGA4 tracker, and a visitor cookie expiration of 6 months.__**_
+
+`<script async type="text/javascript" id="_fed_an_ua_tag"`
+`src="https://dap.digitalgov.gov/Universal-FederatedAnalytics-Min.js?agency=DHS& pga4=G-111111&cto=6"></script>`
 
 _**Scenario B (Optional): The agency is implementing additional Custom Search Parameters(sp), Download Extensions (exts), and Demographics.**_
 
 **Example 1**: Adding a single custom search parameter and a single custom download extension.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ec80f7ed-602d-4187-882c-1e8b4f2ef1f0)
+
+`<script async type="text/javascript" id="_fed_an_ua_tag"`
+`src="https://dap.digitalgov.gov/Universal-Federated-AnalyticsMin.js?agency=DHS&sp=lookup&exts=mp3"></script>`
 
 **Example 2**: Adding multiple custom search parameters and multiple download extensions.
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/c210a93a-fe02-4204-944c-74002b0daefb)
+
+`<script async type="text/javascript" id="_fed_an_ua_tag"`
+`src="https://dap.digitalgov.gov/Universal-Federated-AnalyticsMin.js?agency=DHS&sp=lookup,locate&exts=tif,mp3"></ script>`
 
 _**Scenario C (Optional): The agency is implementing the PUA tracker, PGA4 tracker, site topic, and site platform.**_
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/20c94d52-52b0-4a45-b0e9-dfb1914330cd)
+
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DHS&pga4=G-111111&sitetopic=Health&siteplatform=Federalist"></script>`
 
 **Note**
 
@@ -157,7 +170,13 @@ _**Scenario C (Optional): The agency is implementing the PUA tracker, PGA4 track
 ## Dynamically Inject DAP Library
 You can use this alternate format of the DAP script tag when you want to dynamically build and inject the JavaScript library. A good example of this; if you want to include the YouTube tracking parameter (yt=true) on pages that match a specific condition. Here is an example:
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/4bfefa8b-88bc-4260-a9c4-b28724255c63)
+`<script type="text/javascript”> (function() {`
+`var s = document.createElement('script'); var params = '?'+'agency=DHS&yt=true'; s.type = 'text/javascript';`
+`s.id = '_fed_an_ua_tag'; s.async = true;`
+`s.src = 'Universal-Federated-Analytics-Min.js'+params; var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);`
+`})();`
+`</script>`
+
 
 # Query String Parameters & Default Values Reference
 | Query String Parameter | Data Type | Default Value | Description | Default Behavior |
