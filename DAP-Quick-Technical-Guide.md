@@ -51,14 +51,12 @@ including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov, etc.) and on
 If an agency wishes to run the DAP code in DEV mode and drive the traffic to a testing property to avoid having DEV/Staging data flow into the production properties, they may do so by using one of the two approaches below:
 
 * Add the the parameter "dapdev" to the DAP code script reference, and assign a true value to it. 
-**Example: **
-<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&dapdev=true"></script>
+
+**Example:** <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&dapdev=true"></script>
 
 * Add the querystring parameter with the key "dap-dev-env" to the page URL, and give it any value, if this parameter is detected, traffic will be directed to a Testing Property (GA4). 
-**Example: **[https://www.example.com?dap-dev-env=true](https://www.example.com/?dap-dev-env=true)
 
-**For Example**, https://www.example.com?dap-dev-env=true, 
-[https://www.example.com?dap-dev-env=](https://www.example.com?dap-dev-env=)
+**Example:** [https://www.example.com?dap-dev-env=true](https://www.example.com/?dap-dev-env=true)
 
 # DAP's AutoTracker is supporting SPAs
 AutoTracker was updated to support single-page applications with no need to recall the AutoTracker to track dynamically loaded content.
