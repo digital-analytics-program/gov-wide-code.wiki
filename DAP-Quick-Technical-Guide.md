@@ -8,7 +8,7 @@ Note that as of version 3.0, agencies have the ability to implement the GSA DAP 
 
 If you are new to DAP, please visit ["What is DAP"](https://digital.gov/guides/dap/)
 
-For agencies updating to the latest version of the DAP code, please read the latest ["Release Notes"]()
+For agencies updating to the latest version of the DAP code, please read the latest ["Release Notes"](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes)
 
 # DAP Code Deployment Steps
 Agencies can choose one of the deployment options for the DAP code:
@@ -28,6 +28,7 @@ including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov,etc.) and on-
  **Note:** Replace `AGENCY` with your agency's standard abbreviation, such as DHS or EPA.
 
 3) Please note that the script tag will not work correctly unless the src is specified with https://. The DAP code central host URL has been configured to only be called securely, and will not function unless being called over SSL.
+
 4) Please note that changing or removing the ID attribute of the DAP code script tag will cause the DAP code to stop functioning.
 
 ## Local Host Implementation Instructions:
@@ -47,7 +48,14 @@ including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov, etc.) and on
 
 # DAP in Dev Environments
 
-Running DAP code in DEV mode will report the traffic to a testing property to avoid having DEV/Staging data flow into the production properties. To enable DEV mode, add the querystring parameter key "dap-dev-env" to the page URL, and give it any value, if this parameter is detected, traffic will be directed to a Testing Property (GA4). 
+If an agency wishes to run the DAP code in DEV mode and drive the traffic to a testing property to avoid having DEV/Staging data flow into the production properties, they may do so by using one of the two approaches below:
+
+* Add the the parameter "dapdev" to the DAP code script reference, and assign a true value to it. 
+**Example: **
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&dapdev=true"></script>
+
+* Add the querystring parameter with the key "dap-dev-env" to the page URL, and give it any value, if this parameter is detected, traffic will be directed to a Testing Property (GA4). 
+**Example: **[https://www.example.com?dap-dev-env=true](https://www.example.com/?dap-dev-env=true)
 
 **For Example**, https://www.example.com?dap-dev-env=true, 
 [https://www.example.com?dap-dev-env=](https://www.example.com?dap-dev-env=)
