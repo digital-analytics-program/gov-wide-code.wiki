@@ -206,3 +206,23 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | custurl | Boolean | false | Customize page URL | Include only if custom URL is needed. This will impact all reports, so it should be used with caution, and in strictly limited scenarios |
 | custitle | Boolean | false | Customize page title | Include only if custom Title is needed. This will impact all reports, so it should be used with caution and in strictly limited scenarios |
 | dapdev | Boolean | false | Drive traffic to DEV property | Include only if you want to enable DEV mode, where traffic will be reported to a TEST/DEV environment instead. Typical use case is to enable this mode in pre-production / testing / staging sites. |
+
+# DAP Code Capabilities Summary
+The DAP program offers the DAP Code as a means for agencies to participate in DAP while also providing more advanced measurement capabilities for Google Analytics, in an easy-to-install format. The below section lists out advanced features of the DAP Code and links to their reference section for details on how to install it.
+## Set Agency
+This value is required to be implemented for every agency. This enables the DAP team to understand differences in web trends across participating agencies and enables the DAP team to create a filtered view for the agency to use and analyze.
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS"></script`>
+## Set Sub-Agency
+This value is not required but is recommended to implement when applicable. This enables the DAP team to understand differences in web trends across participating sub-agencies.
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&subagency=FEMA"></script>`
+## Set Site Topic
+This value is not required but is recommended to implement when applicable. This enables the DAP team to understand differences in web trends across different website topics, such as health or travel.
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&sitetopic=health"></script>`
+## Set Site Platform
+This value is not required but is recommended to implement when applicable. This enables the DAP team to understand differences in web trends across different website platforms, such as Cloud.gov Pages.
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&siteplatform=SitesUSA"></script>`
+## Set Search Tracking
+If your website utilizes a site search engine, you may be able to track the queries your users type into their site searches in your DAP agency reporting. In the examples shown below, assume that the user did a search for “money” and the site search results page had a URL that looks like this: [www.website.com/search?term=money](http://www.website.com/search?term=money)
+In that case, “term” would be the value you would set for the sp parameter in your DAP Code tracking. Note that by default, these search parameters are automatically tracked: q, query, nasaInclude, k, querytext, keys, qt, search_input, search, globalSearch,  goog, s, gsearch, search_keywords, SearchableText, sp_q, qs, psnetsearch, locate, lookup, search_api_views_fulltext, keywords, request, _3_keywords, searchString
+Note: _If needed, you can set the sp parameter to multiple values by separating them with a comma. Like this: sp=term,keyword,kw_
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&sp=term"></script>`
