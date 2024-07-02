@@ -22,8 +22,8 @@ https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js as shown in the 
 2) Insert the Federated Analytics script block in the < head > of all pages on your site. The best location for the script block is directly before the closing </head> tag. The script block must be inserted in a way that it appears on every page across the entire site,
 including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov,etc.) and on-site search sub-domains (e.g.: find.ed.gov, searchjustice.usdoj.gov, search.nasa.gov).
 
- **<script async type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=AGENCY" 
- id="_fed_an_ua_tag"></script>**
+ `**<script async type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=AGENCY" `
+ `id="_fed_an_ua_tag"></script>**`
 
  **Note:** Replace `AGENCY` with your agency's standard abbreviation, such as DHS or EPA.
 
@@ -42,7 +42,7 @@ including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov,etc.) and on-
 3) Insert the Federated Analytics Script Block in the < head > of all pages on your site. The best location for the script block is directly before the closing </head> tag. The script block must be inserted in a way that it appears on every page across the entire site,
 including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov, etc.) and on-site search sub-domains (e.g.: find.ed.gov, searchjustice.usdoj.gov,search.nasa.gov)
 
-**<script async type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=AGENCY" id="_fed_an_ua_tag"></script>**
+`**<script async type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=AGENCY" id="_fed_an_ua_tag"></script>**`
 
  **Note:** Replace `AGENCY` with your agency's standard abbreviation, such as DHS or EPA.
 
@@ -52,9 +52,9 @@ If an agency wishes to run the DAP code in DEV mode and drive the traffic to a t
 
 * Add the the parameter "dapdev" to the DAP code script reference, and assign a true value to it. 
 
-**Example:** <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&dapdev=true"></script>
+**Example:** `<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&dapdev=true"></script>`
 
-* Add the querystring parameter with the key "dap-dev-env" to the page URL, and give it any value, if this parameter is detected, traffic will be directed to a Testing Property (GA4). 
+* Add the query string parameter with the key "dap-dev-env" to the page URL, and give it any value, if this parameter is detected, traffic will be directed to a Testing Property (GA4). 
 
 **Example:** [https://www.example.com?dap-dev-env=true](https://www.example.com/?dap-dev-env=true)
 
