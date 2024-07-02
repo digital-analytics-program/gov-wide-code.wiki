@@ -70,9 +70,10 @@ such as custurl=true, custitle=true **AND** set a variable containing the desire
 * **Don't change the variable the name of the variables(custom_dap_data, URL, title)**
 * **The custom_dap_data must be added before the DAP code script tag**
 
-**Example:**
+**Code Snippet**
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/d8f082ed-baa4-43fa-a745-67e67acf4721)
+<script type="text/javascript">var custom_dap_data = {url : '/customURL?q=text', title : "custom --- title"};</script>
+
 
 # Google Tag Manager
 DAP 3.0 supports implementing the DAP code from within Google Tag Manager. Follow the simple instructions below (and in the rest of this document) in order to use Google Tag Manager to load the DAP code.
