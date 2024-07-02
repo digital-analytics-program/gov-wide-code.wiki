@@ -254,3 +254,40 @@ However, if you need another file type to be measured (such as psd, for example)
 By default, the DAP Code does not automatically track YouTube video interactions. You can enable this by setting the default value of the yt parameter to “true”. Possible YouTube interactions include play, pause, and finish, as well as tracking the % of the video completed on configured milestones defaulted to every 25% of the video duration.
 
 `<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&yt=false"></script>`
+
+## Configure YouTube video milestones
+
+If YouTube tracking is enabled, By default, the DAP Code will track YouTube video progress every 25% of the video duration. You can modify this setting to be every 10% or 20% instead. By setting the "ytm" parameter to the desired progression milestone from the acceptable va
+
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&ytm=20"></script>`
+
+## Parallel Google Analytics (GA4) Properties
+
+If an agency wishes to use the DAP code to implement an additional GA4 property (such as one that the agency owns and operates), they may do so by using the pga4 parameter. The pga4 parameter would be set to the GA4 measurement ID for their GA4 property, such as pga4=G-111111
+Note: The DAP code is preventing the use of the main measurement id as parallel measurement id to avoid any potential duplication due to improper implementation.
+
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&pga4=G-111111"></script>`
+
+
+## Parallel Google Analytics (GA4) Property Custom Dimensions
+When using a Parallel Google Analytics Property via the pga4 parameter and set parallelcd parameter to true, the following event parameters are used by default:
+
+1. agency
+2. sub_agency
+3. version
+4. site_topic
+5. site_platform
+6. script_source
+7. protocol
+8. Interaction_type
+9. event_name_dimension (used to store the event name as an event parameter to facilitate custom reporting)
+10. using_parallel_tracker
+
+## Automatic Document Download & Outbound Link Tracking
+
+By default, the DAP Code automatically tracks downloads for these file types (when users click on a link that contains one of these document extensions in the target URL):
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a9c1eea4-db8e-4ec7-81dd-3d3ff4d42659)
+
+Outbound link clicks are also tracked. Outbound links are determined by comparing the link’s target URL with the current website domain and its sub-domains. Additionally, this feature measures email link clicks. These are determined as links that contain “mailto:” in the target URL.  With all of these different link events, both mouse clicks and Enter key keystrokes are tracked. An “Interaction Type” custom dimension is included with these hits so that the method used to open the link can be analyzed. If an agency would like to disable these features, they can do so by setting the autotracker parameter to false.
+
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&autotracker=false"></script>`
