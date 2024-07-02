@@ -197,7 +197,7 @@ You can use this alternate format of the DAP script tag when you want to dynamic
 | palsubagencydim | number (custom dimension slot number) | 2 | Sub Agency Custom Dimension Slot # (Parallel Tracker) | 2 |
 | palversiondim | number (custom dimension slot number) | 3 | Code Version Custom (Parallel Tracker) Dimension Slot # | 3 |
 | paltopicdim | number (custom dimension slot number) | 4 | Site Topic Custom (Parallel Tracker) Dimension Slot # | 4 |
-| palplatformdim | number | (custom dimension slot number) | 5 | Site Platform Custom (Parallel Tracker) Dimension Slot # | 5 |
+| palplatformdim | number (custom dimension slot number) | 5 | Site Platform Custom (Parallel Tracker) Dimension Slot # | 5 |
 | palscriptsrcdim | number (custom dimension slot number) | 6 | Script Source Slot # (Parallel Tracker) | 6 |
 | palurlprotocoldim | number (custom dimension slot number) | 7 | URL Protocol Slot # (Parallel Tracker) | 7 |
 | palinteractiontypedim | number (custom dimension slot number) | 8 | Interaction Type Slot # (Parallel Tracker) | 8 |
