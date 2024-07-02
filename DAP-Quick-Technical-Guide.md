@@ -74,6 +74,7 @@ such as custurl=true, custitle=true **AND** set a variable containing the desire
 
 <script type="text/javascript">var custom_dap_data = {url : '/customURL?q=text', title : "custom --- title"};</script>
 
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&custurl=true&custitle=true"></script>
 
 # Google Tag Manager
 DAP 3.0 supports implementing the DAP code from within Google Tag Manager. Follow the simple instructions below (and in the rest of this document) in order to use Google Tag Manager to load the DAP code.
