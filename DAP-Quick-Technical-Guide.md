@@ -1,14 +1,14 @@
-**DAP Code v7.0 Quick Guide**
+**DAP Code v8.1 Quick Guide**
 
 # Introduction
 
-This Quick Guide accompanies the Digital Analytics Program (DAP) Universal Analytics (UA) / GA4 code. It intends to allow agencies participating in the GSA DAP program to quickly understand, test, and deploy the latest JavaScript file to implement DAP UA/GA4 Code.
+This Quick Guide accompanies the Digital Analytics Program (DAP) Universal Analytics GA4 code. It intends to allow agencies participating in the GSA DAP program to quickly understand, test, and deploy the latest JavaScript file to implement DAP GA4 Code.
 
 Note that as of version 3.0, agencies have the ability to implement the GSA DAP code from within Google Tag Manager (GTM). For more information on the Google Tag Manager implementation, see the ["Google Tag Manager Quick Guide"](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP--Technical-Guide#google-tag-manager).
 
 If you are new to DAP, please visit ["What is DAP"](https://digital.gov/guides/dap/)
 
-For agencies updating to the latest version of the DAP code, please read the latest ["Release Notes"](https://github.com/digital-analytics-program/gov-wide-code/blob/master/documentation/GSA%20DAP%206.9%20-%20Release%20Notes.pdf).
+For agencies updating to the latest version of the DAP code, please read the latest ["Release Notes"]()
 
 # DAP Code Deployment Steps
 Agencies can choose one of the deployment options for the DAP code:
