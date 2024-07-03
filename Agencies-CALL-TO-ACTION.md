@@ -1,5 +1,3 @@
-# Announcement on Next Release:
-
 On June 24, 2024, [DAP released a new major code version 8.1](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Quick-Technical-Guide), focused primarily on the removal of UA code. It will also contain a few other updates, including lowercase enforcement for hostnames, [new custom event](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking) naming taxonomy in addition to the dap_event, updates to redaction code to allow additional matching cases, and backward compatibility for the GAS function for new custom tracking code in GA4.
 
 # CALL TO ACTION: 
@@ -37,7 +35,9 @@ with “pga4” parameter and account information (example only)
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/f7833ea8-8054-4c67-bd35-96c0d53ccd0e)
 For more information about the DAP code capabilities, see the[ DAP Quick Technical Guide](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Quick-Technical-Guide) or email [dap@gsa.gov](mailto:dap@gsa.gov).
 
-# Custom Event Tracking
+# Announcement on Next Release:
+
+##  Custom Event Tracking
 
 This update will only impact websites that have implemented event tracking using a function called **gas()**. In the next release, the event tracking function will change from this structure `gas('send', 'event', 'category', 'action', 'label', value, noninteraction);` to this new structure `gas4('event','parameter');` 
 
