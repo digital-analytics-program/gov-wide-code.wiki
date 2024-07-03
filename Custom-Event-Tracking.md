@@ -56,4 +56,91 @@ Add the function below to track when a user downloads a file using Download Butt
 <img width="327" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/442007bd-3934-4022-8c28-014b8e4394be">
 
 **Reporting Configuration Example**:
+
 <img width="238" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b2c791cd-d6a6-45cb-9b8e-f80e99279000">
+
+## Form Start
+
+Add the function below to track the first time a user interacts with a form
+
+**Code Snippet**:
+`gas4('form_start',`
+`{`
+`'form_name':'<form_name>',`
+`'form_id':'<form_id>',`
+`'form_destination':'<form_destination>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="333" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ac3b7e79-cd3d-4958-8377-f41733da7cf7">
+
+**Reporting Configuration Example**:
+
+<img width="234" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/0a758deb-bef0-4ffe-9872-0550ee43a32f">
+
+## Form Progress
+
+Add the function below to track when a user interacts with a form (recommended for multi step form)
+
+**Code Snippet**:
+`gas4('form_progress',`
+`{`
+`'form_name':'<form_name>',`
+`'form_step':'<form_step>',`
+`'form_id':'<form_id>',`
+`'form_destination':'<form_destination>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="342" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/865a1ddc-677c-4391-9eee-c24580db1c30">
+
+**Reporting Configuration Example**:
+
+<img width="230" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a11fe478-5bea-4dcc-ae97-87110d2c5710">
+
+## Content View
+Add the function below to track when a user view an important content
+
+**Code Snippet**:
+`gas4('content_view',`
+`{`
+`'content_id':'<content_id>',`
+`'content_type':'<content_type>',`
+`'content_name':'<content_name>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="335" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5a7518e9-c3df-4bbc-98bf-1008f6cb2131">
+
+**Reporting Configuration Example**:
+
+<img width="230" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/97c6fd65-b513-4142-91a7-8bf796812e1e">
+
+## Social Share
+Add the function below to track when a user shares content on social profile
+
+**Code Snippet**:
+`gas4('social_share',`
+`{`
+`'link_text':'<link_text>',`
+`'link_domain':'<link_domain>',`
+`'link_url':'<link_url>',`
+`'link_id':'<link_id>',`
+`'link_classes':'<link_classes>',`
+`'social_network':'<social_network>',`
+`'content_type':'<content_type>',`
+`'section':'<section>',`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="332" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/c9e19d25-58c8-45f9-bae3-69a51b3d5de1">
+
+**Reporting Configuration Example**:
+<img width="227" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/fd501f8f-8c94-434e-94ad-81db2964c81b">
