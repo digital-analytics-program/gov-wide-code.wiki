@@ -28,6 +28,13 @@ A “virtual” pageview is when you send a pageview hit to Google Analytics, ev
 
 <img width="362" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7da6ef3c-5078-42a6-ae1f-363a0ed53eb2">
 
+**Here is the breakdown of these values:**
+* pageview: Required, must not be changed. Specifies that this is a pageview rather than an event.
+* /url: Required, should be customized. 
+Must be a string in quotes. Example: '/cart/step1.html'. Don't include the domain or protocol, just the page path.
+* Page Title: Optional, should be customized. If not customized, will pull in the current page title. 
+Must be a string in quotes. Example: 'Cart – Step 1'
+
 
 **Reporting Configuration Example**:
 
