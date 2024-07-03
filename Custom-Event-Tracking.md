@@ -24,8 +24,27 @@ A “virtual” pageview is when you send a pageview hit to Google Analytics, ev
 `'page_title':'<page_title>'}`
 `);`
 
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7a292681-b560-4645-9806-18f5722fc0e9)
+
 **Reporting Configuration Example:**
-* 
+
+
+Event Name: page_view
+Event Parameter:
+agency
+sub_agency
+site_platform
+site_topic
+script_source
+version
+protocol
+interactive_type
+event_name_dimension
+using_parallel_tracker
+page_location
+page_title
 
 **Code Snippet Example:**
 `<a href="#" onclick="gas4('page_view',{'page_location':'/cart/step1.html','page_title':'Cart - Step 1'});"><img src="nextbutton.png"></a>`
