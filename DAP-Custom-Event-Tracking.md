@@ -37,7 +37,7 @@ A “virtual” pageview is when you send a pageview hit to Google Analytics, ev
 **Code Snippet Example:**
 `<a href="#" onclick="gas4('page_view',{'page_location':'/cart/step1.html','page_title':'Cart - Step 1'});"><img src="nextbutton.png"></a>`
 
-## Download Button Click
+# Download Button Click
 Add the function below to track when a user downloads a file using Download Button.
 
 **Code Snippet:**
@@ -59,7 +59,7 @@ Add the function below to track when a user downloads a file using Download Butt
 
 <img width="238" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b2c791cd-d6a6-45cb-9b8e-f80e99279000">
 
-## Form Start
+# Form Start
 
 Add the function below to track the first time a user interacts with a form
 
@@ -80,7 +80,7 @@ Add the function below to track the first time a user interacts with a form
 
 <img width="234" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/0a758deb-bef0-4ffe-9872-0550ee43a32f">
 
-## Form Progress
+# Form Progress
 
 Add the function below to track when a user interacts with a form (recommended for multi step form)
 
@@ -102,7 +102,7 @@ Add the function below to track when a user interacts with a form (recommended f
 
 <img width="230" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a11fe478-5bea-4dcc-ae97-87110d2c5710">
 
-## Content View
+# Content View
 Add the function below to track when a user view an important content
 
 **Code Snippet**:
@@ -122,7 +122,7 @@ Add the function below to track when a user view an important content
 
 <img width="230" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/97c6fd65-b513-4142-91a7-8bf796812e1e">
 
-## Social Share
+# Social Share
 Add the function below to track when a user shares content on social profile
 
 **Code Snippet**:
@@ -143,4 +143,5 @@ Add the function below to track when a user shares content on social profile
 <img width="332" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/c9e19d25-58c8-45f9-bae3-69a51b3d5de1">
 
 **Reporting Configuration Example**:
+
 <img width="227" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/fd501f8f-8c94-434e-94ad-81db2964c81b">
