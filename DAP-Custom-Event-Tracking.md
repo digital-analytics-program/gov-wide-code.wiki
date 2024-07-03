@@ -286,8 +286,87 @@ Add the function below to track when a user expands/collapse a Frequently Asked 
 
 <img width="338" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/cb50dd86-fc66-4241-b5cb-d8370ef1588f">
 
-
 **Reporting Configuration Example**:
 
 <img width="235" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5d5af616-f8f2-44c4-b0c8-15d31d59c985">
+
+# Accordion Click
+
+Add the function below to track when a user click on the Accordion
+
+**Code Snippet**:
+`gas4('accordion _click',`
+`{`
+`'selection':'<selection>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="338" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b93cc67b-4404-47ba-a519-45d34a1ef54c">
+
+**Reporting Configuration Example**:
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b853d682-bb32-4ed6-bdf2-60adc49fec3b)
+
+# Error
+
+Add the function below to track when an error thrown for a specific action performed by the user
+
+**Code Snippet**:
+`gas4('error',`
+`{`
+`'error_message':'<error_message>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="340" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b54d8e79-4833-4796-baf7-76e652986ae1">
+
+**Reporting Configuration Example**:
+
+![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/3e6b40a0-9170-49d1-b6f4-14a8486b469b)
+
+# Search Filter
+
+Add the function below to track when a user selects sort option for a search term on the page
+
+**Code Snippet**:
+`gas4('accordion _click',`
+`{`
+`'selection':'<selection>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="340" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/d2850a81-e451-44d8-8a7a-4cf0ecb3a09c">
+
+**Reporting Configuration Example**:
+
+<img width="233" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/64118644-1c6a-4b46-9e80-6ee28edadb0f">
+
+# Search - Sort
+
+Add the function below to track when a user selects a filter for a search term on the page
+
+**Code Snippet**:
+`gas4('filter',`
+`{`
+`'selection':'<selection>',`
+`'search_term':'<search_term>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="338" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/06e6182c-2dc8-4e29-b01d-2d263fe820a9">
+
+**Reporting Configuration Example**:
+
+<img width="229" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8ae52c02-f8e9-49bf-ac15-d17a13b54e78">
+
+# Example:gas4()
+
+<img width="762" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b2b14689-ba88-49f1-941f-37b9370f1826">
 
