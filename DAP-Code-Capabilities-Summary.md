@@ -1,4 +1,4 @@
-##DAP GA4 Code Capabilities Summary
+## DAP GA4 Code Capabilities Summary
 
 The DAP program offers the DAP Code as a means for agencies to participate in DAP while also providing more advanced measurement capabilities for Google Analytics, in an easy-to-install format. The below section lists out advanced features of the DAP Code and links to their reference section for details on how to install it.
 
