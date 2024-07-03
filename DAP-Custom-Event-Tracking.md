@@ -2,7 +2,7 @@
 
 Event tracking is not controlled with a parameter, but rather with a function called gas4()
  
-**All custom events must have this sturcture:**
+**All custom events must have this structure:**
 
 `gas4('event','parameter');`
 
