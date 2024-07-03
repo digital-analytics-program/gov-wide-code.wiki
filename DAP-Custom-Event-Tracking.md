@@ -152,3 +152,142 @@ Add the function below to track when a user shares content on social profile
 **Reporting Configuration Example**:
 
 <img width="227" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/fd501f8f-8c94-434e-94ad-81db2964c81b">
+
+# Social Click
+
+Add the function below to track when a user clicks content on social profile
+
+**Code Snippet**:
+`gas4('social_click',`
+`{`
+`'link_text':'<link_text>',`
+`'link_domain':'<link_domain>',`
+`'link_url':'<link_url>',`
+`'link_id':'<link_id>',`
+`'link_classes':'<link_classes>',`
+`'social_network':'<social_network>',`
+`'content_type':'<content_type>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="336" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7ddf5d17-a7f0-478b-b1fe-5d8ddde0003d">
+
+
+**Reporting Configuration Example**:
+
+<img width="231" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/308d218a-feb3-46c5-9235-e2470f83f125">
+
+# Image Click 
+
+Add the function below to track when a user clicks on a image
+
+**Code Snippet**:
+`gas4('image_click',`
+`{`
+`'link_text':'<link_text>',`
+`'link_domain':'<link_domain>',`
+`'link_url':'<link_url>',`
+`'link_id':'<link_id>',`
+`'link_classes':'<link_classes>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="333" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/69de1868-3d89-443b-bec4-3fc06fbbbeda">
+
+**Reporting Configuration Example**:
+
+<img width="228" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7b1b415c-e884-4db5-90f1-6577dc5d20e5">
+
+# Call to Action (CTA) Click 
+
+Add the function below to track when a user clicks on a call to action
+
+**Code Snippet**:
+`gas4('cta_click',`
+`{`
+`'link_text':'<link_text>',`
+`'link_domain':'<link_domain>',`
+`'link_url':'<link_url>',`
+`'link_id':'<link_id>',`
+`'link_classes':'<link_classes>',`
+`'outbound':'<outbound>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="336" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/54c79008-450d-4601-a061-1933f2d5a8f4">
+
+**Reporting Configuration Example**:
+
+<img width="231" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b2b4cba2-f33c-4ce9-a150-8f5c6ff1c55b">
+
+# Navigation Click
+
+Add the function below to track when a user click on a navigation menu
+
+**Code Snippet**:
+`gas4('navigation_click',`
+`{`
+`'link_text':'<link_text>',`
+`'link_domain':'<link_domain>',`
+`'link_url':'<link_url>',`
+`'link_id':'<link_id>',`
+`'link_classes':'<link_classes>',`
+`'outbound':'<outbound>',`
+`'section':'<section>',`
+`'menu_type':'<menu_type>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="333" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/e64ffeba-f326-486d-bd2f-dd7c155f3e72">
+
+**Reporting Configuration Example**:
+
+<img width="202" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a312cc61-22f2-464e-bcd4-0dafccd1440c">
+
+# Was this page helpful Submit
+
+Add the function below to track when a user submit the form Was this page helpful
+
+**Code Snippet**:
+
+`gas4('was_this_helpful_submit',`
+`{`
+`'choice':'<choice>',`
+`'reason':'<reason>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="343" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8e0966e7-b249-4a6e-91e2-ba3bf4e6116f">
+
+**Reporting Configuration Example**:
+
+<img width="238" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ecced821-94eb-4949-a345-ed949662e117">
+
+# FAQ Click
+Add the function below to track when a user expands/collapse a Frequently Asked Question in a page
+
+**Code Snippet**:
+`gas4('faq_click',`
+`{`
+`'selection':'<selection>',`
+`'section':'<section>'`
+`});`
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="338" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/cb50dd86-fc66-4241-b5cb-d8370ef1588f">
+
+
+**Reporting Configuration Example**:
+
+<img width="235" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5d5af616-f8f2-44c4-b0c8-15d31d59c985">
+
