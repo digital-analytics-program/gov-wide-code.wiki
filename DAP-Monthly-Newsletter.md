@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/5a47159c-a9b0-4b10-95bc-ec206043d57f)
+
 # Discovering DAP Monthly Newsletter
 
 ## 2024
