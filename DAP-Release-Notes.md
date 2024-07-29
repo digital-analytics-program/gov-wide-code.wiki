@@ -10,7 +10,7 @@
 
 5. Update: Minor update YouTube Tracker to improve data collection quality.
 
-6. New : Added new interface function called gas4() to facilitate the  tracking of the newly introduced custom GA4 events and to replace the old gas() function, which will be deprecated in the coming version.   (Refer Slide 71 - 93)
+6. New : Added new interface function called gas4() to facilitate the  tracking of the newly introduced custom GA4 events and to replace the old gas() function, which will be deprecated in the coming version.   
 
 7. New: Backward compatibility for the GAS function to allow agencies to move the new custom tracking code.
 
