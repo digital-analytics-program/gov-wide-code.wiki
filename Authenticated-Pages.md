@@ -5,5 +5,4 @@ Agencies are expected to add DAP code to sign-in pages that serve as the entry p
 This decision tree may help:
 
  
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/2f0c377d-88fe-4647-a7b2-0340f97fea15)
-
+![image](https://github.com/user-attachments/assets/7aded6dd-8b24-4968-87d0-ec1b7167662d)
