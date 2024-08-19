@@ -20,6 +20,14 @@
 
 * Your agency point of contact must approve access before the DAP team grants it.
 
+# How to Register a New Website to DAP
+
+To register a new website to DAP, agencies need to  follow these steps
+
+1. [fill out this form](https://docs.google.com/forms/d/1N9hP9O4q9wjFqtJBB44kppFs3ZUhFArk00Xm9Ymie0c/viewform?edit_requested=true).
+
+2. Follw-up with DAP by emailing dap@gsa.gov to begin implementation of the DAP code.
+
 # How to Log into DAP
 
 1.  Go to [google.com/analytics](google.com/analytics).
@@ -28,7 +36,7 @@
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/be6c2825-49b6-4a83-9a10-8a92bc661773)
 
-# On which pages should agencies install the DAP code? 
+# On Which Pages Should Agencies Install the DAP Code? 
 
 ![image](https://github.com/user-attachments/assets/ecb97ac5-209f-4057-a1c0-3f6eeaf98c98)
 
