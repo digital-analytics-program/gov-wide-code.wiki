@@ -28,6 +28,10 @@
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/be6c2825-49b6-4a83-9a10-8a92bc661773)
 
+# On which pages should agencies install the DAP code? 
+
+![image](https://github.com/user-attachments/assets/ecb97ac5-209f-4057-a1c0-3f6eeaf98c98)
+
 # Join the Web Analytics Community!
 
 **Visit:** [digital.gov/communities/web-analytics-and-optimization](digital.gov/communities/web-analytics-and-optimization)
