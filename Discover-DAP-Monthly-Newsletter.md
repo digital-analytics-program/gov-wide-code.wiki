@@ -15,7 +15,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### DAP Latest Release Update
 
 > [!IMPORTANT]
-> Changes to the DAP Custom Event Tracking
+> **Changes to the DAP Custom Event Tracking**
 
 As a result of the migration to GA4 and sunset of UA, DAP custom events tracking is retiring the dap_event  parameter  and replacing it with a new function: gas4(). Agencies currently using the dap_event parameter or gas() function must update their code to use the gas4(). See [step by step instructions for updating the gas4() here.](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking)
 
@@ -50,6 +50,9 @@ Your feedback will help ensure that DAP captures agency video plays and provides
 ## July 2024 Newsletter
 
 ### DAP Latest Release Update:
+
+> [!IMPORTANT]
+> **DAP migrated to Google Analytics 4 (GA4)**
 
 As of July 1, 2024 Google Analytics has stopped all access to Universal Analytics (UA) properties world-wide, the only access available now is through the Google Analytics 4 (GA4) platform. DAP has successfully [released a new major code version 8.1](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Quick-Technical-Guide), focused primarily on the removal of the Universal Analytics (UA) code. Information on DAP’s latest release can be found on our [wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki). 
 
