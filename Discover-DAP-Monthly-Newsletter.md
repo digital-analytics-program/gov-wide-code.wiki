@@ -1,13 +1,11 @@
 ![image](https://github.com/user-attachments/assets/5a47159c-a9b0-4b10-95bc-ec206043d57f)
 
-# Discover DAP Monthly Newsletter
-
 Read our monthly newsletter to stay up to date on the latest announcements and advice from the Digital Analytics Program (DAP). The newsletter is sent via email to active users of DAP.
 
 
-## 2024
-### [August 2024 Newsletter](https://docs.google.com/document/d/1BYBO0WQslBzsA2sWUiqZLN3yWh9i5rh47rbWwvJW4Gg/edit#heading=h.nz3o5qo7vjjb)
-### [July 2024 Newsletter](https://docs.google.com/document/d/1BYBO0WQslBzsA2sWUiqZLN3yWh9i5rh47rbWwvJW4Gg/edit#heading=h.uxtu1p9tkrm6)
+# 2024
+# [August 2024 Newsletter]()
+# [July 2024 Newsletter]()
 
 
 # August 2024 Newsletter
