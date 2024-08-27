@@ -41,7 +41,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 ### Survey:
 
 > [!NOTE] 
-> **Please only take if you are a federal employee or federal contractor user of DAP**
+> **Please ONLY take if you are a federal employee or federal contractor user of DAP**
 
 Take [this survey](https://touchpoints.app.cloud.gov/touchpoints/fc3c127a/submit)to help us expand tracking and reporting of agency video plays on government websites! 
 
@@ -78,7 +78,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 ### Survey:
 
 > [!NOTE] 
-> **Please only take if you are a federal employee or federal contractor user of DAP**
+> **Please ONLY take if you are a federal employee or federal contractor user of DAP**
 
 Please [take this survey](https://touchpoints.app.cloud.gov/touchpoints/d95bc673/submit) to help us understand your needs to access historical Universal Analytics data.
 
