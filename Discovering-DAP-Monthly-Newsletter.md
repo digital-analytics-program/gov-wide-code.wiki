@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/5a47159c-a9b0-4b10-95bc-ec206043d57f)
+![image with logos for DAP and analytics.usa.gov that reads "Discovering DAP Monthly Newsletter"](https://github.com/user-attachments/assets/5a47159c-a9b0-4b10-95bc-ec206043d57f)
 
 Read our monthly newsletter to stay up to date on the latest announcements and advice from the Digital Analytics Program (DAP). The newsletter is sent via email to active users of DAP.
 
