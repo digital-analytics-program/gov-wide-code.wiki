@@ -1,5 +1,5 @@
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/893a68d9-802d-4d52-8c24-be4e379c80b0)
+![logos for DAP and analytics.usa.gov](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/893a68d9-802d-4d52-8c24-be4e379c80b0)
 
 
 
