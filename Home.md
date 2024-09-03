@@ -31,7 +31,7 @@ To register a new website to DAP, agencies need to  follow these steps:
 
 # On Which Pages Should Agencies Install the DAP Code? 
 
-![image](https://github.com/user-attachments/assets/ecb97ac5-209f-4057-a1c0-3f6eeaf98c98)
+![a flow chart diagram on which pages agencies should install the DAP code](https://github.com/user-attachments/assets/ecb97ac5-209f-4057-a1c0-3f6eeaf98c98)
 
 # How to Log into DAP
 
@@ -39,11 +39,11 @@ To register a new website to DAP, agencies need to  follow these steps:
 
 2.  Select **Government-Wide Account.**
 
-![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/be6c2825-49b6-4a83-9a10-8a92bc661773)
+![screenshot of gov-wide account](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/be6c2825-49b6-4a83-9a10-8a92bc661773)
 
 # Join the Web Analytics Community!
 
-**Visit:** [digital.gov/communities/web-analytics-and-optimization](digital.gov/communities/web-analytics-and-optimization)
+**Visit:** [image of a drawing of people](digital.gov/communities/web-analytics-and-optimization)
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/2e2f6844-39ca-4630-928a-9135b003c1f7)
 
