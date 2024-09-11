@@ -18,13 +18,13 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > **Enable Youtube Video Tracking!**
 
 * DAP makes it easy to track Youtube Videos by simply adding a custom parameter (yt=true) in your DAP tag. 
-* Below is a modified tag that you need to use to begin tracking your YouTube videos as part of the DAP code. 
+* Below is an example of a modified tag that you need to use to begin tracking your YouTube videos as part of the DAP code.
 
 `<script id="_fed_an_ua_tag" text="" charset="" type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=CFPB&yt=true"></script>`
 
 ***
 
-### New Features:
+### New Features
 
 Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
@@ -34,12 +34,12 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 ***
 
-###  Office Hours:
+###  Office Hours
 
 DAP will host monthly office hours to provide support to federal agencies. 
 
 > [!NOTE] 
-> **Registration is ONLY open to federal employees and federal contractors users of DAP**
+> **Registration is ONLY open to federal employees and federal contractors who already have an active DAP account.**
 
 * Next Session: September 17, 2024 at 11:00 AM Eastern Time. 
 
@@ -56,7 +56,7 @@ DAP custom events tracking has a new function: gas4(). See [step by step instruc
 
 ***
 
-### New Features:
+### New Features
 
 Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
@@ -66,12 +66,12 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 ***
 
-###  Office Hours:
+###  Office Hours
 
 DAP will host monthly office hours to provide support to federal agencies. 
 
 > [!NOTE] 
-> **Registration is ONLY open to federal employees and federal contractors users of DAP**
+> **Registration is ONLY open to federal employees and federal contractors who already have an active DAP account.**
 
 * Next Session: August 20, 2024 at 11:00 AM Eastern Time. 
 
@@ -79,18 +79,18 @@ DAP will host monthly office hours to provide support to federal agencies.
 
 ***
 
-### Survey:
+### Survey: Help Us Make Your Data More Meaningful
 
 > [!NOTE] 
 > **Please ONLY take if you are a federal employee or federal contractor user of DAP**
 
-Take [this survey](https://touchpoints.app.cloud.gov/touchpoints/fc3c127a/submit)to help us expand tracking and reporting of agency video plays on government websites! 
+Take [this survey](https://touchpoints.app.cloud.gov/touchpoints/fc3c127a/submit) to help us expand tracking and reporting of agency video plays on government websites! 
 
 Your feedback will help ensure that DAP captures agency video plays and provides accurate and actionable data for agencies and the public!   
 
 ## July 2024 Newsletter
 
-### DAP Latest Release Update:
+### DAP Latest Release Update
 
 > [!IMPORTANT]
 > **DAP migrated to Google Analytics 4 (GA4)**
@@ -99,7 +99,7 @@ As of July 1, 2024 Google Analytics has stopped all access to Universal Analytic
 
 ***
 
-### New Features:
+### New Features
 
 Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
@@ -109,12 +109,12 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 ***
 
-### Office Hours:
+### Office Hours
 
 DAP will host monthly office hours to provide support to federal agencies. 
 
 > [!NOTE] 
-> **Registration is ONLY open to federal employees and federal contractors users of DAP**
+> **Registration is ONLY open to federal employees and federal contractors who already have an active DAP account.**
 
 * Next Session: July 15, 2024 at 11:00 AM Eastern Time
 
@@ -122,7 +122,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 
 ***
 
-### Survey:
+### Survey: Help Us Make Your Data More Meaningful
 
 > [!NOTE] 
 > **Please ONLY take if you are a federal employee or federal contractor user of DAP**
