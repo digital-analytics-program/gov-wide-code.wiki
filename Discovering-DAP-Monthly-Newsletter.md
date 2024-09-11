@@ -39,7 +39,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 DAP will host monthly office hours to provide support to federal agencies. 
 
 > [!NOTE] 
-> **Registration is ONLY open to federal employees and federal contractors who already have an active DAP account.**
+> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 * Next Session: September 17, 2024 at 11:00 AM Eastern Time. 
 
@@ -71,7 +71,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 DAP will host monthly office hours to provide support to federal agencies. 
 
 > [!NOTE] 
-> **Registration is ONLY open to federal employees and federal contractors who already have an active DAP account.**
+> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 * Next Session: August 20, 2024 at 11:00 AM Eastern Time. 
 
@@ -114,7 +114,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 DAP will host monthly office hours to provide support to federal agencies. 
 
 > [!NOTE] 
-> **Registration is ONLY open to federal employees and federal contractors who already have an active DAP account.**
+> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 * Next Session: July 15, 2024 at 11:00 AM Eastern Time
 
