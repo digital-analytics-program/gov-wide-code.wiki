@@ -24,6 +24,16 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ***
 
+### New Features:
+
+Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
+
+* Added "Is this page helpful?" survey on every page to collect page level feedback from the public on analytics.usa.gov!
+
+* Added screen resolution data! Screen resolution shows the break down of active users by the screen resolution, which is the width and height (in pixels) of the screen from which user activity originates. This data can be downloaded by [JSON](https://analytics.usa.gov/data/live/screen-resolution.json) or [CSV](https://analytics.usa.gov/data/live/screen-resolution.csv)
+
+***
+
 ###  Office Hours:
 
 DAP will host monthly office hours to provide support to federal agencies. 
