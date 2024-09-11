@@ -4,11 +4,33 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 
 # 2024
+* [September 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#september-2024-newsletter)
 
 * [August 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#august-2024-newsletter)
 
 * [July 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#july-2024-newsletter)
 
+## September 2024 Newsletter
+
+### DAP Latest Release Update
+
+> [!IMPORTANT]
+> **Enable Youtube Video Tracking!**
+
+DAP makes it easy to track Youtube Video but you need to use a custom parameter (yt=true) in your DAP tag. Below is a modified tag that you need to use to begin tracking your YouTube videos as part of the DAP code (see below). 
+
+`<script id="_fed_an_ua_tag" text="" charset="" type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=CFPB&yt=true"></script>`
+
+###  Office Hours:
+
+DAP will host monthly office hours to provide support to federal agencies. 
+
+> [!NOTE] 
+> **Registration is ONLY open to federal employees and federal contractors users of DAP**
+
+* Next Session: September 17, 2024 at 11:00 AM Eastern Time. 
+
+* [Registration Required](https://gsa.zoomgov.com/meeting/register/vJIsduysrTgiGiKwGBCvZ4-RHsnOYS_0CY8) (Federal government employees and federal contractors ONLY).
 
 ## August 2024 Newsletter
 
