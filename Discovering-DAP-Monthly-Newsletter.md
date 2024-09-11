@@ -132,4 +132,4 @@ Please [take this survey](https://touchpoints.app.cloud.gov/touchpoints/d95bc673
 
 
 ***
-#### For questions, please email dap@helpdesk.gov
+#### For questions, please email dap@gsa.gov
