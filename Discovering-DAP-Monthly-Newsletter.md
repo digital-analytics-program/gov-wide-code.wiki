@@ -18,6 +18,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > **Enable Youtube Video Tracking!**
 
 * DAP makes it easy to track Youtube Videos by simply adding a custom parameter (yt=true) in your DAP tag. 
+
 * Below is an example of a modified tag that you need to use to begin tracking your YouTube videos as part of the DAP code.
 
 `<script id="_fed_an_ua_tag" text="" charset="" type="text/javascript" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=CFPB&yt=true"></script>`
