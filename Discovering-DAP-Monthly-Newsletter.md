@@ -52,7 +52,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 > [!IMPORTANT]
 > **Changes to the DAP Custom Event Tracking**
 
-DAP custom events tracking has a new function: gas4(). See [step by step instructions for updating the gas4() here.](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking)
+* DAP custom events tracking has a new function: gas4(). See [step by step instructions for updating the gas4() here.](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking)
 
 ***
 
