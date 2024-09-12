@@ -4,7 +4,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 
 # 2024
-* [September 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#september-2024-newsletter)
+* [September 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#september-2024-newsletter)
 
 * [August 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#august-2024-newsletter)
 
