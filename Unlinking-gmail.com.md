@@ -1,4 +1,4 @@
-This page provides instructions for 1) unlinking user's personal email accounts from their .gov/.mil email addresses and, 2) associating user's .gov/.mil account with Google. The Digital Analytics Program (DAP) grants access **ONLY** to emails with the ".gov" or ".mil" domain.
+This page provides instructions for unlinking user's personal email accounts from their .gov/.mil email addresses and associating user's .gov/.mil account with Google. The Digital Analytics Program (DAP) grants access **ONLY** to emails with the ".gov" or ".mil" domain.
 
 # Steps to unlink gmail.com:
 
