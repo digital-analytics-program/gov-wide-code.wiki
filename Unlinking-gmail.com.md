@@ -17,7 +17,7 @@ Step
 
 ![screenshot showing step 4 instructions](https://github.com/user-attachments/assets/10e1a58a-fb96-4a73-aa6d-990056106ec7)
 
-Step 5: Save
+**Step 5:** Save
 
 After this, your personal gmail.com and your .gov/.mil accounts should no longer be linked. Next, associate your .gov email address with Google following the instructions below:
 
