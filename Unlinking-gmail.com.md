@@ -1,5 +1,5 @@
 
-This page has instructions for how to unlink your personal and .gov email addresses and how to make a new Google Account using your .gov address. The Digital Analytics Program (DAP) grants access **ONLY ** to emails with the ".gov" domain.
+This page has instructions for how to unlink your personal and .gov email addresses and how to make a new Google Account using your .gov address. The Digital Analytics Program (DAP) grants access **ONLY** to emails with the ".gov" domain.
 
 # Steps to unlink gmail.com:
 
@@ -23,7 +23,7 @@ After this, your personal gmail.com and your .gov/.mil accounts should no longer
 
 # Steps to associate your .gov email address with Google:
 
-*  **Step 1:** Click on [this link](https://accounts.google.com/lifecycle/steps/signup/name?ddm=0&dsh=S-1021115164:1727112158380190&flowEntry=SignUp&flowName=GlifWebSignIn&hl=en&TL=APps6eabASy1pgqCW5UgwlkRjrOSCcMEnL8XImFMvwuxC4q5Y5V3u9FXetusk2cs) and fill out the form. 
+ **Step 1:** Click on [this link](https://accounts.google.com/lifecycle/steps/signup/name?ddm=0&dsh=S-1021115164:1727112158380190&flowEntry=SignUp&flowName=GlifWebSignIn&hl=en&TL=APps6eabASy1pgqCW5UgwlkRjrOSCcMEnL8XImFMvwuxC4q5Y5V3u9FXetusk2cs) and fill out the form. 
 
 > **Note:** Please do not create a new gmail.com address. Only fill out the boxes in red below.
 
