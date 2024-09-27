@@ -18,11 +18,11 @@ For agencies using DAP code with parallel-tracking or “pua” (stands for Para
 
 Replace the “pua” parameter and account information (example only) 
 
-<script async type="text/javascript" id="_fed_an_ua_tag" src=https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DHS&**pua=UA-000000-0**></script>
+<script async type="text/javascript" id="_fed_an_ua_tag" src=https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DHS&pua=UA-000000-0></script>
 
 with “pga4” parameter and account information (example only)
 
-<script async type="text/javascript" id="_fed_an_ua_tag" src=https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DHS&**pga4=G-111111**></script>
+<script async type="text/javascript" id="_fed_an_ua_tag" src=https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DHS&pga4=G-111111></script>
 
 ## Instruction for finding **your independent GA4 Measurement ID** (example only):
 
