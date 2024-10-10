@@ -1,4 +1,4 @@
-# Features Now Incorporated into the DAP GA Code : V 8.3 September 25, 2024
+# Latest Release: V 8.3 September 25, 2024
 
 * New : HTML 5 Video/Audio Tracker: New functionality was added to track HTML5 Video/Audio. The tracker is on by default, However use can turn in off using a custom parameter "htmlvideo".
 
