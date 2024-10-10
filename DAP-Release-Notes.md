@@ -1,21 +1,10 @@
-# Features Now Incorporated into the DAP GA Code
+# Features Now Incorporated into the DAP GA Code : V 8.3 September 25, 2024
 
-1. Removed : Google Universal Analytics tracking has been removed from the DAP Code
+* New : HTML 5 Video/Audio Tracker: New functionality was added to track HTML5 Video/Audio. The tracker is on by default, However use can turn in off using a custom parameter "htmlvideo".
 
-2. Update : Lowercase enforcement of the page location parameter.
+* New: : Added new parameter htmlvideo to enable and disable HTML5 media tracking.
 
-3. Update : Updated the architect and the code of PII redaction to allow additional cases were redacted in the previous versions. (Refer Slide 57)
+* Update : Modified ytm parameter to set milestone value for YouTube and HTML5 media Tracker. This parameter accept 10.20, and 25, If set to any value other than the preset list (10,20,25), it'll be defaulted to 25.
 
-4. Update : Added dapdev=true as a script reference parameter to enable DEV mode in addition to the current functionality, (dap-dev-env=true query string parameter) (Refer Slide 9)
+* Update : The DAP code was updated to prevent its variables leak into, polluting, and potentially conflict with other variables in the global scope of whatever page the script is included in. This update also fixed the problem where the minifier didn't try to "mangle" (i.e. shorten) top-level variables, which was limiting how much the code can be minified.
 
-5. Update: Minor update YouTube Tracker to improve data collection quality.
-
-6. New : Added new interface function called gas4() to facilitate the  tracking of the newly introduced custom GA4 events and to replace the old gas() function, which will be deprecated in the coming version.   
-
-7. New: Backward compatibility for the GAS function to allow agencies to move the new custom tracking code.
-
-8. New : Added new custom dimension using_parallel_tracker to identify whether an agency uses parallel tracker.(pua or pga4 or none).
-
-9. New : Allowed updating the parallel tracker custom dimension names for GA4 
-
-10. New : Added new utility functions to support the transition including validating custom dimension and event names to align with the allowed naming convention. (alphanumeric characters or underscores only and they must start only with an alphabetic character)
