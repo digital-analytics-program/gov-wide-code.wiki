@@ -1,6 +1,6 @@
 # Latest Release: V 8.3 September 25, 2024
 
-* New : HTML 5 Video/Audio Tracker: New functionality was added to track HTML5 Video/Audio. The tracker is on by default, However use can turn in off using a custom parameter "htmlvideo".
+* New : HTML 5 Video/Audio Tracker: New functionality was added to track HTML5 Video/Audio. The tracker is on by default, however users can turn in off using a custom parameter "htmlvideo".
 
 * New: : Added new parameter htmlvideo to enable and disable HTML5 media tracking.
 
