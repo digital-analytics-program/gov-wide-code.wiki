@@ -22,27 +22,12 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * This blog was a collaboration between DAP and NPS that discusses the value of combining DAP and [Touchpoints](https://touchpoints.digital.gov/) customer feedback data to better serve customers.
 
 ***
+### DAP Latest Release Update
 
 > [!IMPORTANT]
 > **NEW: Added HTML5 Media Tracker!**
 
 * New functionality was added to track HTML5 Video/Audio. The tracker is turned on by default, however users can turn in off using a custom parameter called "htmlvideo" to enable or disable HTML5 media tracking.
-
-***
-
-### New Features
-
-Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
-
-* New reports added on analytics.usa.gov!
-
- - File Downloads by Extension
-
-* New definitions added on analytics.usa.gov!
-
- - Screen Resolution
- - Total Views
- - Total Users
 
 ***
 
