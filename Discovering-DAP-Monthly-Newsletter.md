@@ -4,11 +4,59 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 
 # 2024
+* [October 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#october-2024-newsletter)
+
 * [September 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#september-2024-newsletter)
 
 * [August 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#august-2024-newsletter)
 
 * [July 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#july-2024-newsletter)
+
+## October 2024 Newsletter
+
+### New Blog
+> [!IMPORTANT]
+> **National Park Services (NPS) Blog!**
+
+*  Check out this new blog titled " [Making targeted improvements to NPS.gov: A case study from the National Park Service](https://digital.gov/2024/10/11/making-targeted-improvements-to-nps-gov-a-case-study-from-the-national-park-service/)".
+* This blog was a collaboration between DAP and NPS that discusses the value of combining DAP and [Touchpoints](https://touchpoints.digital.gov/) customer feedback data to better serve customers.
+
+***
+
+> [!IMPORTANT]
+> **NEW: Added HTML5 Media Tracker!**
+
+* New functionality was added to track HTML5 Video/Audio. The tracker is turned on by default, however users can turn in off using a custom parameter called "htmlvideo" to enable or disable HTML5 media tracking.
+
+***
+
+### New Features
+
+Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
+
+* New reports added on analytics.usa.gov!
+
+ - File Downloads by Extension
+
+* New definitions added on analytics.usa.gov!
+
+ - Screen Resolution
+ - Total Views
+ - Total Users
+
+***
+
+###  Office Hours
+
+DAP will host monthly office hours to provide support to federal agencies. 
+
+> [!NOTE] 
+> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
+
+* Next Session: October 22, 2024 at 11:00 AM Eastern Time. 
+
+* [Registration Required](https://gsa.zoomgov.com/meeting/register/vJIsc-2qrjIqGUzddtdbJbYVMlDhCsse7dA) (Federal government employees and federal contractors ONLY).
+
 
 ## September 2024 Newsletter
 
