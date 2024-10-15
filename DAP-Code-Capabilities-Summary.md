@@ -108,7 +108,7 @@ htmlvideo | boolean | true | Enable/Disable HTML5 Video/AudioTracker | HTML5 med
 
 </b>
 
-'<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>'
+`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>`
 
 ## Configure YouTube video / HTML5 Media Milestones
 
