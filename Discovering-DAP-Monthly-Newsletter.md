@@ -25,10 +25,12 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### DAP Latest Release Update
 
 > [!IMPORTANT]
-> **NEW: Added HTML5 Media Tracker!**
+> **NEW: Added Automatic HTML5 Media Tracker!**
 
-* New functionality was added to track HTML5 Video/Audio. The tracker is turned on by default, however users can turn in off using a custom parameter called "htmlvideo" to enable or disable HTML5 media tracking.
+* New functionality was added to automatically track HTML5 Media interactions. 
+* The tracker is turned on by default, however users can disable it by setting the default value of the "htmlvideo" parameter to “false”. Please see the code snippet as an example of how to disable the html5 video/audio tracker.
 
+> <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>
 ***
 
 ###  Office Hours
