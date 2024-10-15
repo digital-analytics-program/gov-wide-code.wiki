@@ -18,7 +18,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **National Park Services (NPS) Blog!**
 
-*  Check out this new blog titled " [Making targeted improvements to NPS.gov: A case study from the National Park Service](https://digital.gov/2024/10/11/making-targeted-improvements-to-nps-gov-a-case-study-from-the-national-park-service/)".
+*  Check out this new blog titled "[Making targeted improvements to NPS.gov: A case study from the National Park Service](https://digital.gov/2024/10/11/making-targeted-improvements-to-nps-gov-a-case-study-from-the-national-park-service/)".
 * This blog was a collaboration between DAP and NPS that discusses the value of combining DAP and [Touchpoints](https://touchpoints.digital.gov/) customer feedback data to better serve customers.
 
 ***
