@@ -29,13 +29,18 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 * New functionality was added to automatically track HTML5 Media interactions. 
 * The tracker is turned on by default, however users can disable it by setting the default value of the "htmlvideo" parameter to “false”. Please see the code snippet below as an example of how to disable the html5 video/audio tracker and visit [our wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Capabilities-Summary#automatic-html5-media-tracking) for more information.
-* For more information, visit our [Release Notes](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes)
+* For more information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes)
 
 > <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>
 ***
 ### What's New in Google Analytics
-* **Realtime pages report:** The new Realtime pages report shows you which pages on your website or app are currently being viewed and how many users are on each page. Use this information to identify popular content, assess marketing campaign performance, and quickly address any website or app issues. [Learn more about the Realtime pages report](https://support.google.com/analytics/answer/15315925)
-* **GA360 unsampled quota enhancements and API:** Google Analytics 360 users now have access to significantly more unsampled data in the interface and soon through the API as well. Daily quotas have increased to 20,000 tokens and per-query tokens to 5,000.
+> [!IMPORTANT]
+> **Realtime Pages Report:**
+* The new realtime pages report shows you which pages on your website or app are currently being viewed and how many users are on each page. Use this information to identify popular content, assess marketing campaign performance, and quickly address any website or app issues. [Learn more about the Realtime pages report](https://support.google.com/analytics/answer/15315925)
+
+> [!IMPORTANT]
+> **GA360 Unsampled Quota Enhancements and API:**
+* Google Analytics 360 users now have access to significantly more unsampled data in the interface and soon through the API as well. Daily quotas have increased to 20,000 tokens and per-query tokens to 5,000.
 ***
 
 ###  Office Hours
