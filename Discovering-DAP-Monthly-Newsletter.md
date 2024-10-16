@@ -41,6 +41,18 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **GA360 Unsampled Quota Enhancements and API:**
 * Google Analytics 360 users now have access to significantly more unsampled data in the interface and soon through the API as well. Daily quotas have increased to 20,000 tokens and per-query tokens to 5,000.
+
+***
+
+### New Features on analytics.usa.gov
+
+Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
+
+* Added "Top Screen Resolutions" data and visual under the "User Device Demographics" section. Screen resolution is the width and height (in pixels) of the screen from which user activity originates.
+
+![Screenshot image showing the new feature of top screen resolution added on analytics.usa.gov](https://github.com/user-attachments/assets/10d818db-db7b-4264-ac5d-daf521da705c)
+
+
 ***
 
 ###  Office Hours
