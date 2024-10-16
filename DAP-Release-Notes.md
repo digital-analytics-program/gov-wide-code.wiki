@@ -1,4 +1,6 @@
-# Latest Release: V 8.3 September 25, 2024
+# To learn about releases for Google Analytics, please visit [What's New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=10904434349438998383-NA).
+
+# DAP Latest Release: V 8.3 September 25, 2024
 
 * New : HTML 5 Video/Audio Tracker: New functionality was added to track HTML5 Video/Audio. The tracker is on by default, however users can turn in off using a custom parameter "htmlvideo".
 
