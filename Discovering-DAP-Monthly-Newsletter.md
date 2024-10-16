@@ -29,7 +29,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 * New functionality was added to automatically track HTML5 Media interactions. 
 * The tracker is turned on by default, however users can disable it by setting the default value of the "htmlvideo" parameter to “false”. Please see the code snippet below as an example of how to disable the html5 video/audio tracker and visit [our wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Capabilities-Summary#automatic-html5-media-tracking) for more information.
-* For more information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes)
+* For more information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes).
 
 > <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>
 ***
