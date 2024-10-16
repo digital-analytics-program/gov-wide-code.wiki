@@ -22,6 +22,10 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * This blog was a collaboration between DAP and NPS that discusses the value of combining DAP and [Touchpoints](https://touchpoints.digital.gov/) customer feedback data to better serve customers.
 
 ***
+### What's New in Google Analytics
+* **Realtime pages report:** The new Realtime pages report shows you which pages on your website or app are currently being viewed and how many users are on each page. Use this information to identify popular content, assess marketing campaign performance, and quickly address any website or app issues. [Learn more about the Realtime pages report](https://support.google.com/analytics/answer/15315925)
+* **GA360 unsampled quota enhancements and API:** Google Analytics 360 users now have access to significantly more unsampled data in the interface and soon through the API as well. Daily quotas have increased to 20,000 tokens and per-query tokens to 5,000.
+***
 ### DAP Latest Release Update
 
 > [!IMPORTANT]
