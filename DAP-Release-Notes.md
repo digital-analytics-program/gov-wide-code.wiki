@@ -1,4 +1,4 @@
-# To learn about releases for Google Analytics, please visit [What's New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=10904434349438998383-NA).
+## To learn about releases for Google Analytics, please visit [What's New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=10904434349438998383-NA).
 
 # DAP Latest Release: V 8.3 September 25, 2024
 
