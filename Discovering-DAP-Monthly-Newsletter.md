@@ -72,7 +72,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 
 ###  Coming soon
 > [!NOTE] 
-> * The DAP team will be conducting an in-depth analysis to assess the accuracy of the DAP code implementation on federal government websites.  We will share the results to the analysis as well as next steps to ensure accuracy and compliance for federal agencies participating in DAP.
+> * The DAP team is conducting an in-depth analysis to assess the accuracy of the DAP code implementation on federal government websites.  We will share the results to the analysis as well as next steps to ensure accuracy and compliance for federal agencies participating in DAP.
 
 ***
 
