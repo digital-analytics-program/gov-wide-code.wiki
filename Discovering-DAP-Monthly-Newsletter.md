@@ -37,7 +37,6 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 * For more information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes).
 
-> <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>
 
 ### What's New in Google Analytics
 > [!IMPORTANT]
@@ -59,6 +58,10 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 * Added "Top Screen Resolutions" data and visual under the "User Device Demographics" section. Screen resolution is the width and height (in pixels) of the screen from which user activity originates.
 
 ![Screenshot image showing the new feature of top screen resolution added on analytics.usa.gov](https://github.com/user-attachments/assets/5ee2aa67-c5b5-40a8-82dc-5c33def158e2)
+
+###  Coming soon
+
+* The DAP team will be conducting an in-depth analysis to assess the accuracy of the DAP code implementation on federal government websites.  We will share the results to the analysis as well as next steps to ensure accuracy and compliance for federal agencies participating in DAP.
 
 ###  Office Hours
 
