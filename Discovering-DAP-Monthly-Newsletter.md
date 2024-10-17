@@ -63,7 +63,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 DAP will host monthly office hours to provide support to federal agencies. 
 
-> [!NOTE] 
+> [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 * Next Session: October 22, 2024 at 11:00 AM Eastern Time. 
@@ -71,8 +71,8 @@ DAP will host monthly office hours to provide support to federal agencies.
 * [Registration Required](https://gsa.zoomgov.com/meeting/register/vJIsc-2qrjIqGUzddtdbJbYVMlDhCsse7dA) (Federal government employees and federal contractors ONLY).
 
 ###  Coming soon
-
-* The DAP team will be conducting an in-depth analysis to assess the accuracy of the DAP code implementation on federal government websites.  We will share the results to the analysis as well as next steps to ensure accuracy and compliance for federal agencies participating in DAP.
+> [!NOTE] 
+> * The DAP team will be conducting an in-depth analysis to assess the accuracy of the DAP code implementation on federal government websites.  We will share the results to the analysis as well as next steps to ensure accuracy and compliance for federal agencies participating in DAP.
 
 ***
 
