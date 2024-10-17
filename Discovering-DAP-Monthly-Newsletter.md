@@ -53,7 +53,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 * Added "Top Screen Resolutions" data and visual under the "User Device Demographics" section. Screen resolution is the width and height (in pixels) of the screen from which user activity originates.
 
-![Screenshot image showing the new feature of top screen resolution added on analytics.usa.gov](https://github.com/user-attachments/assets/10d818db-db7b-4264-ac5d-daf521da705c)
+![Screenshot image showing the new feature of top screen resolution added on analytics.usa.gov](https://github.com/user-attachments/assets/a69c7178-76b6-4d47-994c-d1fc795ba0f0)
 
 ###  Office Hours
 
