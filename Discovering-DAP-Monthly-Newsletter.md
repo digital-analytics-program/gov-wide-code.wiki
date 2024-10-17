@@ -59,10 +59,6 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 ![Screenshot image showing the new feature of top screen resolution added on analytics.usa.gov](https://github.com/user-attachments/assets/5ee2aa67-c5b5-40a8-82dc-5c33def158e2)
 
-###  Coming soon
-
-* The DAP team will be conducting an in-depth analysis to assess the accuracy of the DAP code implementation on federal government websites.  We will share the results to the analysis as well as next steps to ensure accuracy and compliance for federal agencies participating in DAP.
-
 ###  Office Hours
 
 DAP will host monthly office hours to provide support to federal agencies. 
@@ -73,6 +69,10 @@ DAP will host monthly office hours to provide support to federal agencies.
 * Next Session: October 22, 2024 at 11:00 AM Eastern Time. 
 
 * [Registration Required](https://gsa.zoomgov.com/meeting/register/vJIsc-2qrjIqGUzddtdbJbYVMlDhCsse7dA) (Federal government employees and federal contractors ONLY).
+
+###  Coming soon
+
+* The DAP team will be conducting an in-depth analysis to assess the accuracy of the DAP code implementation on federal government websites.  We will share the results to the analysis as well as next steps to ensure accuracy and compliance for federal agencies participating in DAP.
 
 ***
 
