@@ -33,6 +33,8 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 * The tracker is turned on by default, however users can disable it by setting the default value of the "htmlvideo" parameter to “false”. Please see the code snippet below as an example of how to disable the html5 video/audio tracker and visit [our wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Capabilities-Summary#automatic-html5-media-tracking) for more information.
 
+> <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>
+
 * For more information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes).
 
 > <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>
@@ -48,7 +50,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **GA360 Unsampled Quota Enhancements and API:**
 
-* Google Analytics 360 users now have access to significantly more unsampled data in the interface and soon through the API as well. Daily quotas have increased to 20,000 tokens and per-query tokens to 5,000.
+* Google Analytics 360 users now have access to significantly more unsampled data in the interface. Daily quotas have increased from 12,500 to 20,000 tokens and the limit per-query increased from 2,500 to 5,000 tokens.
 
 ### New Features on analytics.usa.gov
 
