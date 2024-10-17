@@ -101,7 +101,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 DAP will host monthly office hours to provide support to federal agencies. 
 
-> [!NOTE] 
+> [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 * Next Session: September 17, 2024 at 11:00 AM Eastern Time. 
@@ -131,7 +131,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 DAP will host monthly office hours to provide support to federal agencies. 
 
-> [!NOTE] 
+> [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 * Next Session: August 20, 2024 at 11:00 AM Eastern Time. 
@@ -140,7 +140,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 
 ### Survey: Help Us Make Your Data More Meaningful
 
-> [!NOTE] 
+> [!CAUTION] 
 > **Please ONLY take if you are a federal employee or federal contractor user of DAP**
 
 Take [this survey](https://touchpoints.app.cloud.gov/touchpoints/fc3c127a/submit) to help us expand tracking and reporting of agency video plays on government websites! 
@@ -170,7 +170,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 DAP will host monthly office hours to provide support to federal agencies. 
 
-> [!NOTE] 
+> [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 * Next Session: July 15, 2024 at 11:00 AM Eastern Time
@@ -179,7 +179,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 
 ### Survey: Help Us Make Your Data More Meaningful
 
-> [!NOTE] 
+> [!CAUTION] 
 > **Please ONLY take if you are a federal employee or federal contractor user of DAP**
 
 Please [take this survey](https://touchpoints.app.cloud.gov/touchpoints/d95bc673/submit) to help us understand your needs to access historical Universal Analytics data.
