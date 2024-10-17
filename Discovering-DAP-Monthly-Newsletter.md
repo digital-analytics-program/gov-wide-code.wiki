@@ -21,6 +21,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > **National Park Services (NPS) Blog!**
 
 *  Check out this new blog titled "[Making targeted improvements to NPS.gov: A case study from the National Park Service](https://digital.gov/2024/10/11/making-targeted-improvements-to-nps-gov-a-case-study-from-the-national-park-service/)".
+
 * This blog was a collaboration between DAP and NPS that discusses the value of combining DAP and [Touchpoints](https://touchpoints.digital.gov/) customer feedback data to better serve customers.
 
 ### DAP Latest Release Update
@@ -41,6 +42,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > **Realtime Pages Report:**
 
 * The new realtime pages report shows you which pages on your website or app are currently being viewed and how many users are on each page. Use this information to identify popular content, assess marketing campaign performance, and quickly address any website or app issues. [Learn more about the Realtime pages report](https://support.google.com/analytics/answer/15315925).
+
 * The DAP team is planning on adding some features of this new reporting functionality on analytics.usa.gov.
 
 > [!IMPORTANT]
