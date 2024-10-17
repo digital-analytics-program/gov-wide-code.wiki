@@ -40,7 +40,8 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **Realtime Pages Report:**
 
-* The new realtime pages report shows you which pages on your website or app are currently being viewed and how many users are on each page. Use this information to identify popular content, assess marketing campaign performance, and quickly address any website or app issues. [Learn more about the Realtime pages report](https://support.google.com/analytics/answer/15315925)
+* The new realtime pages report shows you which pages on your website or app are currently being viewed and how many users are on each page. Use this information to identify popular content, assess marketing campaign performance, and quickly address any website or app issues. [Learn more about the Realtime pages report](https://support.google.com/analytics/answer/15315925).
+* The DAP team is planning on adding some features of this new reporting functionality on analytics.usa.gov.
 
 > [!IMPORTANT]
 > **GA360 Unsampled Quota Enhancements and API:**
@@ -53,7 +54,7 @@ Check out new features on [analytics.usa.gov](http://analytics.usa.gov/)
 
 * Added "Top Screen Resolutions" data and visual under the "User Device Demographics" section. Screen resolution is the width and height (in pixels) of the screen from which user activity originates.
 
-![Screenshot image showing the new feature of top screen resolution added on analytics.usa.gov](https://github.com/user-attachments/assets/a69c7178-76b6-4d47-994c-d1fc795ba0f0)
+![Screenshot image showing the new feature of top screen resolution added on analytics.usa.gov](https://github.com/user-attachments/assets/5ee2aa67-c5b5-40a8-82dc-5c33def158e2)
 
 ###  Office Hours
 
