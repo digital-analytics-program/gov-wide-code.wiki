@@ -66,7 +66,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 > [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
-* Next Session: October 22, 2024 at 11:00 AM Eastern Time. 
+* Next Session: October 22, 2024 at 1:00 PM Eastern Time. 
 
 * [Registration Required](https://gsa.zoomgov.com/meeting/register/vJIsc-2qrjIqGUzddtdbJbYVMlDhCsse7dA) (Federal government employees and federal contractors ONLY).
 
