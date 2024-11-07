@@ -84,7 +84,7 @@ Note: You can add multiple additional file types by setting the exts parameter t
 
 `<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&exts=psd"></script>`
 
-## Automatic YouTube Tracking
+## YouTube Tracking
 
 By default, the DAP Code does not automatically track YouTube video interactions. You can enable this by setting the default value of the yt parameter to “true”. Possible YouTube interactions include play, pause, and finish, as well as tracking the % of the video completed on configured milestones defaulted to every 25% of the video duration.
 
