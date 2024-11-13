@@ -19,16 +19,23 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ## November 2024 Newsletter
 
 ### Analysis: Assessment of the Accuracy of the DAP Code Implementation on Federal Government Websites
-#### Scope of Assessment
-Since DAP started, over 40 versions of the DAP code have been released. As Google phased out Universal Analytics in July 2024, DAP moved to Google Analytics 4 (GA4). Despite communication efforts, not all government websites have updated their DAP code, and some still use older tracking methods or incorrect parameters, making it hard to track data consistently.The assessment investigated how many federal websites have updated to the latest DAP code. The findings of the assessment answer the following 3 questions;
-1. How many websites use the most recent DAP code?
-2. How many websites use parallel GA4 tracking?
-3. How many websites use agency and subagency parameters for accurate reporting?
+
+Following the migration to a new web analytics platform (GA4) and sunset of Universal Analytics in June 2024, the DAP team conducted its first comprehensive government-wide DAP code implementation assessment using Site Scanning weekly snapshot data. The purpose of this assessment was to examine the DAP code implementation across all of the participating federal government websites and produce a set of specific recommendations and calls to action for participating agencies.  
+
+#### Objectives of the Assessment   
+1. DAP code version(s) on DAP-participating websites
+2. The use of DAP code with Agency Parallel GA Tracking on DAP-participating websites
+3. The use of Agency/subagency parameters on DAP-participating websites
+4. How many websites should be participating in DAP at this time, but are not?
+
 #### Assessment Key Findings
-* Over 80% of websites use the latest DAP code.
-* About 5% of websites use the correct parallel GA4 tracking and about 7% of websites are still using parallel UA tracking.
-*  16% of websites do not have agency parameters, and over 50% are missing subagency parameters.
-* Naming conventions for agencies and subagencies vary, leading to inconsistent data.
+* **DAP Code Latest Version Updates**: More than 80% of websites with the DAP tag use the latest DAP code version(s).
+* **Agency Parameters**: 84% of participating in DAP websites use agency parameters 
+* **Subagency Parameters**: 53% of websites participating in DAP (4,438 websites) do not use subagency parameters. 
+> Those that use subagency parameters, showed inconsistent naming conventions for organizational hierarchy and abbreviation. It is important to note that subagency parameters are optional as they do not apply to all websites.
+* **Parallel Tracking**: Nearly 11% of websites (886 websites) use parallel tracking, leveraging the DAP code to send data to their local GA account in parallel. 
+> However, nearly half of those websites have not updated from Universal Analytics to GA4 for their parallel tracking, so they are not collecting any web analytics in their local GA account.
+**DAP Website Participation Compliance**: Federal agencies self-reported to OMB/OFCIO that only one-third (5,300) of the 15,459 publicly discoverable websites in the Site Scanning file were public-facing (hence required to participate in DAP). Notably, the DAP tag was detected on only 62% (3,288) of those, but appeared on 5,036 other websites that agencies marked as either non-public (356) or provided no information at all (4,680).
 #### Next Steps
 The DAP team will:
 * Work with agencies to update outdated DAP code.
