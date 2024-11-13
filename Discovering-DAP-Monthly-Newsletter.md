@@ -18,33 +18,39 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ## November 2024 Newsletter
 
+### Analysis: Assessment of the Accuracy of the DAP Code Implementation on Federal Government Websites
+#### Scope of Assessment
+Since DAP started, over 40 versions of the DAP code have been released. As Google phased out Universal Analytics in July 2024, DAP moved to Google Analytics 4 (GA4). Despite communication efforts, not all government websites have updated their DAP code, and some still use older tracking methods or incorrect parameters, making it hard to track data consistently.The assessment investigated how many federal websites have updated to the latest DAP code. The findings of the assessment answer the following 3 questions;
+1. How many websites use the most recent DAP code?
+2. How many websites use parallel GA4 tracking?
+3. How many websites use agency and subagency parameters for accurate reporting?
+#### Assessment Key Findings
+* Over 80% of websites use the latest DAP code.
+* About 5% of websites use the correct parallel GA4 tracking and about 7% of websites are still using parallel UA tracking.
+*  16% of websites do not have agency parameters, and over 50% are missing subagency parameters.
+* Naming conventions for agencies and subagencies vary, leading to inconsistent data.
+#### Next Steps
+The DAP team will:
+* Work with agencies to update outdated DAP code.
+> [!IMPORTANT]
+> **Check Your DAP Code Version**: [Instructions for how to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
+*  Help standardize agency and subagency parameters for better data tracking.
+
 ### What's New on analytics.usa.gov
-
-* Check out the new [About page on analytics.usa.gov](https://analytics.usa.gov/about).
-
 * All the user demographic reports have been updated based on either active users or total users metrics. The user demographics reports can be [downloaded by JSON or CSV](https://analytics.usa.gov/data). 
 
-* Take this short survey to help us better understand how the analytics.usa.gov website can better meet your needs!
-
 ###  Office Hours
-
 DAP will host monthly office hours to provide support to federal agencies. 
-
 * Next Session: November 19, 2024 11:00 am Eastern Time. 
-
 * [Registration Required](https://gsa.zoomgov.com/meeting/register/vJItd-quqDwuGU2GZ3c6SLT4A0THN91ayeU) (Federal government employees and federal contractors ONLY).
 
 > [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
-
-
-
 ### Latest Release Updates
-
-* For  information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes).
-
-* For  information on Google Analytics releases, please visit [What’s New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=10904434349438998383-NA#110724).
+* For information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes).
+* For information on analytics.usa.gov latest release, please visit our [Release Notes](https://github.com/18F/analytics.usa.gov/releases).
+* For information on Google Analytics releases, please visit [What’s New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=10904434349438998383-NA#110724).
 
 
 ## October 2024 Newsletter
