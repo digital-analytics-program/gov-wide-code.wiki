@@ -18,17 +18,11 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ## November 2024 Newsletter
 
-### What's New in analytics.usa.gov
+### What's New on analytics.usa.gov
 
-*All the user demographic reports have been updated based on either active users or total users metrics. The user demographics reports can be [downloaded by JSON or CSV](https://analytics.usa.gov/data). 
+* Check out the new [About page on analytics.usa.gov](https://analytics.usa.gov/about).
 
-> [!IMPORTANT]
-> **New: About Page:**
-
-*Check out the new [About page on analytics.usa.go](https://analytics.usa.gov/about).
-
-> [!IMPORTANT]
-> **User Feedback:**
+* All the user demographic reports have been updated based on either active users or total users metrics. The user demographics reports can be [downloaded by JSON or CSV](https://analytics.usa.gov/data). 
 
 * Take this short survey to help us better understand how the analytics.usa.gov website can better meet your needs!
 
@@ -36,45 +30,14 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 DAP will host monthly office hours to provide support to federal agencies. 
 
-> [!CAUTION] 
-> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
-
 * Next Session: November 19, 2024 11:00 am Eastern Time. 
 
 * [Registration Required](https://gsa.zoomgov.com/meeting/register/vJItd-quqDwuGU2GZ3c6SLT4A0THN91ayeU) (Federal government employees and federal contractors ONLY).
 
-
-### Latest Release Updates
-
-* For  information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes).
-
-* For  information on Google Analytics releases, please visit [What’s New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=10904434349438998383-NA#110724).
-## November 2024 Newsletter
-
-### What's New in analytics.usa.gov
-
-*All the user demographic reports have been updated based on either active users or total users metrics. The user demographics reports can be [downloaded by JSON or CSV](https://analytics.usa.gov/data). 
-
-> [!IMPORTANT]
-> **New: About Page:**
-
-*Check out the new [About page on analytics.usa.go](https://analytics.usa.gov/about).
-
-> [!IMPORTANT]
-> **User Feedback:**
-
-* Take this short survey to help us better understand how the analytics.usa.gov website can better meet your needs!
-
-###  Office Hours
-
-DAP will host monthly office hours to provide support to federal agencies. 
-
 > [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
-* Next Session: November 19, 2024 11:00 am Eastern Time. 
 
-* [Registration Required](https://gsa.zoomgov.com/meeting/register/vJItd-quqDwuGU2GZ3c6SLT4A0THN91ayeU) (Federal government employees and federal contractors ONLY).
 
 
 ### Latest Release Updates
