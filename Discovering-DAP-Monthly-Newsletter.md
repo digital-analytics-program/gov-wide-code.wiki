@@ -37,6 +37,7 @@ The DAP team will:
 *  Help standardize agency and subagency parameters for better data tracking.
 
 ### What's New on analytics.usa.gov
+* Check out the new [About page on analytics.usa.gov](http://analytics.usa.gov/about)!
 * All the user demographic reports have been updated based on either active users or total users metrics. The user demographics reports can be [downloaded by JSON or CSV](https://analytics.usa.gov/data). 
 
 ###  Office Hours
