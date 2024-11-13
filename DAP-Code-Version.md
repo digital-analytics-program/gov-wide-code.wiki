@@ -22,4 +22,4 @@ dap_version | AL | The DAP code version that was detected
 ![screenshot of Site Scanning data displaying how to check the DAP code version](https://github.com/user-attachments/assets/3c065bc8-730a-49f5-86d5-d9ff111a6425)
 
 > [!IMPORTANT]
-> **As of November 7, 2024, the lasted DAP Version is 8.4**
+> **As of November 7, 2024, the lastet DAP Version is 8.4**
