@@ -47,6 +47,7 @@ The DAP team will:
 ### What's New on analytics.usa.gov
 * Check out the new [About page on analytics.usa.gov](http://analytics.usa.gov/about)!
 * All the user demographic reports have been updated based on either active users or total users metrics. The user demographics reports can be [downloaded by JSON or CSV](https://analytics.usa.gov/data). 
+* Help us improve the website by taking this [short survey](https://touchpoints.app.cloud.gov/touchpoints/9ba383fd/submit)
 
 ###  Office Hours
 DAP will host monthly office hours to provide support to federal agencies. 
