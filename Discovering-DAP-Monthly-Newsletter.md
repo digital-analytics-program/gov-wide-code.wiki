@@ -38,7 +38,7 @@ The DAP team will:
 * Reach out to agencies with the list of websites currently not participating in DAP but should be as per M-23-22.
 * Share the analysis results with OFCIO and request a single source for agency acronym naming convention. 
 * Continue to perform DAP code implementation assessment on a quarterly basis as part of the DAP data quality assurance.
-* *  Help standardize agency and subagency parameters for better data tracking.
+* Help standardize agency and subagency parameters for better data tracking.
 
 > [!IMPORTANT]
 > **Check Your DAP Code Version**: [Instructions for how to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
