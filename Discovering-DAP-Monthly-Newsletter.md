@@ -18,30 +18,31 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ## November 2024 Newsletter
 
-### Analysis: Assessment of the Accuracy of the DAP Code Implementation on Federal Government Websites
+### Analysis: DAP Code Implementation Assessment on Federal Government Websites
 
-Following the migration to a new web analytics platform (GA4) and sunset of Universal Analytics in June 2024, the DAP team conducted its first comprehensive government-wide DAP code implementation assessment using Site Scanning weekly snapshot data. The purpose of this assessment was to examine the DAP code implementation across all of the participating federal government websites and produce a set of specific recommendations and calls to action for participating agencies.  
-
-#### Objectives of the Assessment   
-1. DAP code version(s) on DAP-participating websites
-2. The use of DAP code with Agency Parallel GA Tracking on DAP-participating websites
-3. The use of Agency/subagency parameters on DAP-participating websites
-4. How many websites should be participating in DAP at this time, but are not?
+Following the migration to a new web analytics platform (GA4) and sunset of Universal Analytics in June 2024, the DAP team conducted its first comprehensive government-wide DAP code implementation assessment. The purpose of this assessment was to examine the DAP code implementation across all of the participating federal government websites and produce a set of specific recommendations and calls to action for participating agencies. Specific objectives included 1) identification of DAP-participating websites with out-of-date and obsolete DAP code versions, 2) evaluation of the use of Agency/subagency parameters on DAP-participating websites, and 3) discovery of websites that should be participating in DAP but are not.  
 
 #### Assessment Key Findings
-* **DAP Code Latest Version Updates**: More than 80% of websites with the DAP tag use the latest DAP code version(s).
-* **Agency Parameters**: 84% of participating in DAP websites use agency parameters 
-* **Subagency Parameters**: 53% of websites participating in DAP (4,438 websites) do not use subagency parameters. 
-> Those that use subagency parameters, showed inconsistent naming conventions for organizational hierarchy and abbreviation. It is important to note that subagency parameters are optional as they do not apply to all websites.
-* **Parallel Tracking**: Nearly 11% of websites (886 websites) use parallel tracking, leveraging the DAP code to send data to their local GA account in parallel. 
+* More than 80% of websites with the DAP tag use the latest DAP code version(s). The websites with the out-of-date DAP code use a self-hosting option where the code is hosted locally on their servers and has to be updated by agency teams.
+* Most (84%) of participating in DAP websites use the custom agency name parameter.
+> However, due to the lack of consistency in agency acronym conventions, reporting by agency parameter remains to be a challenge.
+* More than half (53%) of websites participating in DAP (4,438 websites) do not use subagency parameters. 
+> Those that use subagency parameters also showed inconsistent naming conventions for organizational hierarchy and abbreviation. _It is important to note that subagency parameters are optional as they do not apply to all websites._
+* Nearly 11% of websites (886 websites) use parallel tracking, leveraging the DAP code to send data to their local GA account in parallel.
 > However, nearly half of those websites have not updated from Universal Analytics to GA4 for their parallel tracking, so they are not collecting any web analytics in their local GA account.
-**DAP Website Participation Compliance**: Federal agencies self-reported to OMB/OFCIO that only one-third (5,300) of the 15,459 publicly discoverable websites in the Site Scanning file were public-facing (hence required to participate in DAP). Notably, the DAP tag was detected on only 62% (3,288) of those, but appeared on 5,036 other websites that agencies marked as either non-public (356) or provided no information at all (4,680).
+* Federal agencies self-reported to OMB/OFCIO that only one-third (5,300) of the 15,459 publicly discoverable websites in GSA’s Site [Scanning weekly snapshot file](https://api.gsa.gov/technology/site-scanning/data/weekly-snapshot.csv) were public-facing (hence required to participate in DAP). Notably, the DAP tag was detected on only 62% (3,288) of those, but appeared on 5,036 other websites that agencies marked as either non-public (356) or provided no information at all (4,680).
+
 #### Next Steps
 The DAP team will:
-* Work with agencies to update outdated DAP code.
+* Work with agencies to update out-of-date DAP code.
+* Reach out to agencies with the list of websites currently not participating in DAP but should be as per M-23-22.
+* Share the analysis results with OFCIO and request a single source for agency acronym naming convention. 
+* Continue to perform DAP code implementation assessment on a quarterly basis as part of the DAP data quality assurance.
+* *  Help standardize agency and subagency parameters for better data tracking.
+
 > [!IMPORTANT]
 > **Check Your DAP Code Version**: [Instructions for how to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
-*  Help standardize agency and subagency parameters for better data tracking.
+
 
 ### What's New on analytics.usa.gov
 * Check out the new [About page on analytics.usa.gov](http://analytics.usa.gov/about)!
