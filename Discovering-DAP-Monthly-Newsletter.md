@@ -24,7 +24,7 @@ Following the migration to a new web analytics platform (GA4) and sunset of Univ
 
 #### Assessment Key Findings
 * More than 80% of websites with the DAP tag use the latest DAP code version(s). The websites with the out-of-date DAP code use a self-hosting option where the code is hosted locally on their servers and has to be updated by agency teams.
-* Most (84%) of participating in DAP websites use the custom agency name parameter.
+* Most (84%) of participating in DAP websites use the required custom agency name parameter.
 > However, due to the lack of consistency in agency acronym conventions, reporting by agency parameter remains to be a challenge.
 * More than half (53%) of websites participating in DAP (4,438 websites) do not use subagency parameters. 
 > Those that use subagency parameters also showed inconsistent naming conventions for organizational hierarchy and abbreviation. _It is important to note that subagency parameters are optional as they do not apply to all websites._
