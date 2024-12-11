@@ -33,7 +33,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **What's Next?**
 
-* The next DAP release (version 8.5) is scheduled to be published on December 18, 2024! This release will include an expansion to collect web vitals for page load time metrics for all the DAP Participating websites homepages.
+* The next DAP code release (version 8.5) is scheduled for later this month and includes a new addition: **page load time metrics**. Collecting and reporting website performance metrics in DAP across different user platforms (e.g. desktop vs. mobile devices) will help agencies identify page performance pain points and improve user experience with government websites (_note: the initial release is limited to websites homepages only_).
 * We will be iteratively and incrementally improving the analytics.usa.gov website and adding new features based on our user's feedback including;
 > * Adding a search engine
 > * Adding time filters
