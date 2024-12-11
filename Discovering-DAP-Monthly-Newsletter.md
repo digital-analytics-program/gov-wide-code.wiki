@@ -24,6 +24,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * [New real-time metrics](http://analytics.usa.gov/about)!
 * [We added definitions and report descriptions](https://analytics.usa.gov/definitions). 
 * We added the ability to collapse reports on the dashboard!
+* We set up Axe and pa11y accessibility scanning to identify any accessibility improvements during the development process.
 * What's next? We will be iteratively and incrementally improving the website and adding new features based on our user's feedback including;
 > * Adding a search engine
 > * Adding time filters
