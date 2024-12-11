@@ -4,6 +4,9 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 
 # 2024
+
+* [December 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#december-2024-newsletter)
+
 * [November 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#november-2024-newsletter)
 
 * [October 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#october-2024-newsletter)
@@ -13,6 +16,26 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * [August 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#august-2024-newsletter)
 
 * [July 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#july-2024-newsletter)
+
+***
+
+## December 2024 Newsletter
+### What's New on analytics.usa.gov
+* [New real-time metrics](http://analytics.usa.gov/about)!
+* [We added definitions and report descriptions](https://analytics.usa.gov/definitions). 
+* What's next? We will be iteratevely and incrementally improving the website based on our user's feedback including;
+> Search engine
+> Time range filters
+> Adding fiscal year data
+> Adding more agencies
+
+###  Office Hours
+DAP will host monthly office hours to provide support to federal agencies. 
+* Next Session: December 19, 2024 11:00 am Eastern Time. 
+* [Registration Required](https://gsa.zoomgov.com/meeting/register/vJIsdemorTMqG0-0nj2anE3i7VEtQ3YDTmQ#/registration).
+
+> [!CAUTION] 
+> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 ***
 
