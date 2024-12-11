@@ -23,11 +23,12 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### What's New on analytics.usa.gov
 * [New real-time metrics](http://analytics.usa.gov/about)!
 * [We added definitions and report descriptions](https://analytics.usa.gov/definitions). 
-* What's next? We will be iteratevely and incrementally improving the website based on our user's feedback including;
-> Search engine
-> Time range filters
-> Adding fiscal year data
-> Adding more agencies
+* What's next? We will be iteratively and incrementally improving the website based on our user's feedback including;
+> * Adding a search engine
+> * Adding time filters
+> * Adding fiscal year data
+> * Adding more visuals
+> * Adding more agencies
 
 ###  Office Hours
 DAP will host monthly office hours to provide support to federal agencies. 
@@ -36,6 +37,11 @@ DAP will host monthly office hours to provide support to federal agencies.
 
 > [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
+
+### Latest Release Updates
+* For information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes).
+* For information on analytics.usa.gov latest release, please visit our [Release Notes](https://github.com/18F/analytics.usa.gov/releases).
+* For information on Google Analytics releases, please visit [What’s New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=10904434349438998383-NA#110724).
 
 ***
 
