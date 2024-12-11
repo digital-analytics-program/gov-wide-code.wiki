@@ -20,12 +20,21 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ***
 
 ## December 2024 Newsletter
-### What's New on analytics.usa.gov
+### What's New in DAP? 
+
+> [!IMPORTANT]
+> **New Features on analytics.usa.gov:**
+
 * [New real-time metrics](http://analytics.usa.gov/about)!
 * [We added definitions and report descriptions](https://analytics.usa.gov/definitions). 
 * We added the ability to collapse reports on the dashboard!
 * We set up Axe and pa11y accessibility scanning to identify any accessibility improvements during the development process.
-* What's next? We will be iteratively and incrementally improving the website and adding new features based on our user's feedback including;
+
+> [!IMPORTANT]
+> **What's Next?**
+
+* The next DAP release (version 8.5)is scheduled to be published on December 18, 2024! This release will include an expansion to collect web vitals for page load time metrics for all the DAP Participating websites homepages.
+* We will be iteratively and incrementally improving the analytics.usa.gov website and adding new features based on our user's feedback including;
 > * Adding a search engine
 > * Adding time filters
 > * Adding fiscal year data
