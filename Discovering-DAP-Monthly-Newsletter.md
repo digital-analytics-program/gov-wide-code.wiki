@@ -23,6 +23,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### What's New on analytics.usa.gov
 * [New real-time metrics](http://analytics.usa.gov/about)!
 * [We added definitions and report descriptions](https://analytics.usa.gov/definitions). 
+* We added the ability to collapse reports on the dashboard!
 * What's next? We will be iteratively and incrementally improving the website based on our user's feedback including;
 > * Adding a search engine
 > * Adding time filters
