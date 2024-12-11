@@ -52,7 +52,7 @@ DAP will host monthly office hours to provide support to federal agencies.
 ### Latest Release Updates
 * For information on DAP's latest release, please visit our [Release Notes Wiki Page](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Release-Notes).
 * For information on analytics.usa.gov latest release, please visit our [Release Notes](https://github.com/18F/analytics.usa.gov/releases).
-* For information on Google Analytics releases, please visit [What’s New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=10904434349438998383-NA#110724).
+* For information on Google Analytics releases, please visit [What’s New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=5170899429380564124-NC).
 
 ***
 
