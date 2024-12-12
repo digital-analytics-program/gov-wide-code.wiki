@@ -33,13 +33,13 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **What's Next?**
 
-* The next DAP code release (version 8.5) is scheduled for later this month and includes a new addition: **page load time metrics**. Collecting and reporting website performance metrics in DAP across different user platforms (e.g. desktop vs. mobile devices) will help agencies identify page performance pain points and improve user experience with government websites (_note: the initial release is limited to websites homepages only_).
-* We will be iteratively and incrementally improving the analytics.usa.gov website and adding new features based on our user's feedback including;
-> * Adding a search engine
-> * Adding time filters
-> * Adding fiscal year data
-> * Adding more visuals
-> * Adding more agencies
+* The next DAP code release (version 8.5) is scheduled for later this month and includes a new addition: **page load time metrics**. Collecting and reporting website performance metrics in DAP across different user platforms (e.g. desktop vs. mobile devices) will help agencies identify page performance pain points and improve user experience with government websites (_note: the initial release is limited to website's homepages only_).
+* Improving the [analytics.usa.gov](http://analytics.usa.gov/) website: based on user feedback, we will be iteratively and incrementally adding the following features:
+> * a search engine
+> * time filters
+> * fiscal year data
+> * more visuals
+> * additional agencies
 
 ###  Office Hours
 DAP will host monthly office hours to provide support to federal agencies. 
