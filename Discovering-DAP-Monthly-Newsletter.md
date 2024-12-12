@@ -25,7 +25,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **New Features on analytics.usa.gov:**
 
-* [New real-time metrics](http://analytics.usa.gov/about)!
+* [New real-time metrics](https://analytics.usa.gov/about)!
 * [We added definitions and report descriptions](https://analytics.usa.gov/definitions). 
 * We set up Axe and pa11y accessibility scanning to identify any accessibility improvements during the development process.
 * We added the ability to collapse reports on the dashboard!
