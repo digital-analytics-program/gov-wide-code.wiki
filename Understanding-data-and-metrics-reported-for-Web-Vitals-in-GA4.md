@@ -8,7 +8,8 @@
 
 **CLS (Cumulative Layout Shift)** directly measures a webpage's visual stability, indicating how much the layout shifts unexpectedly while loading, which can significantly impact user experience by causing frustration when elements move around while they are trying to interact with the page, like accidentally clicking the wrong button due to a sudden layout change; a lower CLS score signifies better visual stability and a more positive user experience.
 
-**"Time to First Byte" (TTFB)** is a metric that measures how quickly a server begins sending data to a user after a request is made, essentially representing the initial loading time and significantly impacting a user's perception of website speed; a low TTFB indicates a fast response, leading to a better user experience while a high TTFB can result in perceived slowness and potentially lost visitor.
+**Time to First Byte (TTFB)** is a metric that measures how quickly a server begins sending data to a user after a request is made, essentially representing the initial loading time and significantly impacting a user's perception of website speed; a low TTFB indicates a fast response, leading to a better user experience while a high TTFB can result in perceived slowness and potentially lost visitor.
+
 -------------------------------------------
 
 The **Metric Values** are in milliseconds (1sec = 1000msec) for LCP, FCP, FID, INP and TTFB and a score for CLS.
@@ -19,5 +20,5 @@ The **Avg. CWV Value** is a calculated metric that is calculated by dividing {Me
 
 The value thresholds for each Core Web Vitals events are displayed below:
 
+![An image of a table showing the value thresholds for core web vital events](https://github.com/user-attachments/assets/ffde7c79-8c9f-4941-97ca-94138d0a710d)
 
-![An image of a table showing the value thresholds for core web vital events](https://github.com/user-attachments/assets/97d3dc5c-6ea3-4cad-ab4a-7a29ab2b63e7)
