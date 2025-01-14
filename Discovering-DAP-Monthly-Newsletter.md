@@ -29,18 +29,30 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * DAP has integrated Core Web Vitals measurement for the homepages of all websites participating in DAP. 
 * Core Web Vitals are a set of standardized metrics introduced by Google to measure and optimize user experience on websites. 
 * Core Web Vitals measures three key aspects of web performance;
+
       1. Loading Performance
+
       2. Interactivity
+
       3. Visual Stability 
-* For more information on Core Web Vitals, please visit [this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Understanding-data-and-metrics-reported-for-Web-Vitals-in-GA4). 
-* For more information on the lates release, see the [release notes](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/v8.5.0).
-**Check Your DAP Code Version**: [Instructions for how to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
+
+* For more information on Core Web Vitals, please visit [this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Understanding-data-and-metrics-reported-for-Web-Vitals-in-GA4).
+
+*[ Custom Reports](https://analytics.google.com/analytics/web/?authuser=0#/p393249053/reports/reportinghub?params=_u..nav%3Dmaui%26_r.2..seldim%3D%5B%22firstUserDefaultChannelGrouping%22%5D%26_r.4..seldim%3D%5B%22sessionDefaultChannelGrouping%22%5D)for Core Web Vitals are currently only available in the "GA4 - Gov-wide DAP Property". 
 
 
-Reports for Core Web Vitals are available in the "GA4 - Gov-wide DAP Property".
+> [!IMPORTANT]
+> **Check Your DAP Code Version**: [Instructions for how to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
 
-See more details on [the wiki](https://github.com/digital-analytics-program/gov-wide-code/wiki/Understanding-data-and-metrics-reported-for-Web-Vitals-in-GA4).
+* For more information on the latest release, please visit our [release notes](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/v8.5.0).
 
+###  Office Hours
+DAP will host monthly office hours to provide support to federal agencies. 
+* Next Session: December 19, 2024 11:00 am Eastern Time. 
+* [Registration Required](https://gsa.zoomgov.com/meeting/register/vJIsdemorTMqG0-0nj2anE3i7VEtQ3YDTmQ#/registration).
+
+> [!CAUTION] 
+> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 ***
 ## December 2024 Newsletter
 ### What's New in DAP? 
@@ -299,3 +311,4 @@ Please [take this survey](https://touchpoints.app.cloud.gov/touchpoints/d95bc673
 ***
 
 #### For questions, please email dap@gsa.gov
+***
