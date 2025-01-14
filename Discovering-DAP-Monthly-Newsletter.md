@@ -22,9 +22,10 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * [July 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#july-2024-newsletter)
 
 ***
-
 ## January 2025 Newsletter
-
+### What's New in DAP? 
+> [!IMPORTANT]
+> **Core Web Vitals:**
 ***
 
 ## December 2024 Newsletter
