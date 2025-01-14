@@ -2,6 +2,10 @@
 
 Read our monthly newsletter to stay up to date on the latest announcements and advice from the Digital Analytics Program (DAP). The newsletter is sent via email to active users of DAP.
 
+#2025
+
+* [January 2025 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#January-2025-newsletter)
+***
 
 # 2024
 
@@ -16,6 +20,10 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * [August 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#august-2024-newsletter)
 
 * [July 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#july-2024-newsletter)
+
+***
+
+## January 2025 Newsletter
 
 ***
 
