@@ -49,7 +49,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ###  Office Hours
 DAP will host monthly office hours to provide support to federal agencies. 
 * Next Session: January 22, 2025 11:00 am Eastern Time. 
-* [Registration Required]([https://gsa.zoomgov.com/meeting/register/vJIscuirrT4qG0RTddn5LsmZ3hQ6SMmZV9A](https://www.google.com/url?q=https://gsa.zoomgov.com/meeting/register/vJIscuirrT4qG0RTddn5LsmZ3hQ6SMmZV9A&sa=D&source=calendar&ust=1737208357653399&usg=AOvVaw2nKEu39YVwSNMFCKwX92zR)).
+* [Registration Required](https://gsa.zoomgov.com/meeting/register/vJIscuirrT4qG0RTddn5LsmZ3hQ6SMmZV9A)
 
 > [!CAUTION] 
 > **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
