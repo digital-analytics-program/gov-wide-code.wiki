@@ -26,8 +26,20 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### What's New in DAP? 
 > [!IMPORTANT]
 > **NEW CODE RELEASE: DAP Released Version 8.5**
-***
+* The Latest DAP code (v8.5)tracks Core Web Vitals for the homepages of all websites participating in DAP. Core Web Vitals are a set of standardized metrics introduced by Google to measure and optimize user experience on websites. 
+* Core Web Vitals measures three key aspects of web performance;
+      1. Loading Performance
+      2. Interactivity
+      3. Visual Stability 
+* For more information on Core Web Vitals, please visit [this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Understanding-data-and-metrics-reported-for-Web-Vitals-in-GA4). 
+* For more information on the lates release, see the [release notes](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/v8.5.0).
 
+
+Reports for Core Web Vitals are available in the "GA4 - Gov-wide DAP Property".
+
+See more details on [the wiki](https://github.com/digital-analytics-program/gov-wide-code/wiki/Understanding-data-and-metrics-reported-for-Web-Vitals-in-GA4).
+
+***
 ## December 2024 Newsletter
 ### What's New in DAP? 
 
