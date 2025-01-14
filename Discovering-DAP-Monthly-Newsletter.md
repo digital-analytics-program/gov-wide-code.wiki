@@ -25,7 +25,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ## January 2025 Newsletter
 ### What's New in DAP? 
 > [!IMPORTANT]
-> **Core Web Vitals:**
+> **NEW CODE RELEASE: DAP Released Version 8.5**
 ***
 
 ## December 2024 Newsletter
