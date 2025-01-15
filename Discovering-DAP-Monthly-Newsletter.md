@@ -58,7 +58,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **Check Your DAP Code Version**: [Instructions for how to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
 
-* For more information on the latest DAP release, please visit our [release notes](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/v8.5.0).
+* For more information on the latest DAP release, please visit our [Release Notes](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/v8.5.0).
 * For information on analytics.usa.gov latest release, please visit our [Release Notes](https://github.com/18F/analytics.usa.gov/releases).
 * For information on Google Analytics releases, please visit [What’s New in Google Analytics](https://support.google.com/analytics/answer/9164320?sjid=5170899429380564124-NC).
 
