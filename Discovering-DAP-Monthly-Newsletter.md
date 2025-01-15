@@ -26,19 +26,15 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### What's New in DAP? 
 > [!IMPORTANT]
 > **NEW CODE RELEASE: DAP Released Version 8.5**
+
 * DAP has integrated Core Web Vitals measurement for the homepages of all websites participating in DAP. 
 * Core Web Vitals are a set of standardized metrics introduced by Google to measure and optimize user experience on websites. 
 * Core Web Vitals measures three key aspects of web performance;
-
    * Loading Performance
-
    * Interactivity
-
    * Visual Stability 
-
-* For more information on Core Web Vitals, please visit [this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Understanding-data-and-metrics-reported-for-Web-Vitals-in-GA4).
-
 * [Custom Reports](https://analytics.google.com/analytics/web/?authuser=0#/p393249053/reports/reportinghub?params=_u..nav%3Dmaui%26_r.2..seldim%3D%5B%22firstUserDefaultChannelGrouping%22%5D%26_r.4..seldim%3D%5B%22sessionDefaultChannelGrouping%22%5D) for Core Web Vitals are currently only available in the "GA4 - Gov-wide DAP Property". 
+* For more information on Core Web Vitals, please visit [this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Understanding-data-and-metrics-reported-for-Web-Vitals-in-GA4).
 
 > [!IMPORTANT]
 > **What's New on analytics.usa.gov**:
