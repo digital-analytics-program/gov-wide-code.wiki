@@ -35,7 +35,7 @@ To register a new website to DAP, agencies need to  follow these steps:
 
 # How to Log into DAP
 
-1.  Go to [https://analytics.google.com](https://marketingplatform.google.com/about/analytics/)
+1.  Go to [https://analytics.google.com](https://marketingplatform.google.com/about/analytics/) and select "Sign in to analytics"
 
 2.  Select **Government-Wide Account.**
 
