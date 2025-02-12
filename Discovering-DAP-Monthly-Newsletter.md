@@ -5,6 +5,8 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 # 2025
 
 * [January 2025 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#January-2025-newsletter)
+
+* [February 2025 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#February-2025-newsletter)
 ***
 
 # 2024
@@ -20,6 +22,24 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * [August 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#august-2024-newsletter)
 
 * [July 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#july-2024-newsletter)
+
+***
+## February 2025 Newsletter
+### What's New in DAP? 
+> [!IMPORTANT]
+> **NEW CODE RELEASE: DAP Released Version 8.6**
+
+> [!IMPORTANT]
+> **What's New on analytics.usa.gov**:
+
+
+###  Office Hours
+DAP will host monthly office hours to provide support to federal agencies. 
+* Next Session: February 25, 2025 11:00 am Eastern Time. 
+* [Registration Required](https://gsa.zoomgov.com/meeting/register/m1lKTs52SEud2eFKv_bUUg#/registration)
+
+> [!CAUTION] 
+> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
 
 ***
 ## January 2025 Newsletter
