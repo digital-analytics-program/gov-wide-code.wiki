@@ -27,10 +27,31 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ## February 2025 Newsletter
 ### What's New in DAP? 
 > [!IMPORTANT]
+> **Important Change to Your DAP Login**
+* Starting **February 20, 2025**, DAP will begin moving users to a new login method using a GSA Google Identity account @[apps.gsa.gov](http://apps.gsa.gov/).
+* For more information, please visit [this wiki page.](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)
+
+> [!IMPORTANT]
 > **NEW CODE RELEASE: DAP Released Version 8.6**
+* Unified hostnames by removing "www." so data for websites that have a url with "www." and a url without a "www." will now be displayed as one combined hostname. 
+* Turned on enhanced measurements for Form Interactions and created Exploration Reports for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and for all the sub-properties. 
+> The Forms Interactions exploration report has 5 tabs : 
+> 1. All Form Events - This report displays all form interaction events.
+> 2. form_start - This report displays all the form start interactions.
+> 3. form_submit - This report displays all form submission interactions.
+> 4. Forms funnel / Device category - This funnel report displays how many users initiated and later submitted the form by device category.
+> 5. Forms funnel / Country - This funnel form report displays the number of users who started the form and later submitted it by country.
 
 > [!IMPORTANT]
 > **What's New on analytics.usa.gov**:
+* Added time filters to each data card on the dashboard. Users can filter for data within 30 minutes for data available in real-time and can filter for Yesterday, 7 days, 30 days, and 90 day for all the data on the dashboard.
+* Added new subagencies:
+   * U.S Fish and Wildlife Service (FWS) 
+   * U.S. Food and Drug Administration(FDA)
+   * U.S. Marine Corps
+   * U.S. Space Force
+   * Forest Service
+   * Defense Health Agency
 
 
 ###  Office Hours
