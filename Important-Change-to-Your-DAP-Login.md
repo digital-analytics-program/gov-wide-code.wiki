@@ -2,8 +2,10 @@ To improve security and meet the General Services Administration’s (GSA) requi
 
 ## What’s Changing?
 
-Currently, DAP users log in using a government-issued email linked to a Google account. Starting February 20, 2025, we’ll begin moving users to a new login method using a GSA Google Identity account (@apps.gsa.gov).
-This change will happen gradually over several weeks. Each DAP user will receive new login credentials, along with instructions to set up Multi-Factor Authentication.
+Starting **February 20, 2025**, DAP will begin moving users to a new login method using **a GSA Google Identity account @apps.gsa.gov**. (Currently, DAP users log in using their home agency-issued government email linked to a Google account).
+
+This change will happen gradually over several weeks. Each registered DAP user will receive new login credentials, along with instructions to set up Multi-Factor Authentication.
+
 
 ## Why This Change?
 
