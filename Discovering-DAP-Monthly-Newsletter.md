@@ -33,7 +33,8 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 > [!IMPORTANT]
 > **NEW CODE RELEASE: [DAP Release Version 8.6](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**
-* Unified hostnames by removing "www." so data for websites that have a url with "www." and a url without a "www." will now be displayed as one combined hostname. 
+* Unified hostnames by combining `www` and `non-www` traffic in GA4. So, for instance, instead of seeing separate view counts for `gsaadvantage.gov` and `www.gsaadvantage.gov`, you'll soon start to see a single summed count for `gsaadvantage.gov`.
+> Note: this is a change in how the data is collected, not just in how it is displayed, so the change will not be retroactive.
 * Turned on enhanced measurements for Form Interactions and created Exploration Reports for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and for all the sub-properties. 
 > The Forms Interactions exploration report has 5 tabs : 
 > 1. All Form Events - This report displays all form interaction events.
@@ -44,7 +45,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 > [!IMPORTANT]
 > **What's New on analytics.usa.gov**:
-* Added time filters to each data card on the dashboard. Users can filter for data within 30 minutes for data available in real-time and can filter for Yesterday, 7 days, 30 days, and 90 day for all the data on the dashboard.
+* Added time filters to each data card on the dashboard. Users can filter for data within 30 minutes for data available in real-time and can filter for Yesterday, 7 days, 30 days, and 90 days for all the data on the dashboard.
 * Added new subagencies:
    * U.S Fish and Wildlife Service (FWS) 
    * U.S. Food and Drug Administration(FDA)
