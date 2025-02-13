@@ -32,7 +32,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * For more information, please visit [this wiki page.](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)
 
 > [!IMPORTANT]
-> **NEW CODE RELEASE: DAP Released Version 8.6**
+> **NEW CODE RELEASE: [DAP Release Version 8.6](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**
 * Unified hostnames by removing "www." so data for websites that have a url with "www." and a url without a "www." will now be displayed as one combined hostname. 
 * Turned on enhanced measurements for Form Interactions and created Exploration Reports for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and for all the sub-properties. 
 > The Forms Interactions exploration report has 5 tabs : 
