@@ -55,14 +55,6 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
    * Defense Health Agency
 
 
-###  Office Hours
-DAP will host monthly office hours to provide support to federal agencies. 
-* Next Session: February 25, 2025 11:00 am Eastern Time. 
-* [Registration Required](https://gsa.zoomgov.com/meeting/register/m1lKTs52SEud2eFKv_bUUg#/registration)
-
-> [!CAUTION] 
-> **Registration is ONLY open to federal employees and federal contractors with an active DAP account.**
-
 ***
 ## January 2025 Newsletter
 ### What's New in DAP? 
