@@ -33,7 +33,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ---
 
-#### 🔹 **[DAP Version 8.6 Released!](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**  
+#### 🔹 **[DAP Version 8.6 Released!](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/v8.6.0)**  
  
 - **Unified Hostnames**:  
   - DAP has combined `www` and `non-www` traffic into a single view in GA4.  
