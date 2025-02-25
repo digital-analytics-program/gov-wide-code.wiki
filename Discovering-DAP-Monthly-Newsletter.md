@@ -29,20 +29,19 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 #### 🔹 **[Important Changes to Your DAP Login](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**  
 
-- DAP is transitioning users to a **new login method** using **GSA Google Identity accounts** (`@[apps.gsa.gov](http://apps.gsa.gov/)`).  
-- This transition is currently in progress.  
+- DAP is transitioning users to a **new login method** using **GSA Google Identity accounts** `apps.gsa.gov`.   
 - For full details, visit **[this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**
 
 ---
 
 #### 🔹 **[DAP Version 8.6 Released!](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**  
-
-##### ✅ **Key Updates:**  
+  
 - **Unified Hostnames**:  
   - DAP has merged `www` and `non-www` traffic into a single view in GA4.  
   - Example: Instead of separate counts for `[gsaadvantage.gov](http://gsaadvantage.gov/)` and `[www.gsaadvantage.gov](http://www.gsaadvantage.gov/)`, they will now appear as a **combined total for `[gsaadvantage.gov](http://gsaadvantage.gov/)`**.  
   - ⚠️ **Note**: This change affects how data is collected, not just how it is displayed, meaning it is **not retroactive**.  
- - **Form Interactions Tracking**:  
+
+- **Form Interactions Tracking**:  
   - Enhanced form interaction tracking is now enabled.  
   - New Exploration Reports are available for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and all sub-properties.  
 
@@ -53,8 +52,8 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 #### 🔹 **[New Data Visualization Tools](https://analytics.usa.gov/visualizations)**  
 
 - **Explore government-wide web traffic with interactive visualizations**  
-- Filter by **agency, date ranges, metrics, and other filters** to analyze trends  
-- Discover the **most visited pages** across agencies  
+  - Filter by **agency, date ranges, metrics, and other filters** to analyze trends  
+  - Discover the **most visited pages** across agencies  
  
 ![Bubble chart displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/ba34fc25-0e45-483e-a08a-753cab2e36b6)  
 
@@ -63,10 +62,10 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 #### 🔹 **New Time Filters for Dashboard Data**  
 
 Users can now filter and download data for these time ranges:  
-✅ **30 minutes** (real-time data)  
-✅ **Yesterday, 7 days, 30 days, and 90 days**  
-✅ **Previous & Current Fiscal Year**  
-✅ **Previous & Current Calendar Year**  
+  ✅ **30 minutes** (real-time data)  
+  ✅ **Yesterday, 7 days, 30 days, and 90 days**  
+  ✅ **Previous & Current Fiscal Year**  
+  ✅ **Previous & Current Calendar Year**  
 
 ---
 
@@ -89,8 +88,6 @@ We’re enhancing user experience based on your feedback!
 - For transparency, the **aggregate customer satisfaction results** from the past 30 days are now displayed and updated **daily**.  
 
 ![Circle chart displaying customer feedback satisfaction](https://github.com/user-attachments/assets/f0438748-dbd5-437f-90e8-b33ca3143384)  
-
----
 
 ***
 ## January 2025 Newsletter
