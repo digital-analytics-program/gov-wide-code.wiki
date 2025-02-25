@@ -24,10 +24,10 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * [July 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#july-2024-newsletter)
 
 ***
-# February 2025 Newsletter
-## 🚀 **What's New in DAP?**  
+## February 2025 Newsletter
+### 🚀 **What's New in DAP?**  
 
-### 🔹 **[Important Changes to Your DAP Login](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**  
+#### 🔹 **[Important Changes to Your DAP Login](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**  
 
 - DAP is transitioning users to a **new login method** using **GSA Google Identity accounts** (`@[apps.gsa.gov](http://apps.gsa.gov/)`).  
 - This transition is currently in progress.  
@@ -35,9 +35,9 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ---
 
-### 🔹 **[DAP Version 8.6 Released!](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**  
+#### 🔹 **[DAP Version 8.6 Released!](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**  
 
-#### ✅ **Key Updates:**  
+##### ✅ **Key Updates:**  
 - **Unified Hostnames**:  
   - DAP has merged `www` and `non-www` traffic into a single view in GA4.  
   - Example: Instead of separate counts for `[gsaadvantage.gov](http://gsaadvantage.gov/)` and `[www.gsaadvantage.gov](http://www.gsaadvantage.gov/)`, they will now appear as a **combined total for `[gsaadvantage.gov](http://gsaadvantage.gov/)`**.  
@@ -48,19 +48,19 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ---
 
-## 📊 **What's New on [analytics.usa.gov?](http://analytics.usa.gov/)** 
+### 📊 **What's New on [analytics.usa.gov?](http://analytics.usa.gov/)** 
 
-### 🔹 **[New Data Visualization Tools](https://analytics.usa.gov/visualizations)**  
+#### 🔹 **[New Data Visualization Tools](https://analytics.usa.gov/visualizations)**  
 
 - **Explore government-wide web traffic with interactive visualizations**  
-- Adjust **date ranges, metrics, and filters** to analyze trends  
+- Filter by **agency, date ranges, metrics, and other filters** to analyze trends  
 - Discover the **most visited pages** across agencies  
  
 ![Bubble chart displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/ba34fc25-0e45-483e-a08a-753cab2e36b6)  
 
 ---
 
-### 🔹 **New Time Filters for Dashboard Data**  
+#### 🔹 **New Time Filters for Dashboard Data**  
 
 Users can now filter and download data for these time ranges:  
 ✅ **30 minutes** (real-time data)  
@@ -70,18 +70,18 @@ Users can now filter and download data for these time ranges:
 
 ---
 
-### 🔹 **Newly Added Subagencies**  
+#### 🔹 **Newly Added Subagencies**  
 
 The following **subagencies** are now featured on the dashboard:  
-📍 **Forest Service**  
-📍 **Defense Health Agency**  
-📍 **Centers for Disease Control and Prevention (CDC)**  
-📍 **U.S. Fish and Wildlife Service (FWS)**  
-📍 **U.S. Food and Drug Administration (FDA)**  
+   **Forest Service**  
+   **Defense Health Agency**  
+   **Centers for Disease Control and Prevention (CDC)**  
+   **U.S. Fish and Wildlife Service (FWS)**  
+   **U.S. Food and Drug Administration (FDA)**  
 
 ---
 
-### 🔹 **Customer Feedback & Transparency**  
+#### 🔹 **Customer Feedback & Transparency**  
 
 We’re enhancing user experience based on your feedback!  
 
