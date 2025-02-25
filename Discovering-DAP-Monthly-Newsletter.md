@@ -2,6 +2,7 @@
 
 Read our monthly newsletter to stay up to date on the latest announcements and advice from the Digital Analytics Program (DAP). The newsletter is sent via email to active users of DAP.
 
+***
 # 2025
 
 * [February 2025 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#February-2025-newsletter)
