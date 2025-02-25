@@ -4,9 +4,11 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 # 2025
 
+* [February 2025 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#February-2025-newsletter)
+
 * [January 2025 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#January-2025-newsletter)
 
-* [February 2025 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discovering-DAP-Monthly-Newsletter#February-2025-newsletter)
+
 ***
 
 # 2024
