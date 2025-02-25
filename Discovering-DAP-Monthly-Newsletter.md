@@ -38,8 +38,15 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 - **Unified Hostnames**:  
   - DAP has combined `www` and `non-www` traffic into a single view in GA4.  
   - Example: Instead of separate views for `gsaadvantage.gov` and `www.gsaadvantage.gov`, they will now appear as a single view for `gsaadvantage.gov`.  
-  - ⚠️ **Note**: This change affects how data is collected going forward when the new code is installed on a website (i.e., the change is not retroactive).
-  - Enhanced form interaction tracking is now enabled.  
+
+  ⚠️ **Note** : This change affects how data is collected going forward when the new code is installed on a website (i.e., the change is not retroactive).
+
+  ⚠️ **Note** : If your website uses DAP centralized hosting, the change is already in effect.
+ > [!IMPORTANT]
+ > **Check Your DAP Code Version**: [Instructions for how to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
+
+- **Enhanced Form Interaction**:
+  - DAP has enabled the enhanced measurements for form interactions. 
   - New Exploration Reports are available for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and all sub-properties.  
 
 ---
