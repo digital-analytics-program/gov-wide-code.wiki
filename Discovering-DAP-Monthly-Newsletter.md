@@ -50,7 +50,6 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### 📊 **What's New on [analytics.usa.gov?](http://analytics.usa.gov/)** 
 
 #### 🔹 **[New Data Visualization Tools](https://analytics.usa.gov/visualizations)**  
-
 - **Explore government-wide web traffic with interactive visualizations**  
   - Filter by **agency, date ranges, metrics, and other filters** to analyze trends  
   - Discover the **most visited pages** across agencies  
@@ -60,23 +59,21 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ---
 
 #### 🔹 **New Time Filters for Dashboard Data**  
-
-Users can now filter and download data for these time ranges:  
-  ✅ **30 minutes** (real-time data)  
-  ✅ **Yesterday, 7 days, 30 days, and 90 days**  
-  ✅ **Previous & Current Fiscal Year**  
-  ✅ **Previous & Current Calendar Year**  
+**Users can now filter and download data for these time ranges:**  
+  ✅ 30 minutes(real-time data)  
+  ✅ Yesterday, 7 days, 30 days, and 90 days 
+  ✅ Previous & Current Fiscal Year
+  ✅ Previous & Current Calendar Year  
 
 ---
 
 #### 🔹 **Newly Added Subagencies**  
-
-The following **subagencies** are now featured on the dashboard:  
-   **Forest Service**  
-   **Defense Health Agency**  
-   **Centers for Disease Control and Prevention (CDC)**  
-   **U.S. Fish and Wildlife Service (FWS)**  
-   **U.S. Food and Drug Administration (FDA)**  
+**The following subagencies are now featured on the dashboard:  **
+📍 Forest Service 
+📍 Defense Health Agency 
+📍 Centers for Disease Control and Prevention (CDC)  
+📍 U.S. Fish and Wildlife Service (FWS) 
+📍 U.S. Food and Drug Administration (FDA) 
 
 ---
 
