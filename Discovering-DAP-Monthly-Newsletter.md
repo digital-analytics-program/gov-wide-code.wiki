@@ -29,7 +29,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 #### 🔹 **[Important Changes to Your DAP Login](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**  
 - DAP is transitioning users to a **new login method** using **GSA Google Identity accounts** `apps.gsa.gov`.   
-- For full details, visit **[this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**
+- For full details, visit **[this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**.
 
 ---
 
@@ -60,27 +60,20 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 #### 🔹 **New Time Filters for Dashboard Data** - Users can now filter and download data for these time ranges:   
 
-  ✅  30 minutes(real-time data)  
-
-  ✅  Yesterday, 7 days, 30 days, and 90 days 
-
-  ✅  Previous & Current Fiscal Year
-
-  ✅  Previous & Current Calendar Year  
+   * 30 minutes(real-time data)  
+   * Yesterday, 7 days, 30 days, and 90 days 
+   * Previous & Current Fiscal Year
+   * Previous & Current Calendar Year  
 
 ---
 
 #### 🔹 **Newly Added Subagencies** - The following subagencies are now featured on the dashboard: 
  
-📍 Forest Service 
-
-📍 Defense Health Agency 
-
-📍 Centers for Disease Control and Prevention (CDC)  
-
-📍 U.S. Fish and Wildlife Service (FWS) 
-
-📍 U.S. Food and Drug Administration (FDA) 
+  * Forest Service 
+  * Defense Health Agency 
+  * Centers for Disease Control and Prevention (CDC)  
+  * U.S. Fish and Wildlife Service (FWS) 
+  * U.S. Food and Drug Administration (FDA) 
 
 ---
 
