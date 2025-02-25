@@ -28,18 +28,17 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### 🚀 **What's New in DAP?**  
 
 #### 🔹 **[Important Changes to Your DAP Login](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**  
-
 - DAP is transitioning users to a **new login method** using **GSA Google Identity accounts** `apps.gsa.gov`.   
 - For full details, visit **[this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**
 
 ---
 
 #### 🔹 **[DAP Version 8.6 Released!](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**  
-  
+ 
 - **Unified Hostnames**:  
-  - DAP has merged `www` and `non-www` traffic into a single view in GA4.  
-  - Example: Instead of separate counts for `[gsaadvantage.gov](http://gsaadvantage.gov/)` and `[www.gsaadvantage.gov](http://www.gsaadvantage.gov/)`, they will now appear as a **combined total for `[gsaadvantage.gov](http://gsaadvantage.gov/)`**.  
-  - ⚠️ **Note**: This change affects how data is collected, not just how it is displayed, meaning it is **not retroactive**.  
+  - DAP has combined `www` and `non-www` traffic into a single view in GA4.  
+  - Example: Instead of separate views for `gsaadvantage.gov` and `www.gsaadvantage.gov`, they will now appear as a single view for `gsaadvantage.gov`.  
+  - ⚠️ **Note**: This change affects how data is collected, not just how it is displayed, meaning it is not retroactive.  
 
 - **Form Interactions Tracking**:  
   - Enhanced form interaction tracking is now enabled.  
@@ -50,29 +49,37 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ### 📊 **What's New on [analytics.usa.gov?](http://analytics.usa.gov/)** 
 
 #### 🔹 **[New Data Visualization Tools](https://analytics.usa.gov/visualizations)**  
-- **Explore government-wide web traffic with interactive visualizations**  
-  - Filter by **agency, date ranges, metrics, and other filters** to analyze trends  
-  - Discover the **most visited pages** across agencies  
+
+- **Explore millions of government pages and thousands of websites with interactive visualizations**  
+  - Filter by government-wide, specific agency, date ranges, and metrics to analyze trends  
+  - Discover the most visited websites and identify effectiveness of webpages!
  
 ![Bubble chart displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/ba34fc25-0e45-483e-a08a-753cab2e36b6)  
 
 ---
 
-#### 🔹 **New Time Filters for Dashboard Data**  
-**Users can now filter and download data for these time ranges:**  
-  ✅ 30 minutes(real-time data)  
-  ✅ Yesterday, 7 days, 30 days, and 90 days 
-  ✅ Previous & Current Fiscal Year
-  ✅ Previous & Current Calendar Year  
+#### 🔹 **New Time Filters for Dashboard Data** - Users can now filter and download data for these time ranges:   
+
+  ✅  30 minutes(real-time data)  
+
+  ✅  Yesterday, 7 days, 30 days, and 90 days 
+
+  ✅  Previous & Current Fiscal Year
+
+  ✅  Previous & Current Calendar Year  
 
 ---
 
-#### 🔹 **Newly Added Subagencies**  
-**The following subagencies are now featured on the dashboard:  **
+#### 🔹 **Newly Added Subagencies** - The following subagencies are now featured on the dashboard: 
+ 
 📍 Forest Service 
+
 📍 Defense Health Agency 
+
 📍 Centers for Disease Control and Prevention (CDC)  
+
 📍 U.S. Fish and Wildlife Service (FWS) 
+
 📍 U.S. Food and Drug Administration (FDA) 
 
 ---
@@ -81,7 +88,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 We’re enhancing user experience based on your feedback!  
 
-- Use the **“Is This Page Helpful?”** button on each page to submit feedback.  
+- Use the **“Is This Page Helpful?”** survey on the bottom of each page to submit feedback.  
 - For transparency, the **aggregate customer satisfaction results** from the past 30 days are now displayed and updated **daily**.  
 
 ![Circle chart displaying customer feedback satisfaction](https://github.com/user-attachments/assets/f0438748-dbd5-437f-90e8-b33ca3143384)  
