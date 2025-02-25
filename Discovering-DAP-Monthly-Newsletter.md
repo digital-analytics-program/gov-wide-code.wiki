@@ -43,7 +43,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
   ⚠️ **Note** : If your website uses DAP centralized hosting, the change is already in effect.
  > [!IMPORTANT]
- > **Check Your DAP Code Version**: [Instructions for how to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
+ > **Check Your DAP Code Version**: [Instructions to check if your website is using the latest DAP code version](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Version).
 
 - **Enhanced Form Interaction**:
   - DAP has enabled the enhanced measurements for form interactions. 
@@ -56,7 +56,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 #### 🔹 **[New Data Visualization](https://analytics.usa.gov/visualizations)**  
 
 - **Explore millions of government pages and thousands of websites with [interactive visualizations](https://analytics.usa.gov/visualizations)**  
-  - Filter by government-wide, specific agency, date ranges, and metrics to analyze trends  
+  - Filter by government-wide, a specific agency, date ranges, and metrics to analyze trends.  
   - Discover the most visited websites and identify effectiveness of webpages!
 
 ![Bubble chart displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/dcf8492b-8d6d-47ea-921d-80a899c5b393)
@@ -66,7 +66,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 #### 🔹 **New Time Filters for Dashboard Data** - Users can now filter and download data for these time ranges:   
 
    * 30 minutes(real-time data)  
-   * Yesterday, 7 days, 30 days, and 90 days 
+   * Yesterday, Last 7 days, Last 30 days, and Last 90 days 
    * Previous & Current Fiscal Year
    * Previous & Current Calendar Year  
 
