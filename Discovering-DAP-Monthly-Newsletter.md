@@ -58,8 +58,8 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 - **Explore millions of government pages and thousands of websites with [interactive visualizations](https://analytics.usa.gov/visualizations)**  
   - Filter by government-wide, specific agency, date ranges, and metrics to analyze trends  
   - Discover the most visited websites and identify effectiveness of webpages!
- 
-![Bubble chart displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/ba34fc25-0e45-483e-a08a-753cab2e36b6)  
+
+![Bubble chart displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/dcf8492b-8d6d-47ea-921d-80a899c5b393)
 
 ---
 
