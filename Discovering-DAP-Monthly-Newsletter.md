@@ -27,33 +27,34 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 ## February 2025 Newsletter
 ### What's New in DAP? 
 > [!IMPORTANT]
-> **Important Change to Your DAP Login**
-* Starting **February 20, 2025**, DAP will begin moving users to a new login method using a GSA Google Identity account @[apps.gsa.gov](http://apps.gsa.gov/).
-* For more information, please visit [this wiki page.](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)
+> **New Code Release and Important Changes to Your DAP Login**:
+* **[DAP Released Version 8.6](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**:
+  * **Unified Hostnames**: In the latest code release, DAP combined `www` and `non-www` traffic in GA4. For instance, instead of seeing separate view counts for `gsaadvantage.gov` and `www.gsaadvantage.gov' , you'll soon start to see a single summed count for `gsaadvantage.gov`.
+    > Note: this is a change in how the data is collected, not just in how it is displayed, so the change will not be retroactive.
+  * **Form Interactions**: DAP has turned on enhanced measurements for form interactions and created Exploration Reports for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and for all the sub-properties. 
 
+* **[Important Changes to Your DAP Login](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**: DAP is currently in the process of moving users to a new login method using a GSA Google Identity account @[apps.gsa.gov](http://apps.gsa.gov/). For more information, please visit [this wiki page.](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)
+
+### What's New on analytics.usa.gov?
 > [!IMPORTANT]
-> **NEW CODE RELEASE: [DAP Release Version 8.6](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**
-* Unified hostnames by combining `www` and `non-www` traffic in GA4. So, for instance, instead of seeing separate view counts for `gsaadvantage.gov` and `www.gsaadvantage.gov`, you'll soon start to see a single summed count for `gsaadvantage.gov`.
-> Note: this is a change in how the data is collected, not just in how it is displayed, so the change will not be retroactive.
-* Turned on enhanced measurements for Form Interactions and created Exploration Reports for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and for all the sub-properties. 
-> The Forms Interactions exploration report has 5 tabs : 
-> 1. All Form Events - This report displays all form interaction events.
-> 2. form_start - This report displays all the form start interactions.
-> 3. form_submit - This report displays all form submission interactions.
-> 4. Forms funnel / Device category - This funnel report displays how many users initiated and later submitted the form by device category.
-> 5. Forms funnel / Country - This funnel form report displays the number of users who started the form and later submitted it by country.
+> **New Features on analytics.usa.gov**:
+* **[New Data Visualization](https://analytics.usa.gov/visualizations)**: Explore millions of government pages and thousands of websites at a glance by changing date ranges, adjusting metrics, and visualizing top traffic data either by specific agency or government-wide. With this functionality, the public can uncover the most visited pages or websites over different periods, examine how specific content is performing, and analyze which areas of government web space attract the most attention.
+![Bubble chart visual displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/ba34fc25-0e45-483e-a08a-753cab2e36b6)
+* **New Time Filters**: Added the ability for users to filter and download each data card on the dashboard by the time ranges below:
+   * 30 minutes for data available in real-time 
+   * Yesterday, 7 days, 30 days, and 90 days
+   * Previous & Current Fiscal Year
+   * Previous & Current Calendar Year 
 
-> [!IMPORTANT]
-> **What's New on analytics.usa.gov**:
-* Added time filters to each data card on the dashboard. Users can filter for data within 30 minutes for data available in real-time and can filter for Yesterday, 7 days, 30 days, and 90 days for all the data on the dashboard.
-* Added new subagencies:
-   * U.S Fish and Wildlife Service (FWS) 
-   * U.S. Food and Drug Administration(FDA)
-   * U.S. Marine Corps
-   * U.S. Space Force
-   * Forest Service
-   * Defense Health Agency
+* **New Subagencies**: The following subagencies were added to the dashboard:
+  * Forest Service
+  * Defense Health Agency
+  * U.S. Centers for Disease and Prevention (CDC)
+  * U.S. Fish and Wildlife Service (FWS)
+  * U.S. Food and Drug Administration(FDA)
 
+* **Customer Feedback**: To help us continually enhance our platform, please provide feedback using the “Is This Page Helpful?” mechanism at the bottom of each page. For transparency, we are displaying the aggregate customer feedback satisfaction results over the last 30 days (updates daily).
+![Circle chart displaying the percentage of customer feedback satisfied with the helpfulness of webpages on the website](https://github.com/user-attachments/assets/f0438748-dbd5-437f-90e8-b33ca3143384)
 
 ***
 ## January 2025 Newsletter
