@@ -29,7 +29,7 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 > [!IMPORTANT]
 > **New Code Release and Important Changes to Your DAP Login**:
 * **[DAP Released Version 8.6](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**:
-  * **Unified Hostnames**: In the latest code release, DAP combined `www` and `non-www` traffic in GA4. For instance, instead of seeing separate view counts for `gsaadvantage.gov` and `www.gsaadvantage.gov' , you'll soon start to see a single summed count for `gsaadvantage.gov`.
+  * **Unified Hostnames**: In the latest code release, DAP combined `www` and `non-www` traffic in GA4. For instance, instead of seeing separate view counts for `gsaadvantage.gov` and `www.gsaadvantage.gov`, you'll soon start to see a single summed count for `gsaadvantage.gov`.
     > Note: this is a change in how the data is collected, not just in how it is displayed, so the change will not be retroactive.
   * **Form Interactions**: DAP has turned on enhanced measurements for form interactions and created Exploration Reports for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and for all the sub-properties. 
 
