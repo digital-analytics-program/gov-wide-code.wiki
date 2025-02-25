@@ -24,37 +24,73 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 * [July 2024 Newsletter](https://github.com/digital-analytics-program/gov-wide-code/wiki/Discover-DAP-Monthly-Newsletter#july-2024-newsletter)
 
 ***
-## February 2025 Newsletter
-### What's New in DAP? 
-> [!IMPORTANT]
-> **New Code Release and Important Changes to Your DAP Login**:
-* **[DAP Released Version 8.6](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**:
-  * **Unified Hostnames**: In the latest code release, DAP combined `www` and `non-www` traffic in GA4. For instance, instead of seeing separate view counts for `gsaadvantage.gov` and `www.gsaadvantage.gov`, you'll soon start to see a single summed count for `gsaadvantage.gov`.
-    > Note: this is a change in how the data is collected, not just in how it is displayed, so the change will not be retroactive.
-  * **Form Interactions**: DAP has turned on enhanced measurements for form interactions and created Exploration Reports for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and for all the sub-properties. 
+# February 2025 Newsletter
+## 🚀 **What's New in DAP?**  
 
-* **[Important Changes to Your DAP Login](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**: DAP is currently in the process of moving users to a new login method using a GSA Google Identity account @[apps.gsa.gov](http://apps.gsa.gov/). For more information, please visit [this wiki page.](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)
+### 🔹 **[Important Changes to Your DAP Login](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**  
 
-### What's New on analytics.usa.gov?
-> [!IMPORTANT]
-> **New Features on analytics.usa.gov**:
-* **[New Data Visualization](https://analytics.usa.gov/visualizations)**: Explore millions of government pages and thousands of websites at a glance by changing date ranges, adjusting metrics, and visualizing top traffic data either by specific agency or government-wide. With this functionality, the public can uncover the most visited pages or websites over different periods, examine how specific content is performing, and analyze which areas of government web space attract the most attention.
-![Bubble chart visual displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/ba34fc25-0e45-483e-a08a-753cab2e36b6)
-* **New Time Filters**: Added the ability for users to filter and download each data card on the dashboard by the time ranges below:
-   * 30 minutes for data available in real-time 
-   * Yesterday, 7 days, 30 days, and 90 days
-   * Previous & Current Fiscal Year
-   * Previous & Current Calendar Year 
+- DAP is transitioning users to a **new login method** using **GSA Google Identity accounts** (`@[apps.gsa.gov](http://apps.gsa.gov/)`).  
+- This transition is currently in progress.  
+- For full details, visit **[this wiki page](https://github.com/digital-analytics-program/gov-wide-code/wiki/Important-Change-to-Your-DAP-Login)**
 
-* **New Subagencies**: The following subagencies were added to the dashboard:
-  * Forest Service
-  * Defense Health Agency
-  * U.S. Centers for Disease and Prevention (CDC)
-  * U.S. Fish and Wildlife Service (FWS)
-  * U.S. Food and Drug Administration(FDA)
+---
 
-* **Customer Feedback**: To help us continually enhance our platform, please provide feedback using the “Is This Page Helpful?” mechanism at the bottom of each page. For transparency, we are displaying the aggregate customer feedback satisfaction results over the last 30 days (updates daily).
-![Circle chart displaying the percentage of customer feedback satisfied with the helpfulness of webpages on the website](https://github.com/user-attachments/assets/f0438748-dbd5-437f-90e8-b33ca3143384)
+### 🔹 **[DAP Version 8.6 Released!](https://github.com/digital-analytics-program/gov-wide-code/releases/tag/untagged-80ff0c07527db49296e6)**  
+
+#### ✅ **Key Updates:**  
+- **Unified Hostnames**:  
+  - DAP has merged `www` and `non-www` traffic into a single view in GA4.  
+  - Example: Instead of separate counts for `[gsaadvantage.gov](http://gsaadvantage.gov/)` and `[www.gsaadvantage.gov](http://www.gsaadvantage.gov/)`, they will now appear as a **combined total for `[gsaadvantage.gov](http://gsaadvantage.gov/)`**.  
+  - ⚠️ **Note**: This change affects how data is collected, not just how it is displayed, meaning it is **not retroactive**.  
+ - **Form Interactions Tracking**:  
+  - Enhanced form interaction tracking is now enabled.  
+  - New Exploration Reports are available for the [government-wide property](https://analytics.google.com/analytics/web/?utm_source=OGB&utm_medium=app&authuser=0#/analysis/p393249053/edit/WlcDSOOFTgak6XUkKYbhlg) and all sub-properties.  
+
+---
+
+## 📊 **What's New on [analytics.usa.gov?](http://analytics.usa.gov/)** 
+
+### 🔹 **[New Data Visualization Tools](https://analytics.usa.gov/visualizations)**  
+
+- **Explore government-wide web traffic with interactive visualizations**  
+- Adjust **date ranges, metrics, and filters** to analyze trends  
+- Discover the **most visited pages** across agencies  
+ 
+![Bubble chart displaying government-wide hostnames and page paths by page views](https://github.com/user-attachments/assets/ba34fc25-0e45-483e-a08a-753cab2e36b6)  
+
+---
+
+### 🔹 **New Time Filters for Dashboard Data**  
+
+Users can now filter and download data for these time ranges:  
+✅ **30 minutes** (real-time data)  
+✅ **Yesterday, 7 days, 30 days, and 90 days**  
+✅ **Previous & Current Fiscal Year**  
+✅ **Previous & Current Calendar Year**  
+
+---
+
+### 🔹 **Newly Added Subagencies**  
+
+The following **subagencies** are now featured on the dashboard:  
+📍 **Forest Service**  
+📍 **Defense Health Agency**  
+📍 **Centers for Disease Control and Prevention (CDC)**  
+📍 **U.S. Fish and Wildlife Service (FWS)**  
+📍 **U.S. Food and Drug Administration (FDA)**  
+
+---
+
+### 🔹 **Customer Feedback & Transparency**  
+
+We’re enhancing user experience based on your feedback!  
+
+- Use the **“Is This Page Helpful?”** button on each page to submit feedback.  
+- For transparency, the **aggregate customer satisfaction results** from the past 30 days are now displayed and updated **daily**.  
+
+![Circle chart displaying customer feedback satisfaction](https://github.com/user-attachments/assets/f0438748-dbd5-437f-90e8-b33ca3143384)  
+
+---
 
 ***
 ## January 2025 Newsletter
