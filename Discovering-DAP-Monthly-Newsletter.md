@@ -48,9 +48,9 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ### 📊 **What's New on [analytics.usa.gov?](http://analytics.usa.gov/)** 
 
-#### 🔹 **[New Data Visualization Tools](https://analytics.usa.gov/visualizations)**  
+#### 🔹 **[New Data Visualization](https://analytics.usa.gov/visualizations)**  
 
-- **Explore millions of government pages and thousands of websites with interactive visualizations**  
+- **Explore millions of government pages and thousands of websites with [interactive visualizations](https://analytics.usa.gov/visualizations)**  
   - Filter by government-wide, specific agency, date ranges, and metrics to analyze trends  
   - Discover the most visited websites and identify effectiveness of webpages!
  
