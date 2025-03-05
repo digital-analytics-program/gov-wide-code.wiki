@@ -5,8 +5,8 @@ This page displays a weekly snapshot for federal government public websites part
 ## Overview 
 ![image](https://github.com/user-attachments/assets/18aad829-5766-48f1-a55a-c79f8ef61c0d)
 
-## Top Agencies by Page Views
-![image](https://github.com/user-attachments/assets/60970ffd-219c-4088-9bbc-cb4be1bf1fd9)
+## Top 15 Agencies by Page Views
+![image](https://github.com/user-attachments/assets/9b5da18b-319d-43e4-8044-35d2feb4d1cd)
 
 ## Device Category 
 ![image](https://github.com/user-attachments/assets/e7048d6d-7f92-45b5-80d4-e1d738753a97)
