@@ -3,10 +3,10 @@
 This page displays a weekly snapshot for federal government public websites participating in DAP!
 
 ## Overview 
-![image](https://github.com/user-attachments/assets/6713c852-449c-477e-9e37-be6d0a7df8e8)
+![image](https://github.com/user-attachments/assets/18aad829-5766-48f1-a55a-c79f8ef61c0d)
 
 ## Top Agencies by Page Views
-![image](https://github.com/user-attachments/assets/d4c83f7c-c325-445f-801e-33914fe25742)
+![image](https://github.com/user-attachments/assets/60970ffd-219c-4088-9bbc-cb4be1bf1fd9)
 
 ## Device Category 
 ![image](https://github.com/user-attachments/assets/e7048d6d-7f92-45b5-80d4-e1d738753a97)
