@@ -1,6 +1,6 @@
 # **DAP's Weekly Digest: Feb 25, 2025 - March 4, 2025**  
 
-This week's digital analytics report highlights key trends in public engagement with federal websites, influenced by executive actions, severe weather events, and global economic shifts.  
+This week's digital analytics report highlights key trends in public engagement with U.S. federal websites, influenced by executive actions, natural disasters, and international policy. 
 
 ---
 
@@ -50,7 +50,7 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
 
 ---
 
-## 📢 **Disclaimer**  
+#### 📢 **Disclaimer**  
 The findings in the DAP weekly digest are based on website usage and traffic data collected across all DAP-participating, public-facing government websites. The number of websites participating in DAP can fluctuate weekly, so the directional information presented here should only be used for general insights into online visitor behavior trends.
 
 📌 **Stay updated with real-time analytics:** [analytics.usa.gov](http://analytics.usa.gov/)
