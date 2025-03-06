@@ -6,19 +6,16 @@ This week's digital analytics report highlights key trends in public engagement 
 
 ## **📜 Executive Actions**  
 
-Recent executive directives have significantly impacted online activity across federal government websites.  
+Recent executive directives have significantly impacted online activity across federal government websites. The **U.S. Office of Personnel Management(OPM)** published the memo **["Guidance on Agency RIF and Reorganization Plans"](https://opm.gov/policy-data-oversight/latest-memos/guidance-on-agency-rif-and-reorganization-plans-requested-by-implementing-the-president-s-department-of-government-efficiency-workforce-optimization-initiative.pdf)** on **February 26, 2025**, becoming the most accessed federal document over the past 7 days.  
 
-###  **U.S. Office of Personnel Management (OPM) :**  
-The memo **["Guidance on Agency RIF and Reorganization Plans"](https://opm.gov/policy-data-oversight/latest-memos/guidance-on-agency-rif-and-reorganization-plans-requested-by-implementing-the-president-s-department-of-government-efficiency-workforce-optimization-initiative.pdf)** was published on **February 26, 2025**, becoming the most accessed federal document over the past 7 days.  
-
-#### 📝 **Memo Overview:**  
+ 📝 **Memo Overview:**  
 - Directs all executive departments and agencies to develop **Agency RIF and Reorganization Plans (AARP)** 
 
-#### 📊 **Impact on Web Analytics:**   
+### 📊 **Impact on Web Analytics:**   
    
 * This document's popularity reflects heightened interest in workforce restructuring policies and their implications for federal employees.
   
-* 📥 **Downloads in the Last 7 Days: 79,422**  
+* 📥 Downloaded **79,422** times over the past 7 days. 
 
 ---
 
@@ -30,7 +27,7 @@ Severe weather conditions have driven increased public engagement with federal g
 
 - Widespread evacuations in **South Carolina** and **North Carolina** led to a surge in visits to **[forecast.weather.gov](http://forecast.weather.gov/)**  
 
-#### 📊 **Impact on Web Analytics:** 
+### 📊 **Impact on Web Analytics:** 
 
 Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) from **Myrtle Beach, SC**.
  
@@ -39,7 +36,7 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
 
 - A **storm complex** caused extensive power outages in Texas.  
 
-#### 📊 **Impact on Web Analytics:** 
+### 📊 **Impact on Web Analytics:** 
 Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) from **Dallas-Fort Worth, TX**.
 
 
@@ -51,7 +48,7 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
   - **Mexico & Canada:** Enforcement of 25% tariffs on imports
   - **China:** Additional tariff hikes  
 
-#### 📊 **Impact on Web Analytics**  
+### 📊 **Impact on Web Analytics**  
  Increased visits on U.S. federal website users from **Mexico, Canada, and China** 
 - 🇺🇸 United States: 879K users  
 - 🇨🇳 China: 49K users  
