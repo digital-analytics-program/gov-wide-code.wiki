@@ -2,6 +2,10 @@
 
 This week's digital analytics report highlights key trends in public engagement with U.S. federal websites, influenced by executive actions, natural disasters, and international policy. 
 
+📊 **Overview**
+Total Users: 283.6 Million (1% increase from previous year)
+Total Page Views:1.4 Billion (5% increase from previous year)
+
 ---
 
 ## **📜 Executive Actions**  
