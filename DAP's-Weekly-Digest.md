@@ -41,7 +41,7 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
 
  📈 **Implementation of New Tariffs**   
 
-  - 25% additional tariff on imports from **Canada and Mexico** and a 10% additional tariff on imports from **China**.
+  25% additional tariff on imports from **Canada and Mexico** and a 10% additional tariff on imports from **China**.
   
 
 ### 📊 **Impact on Web Analytics:**   
