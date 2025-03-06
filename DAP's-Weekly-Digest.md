@@ -23,28 +23,20 @@ Recent executive directives have significantly impacted online activity across f
 
 Severe weather conditions have driven increased public engagement with federal government websites. Traffic spikes to emergency and weather-related federal sites confirm the public’s reliance on government resources during natural disasters.
 
-### 🔥 **Wildfires in the Carolinas (March 2, 2025)**  
-
-- Widespread evacuations in **South Carolina** and **North Carolina** led to a surge in visits to **[forecast.weather.gov](http://forecast.weather.gov/)**  
-
-### 📊 **Impact on Web Analytics:** 
-
-Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) from **Myrtle Beach, SC**.
+ 🔥 **Wildfires in the Carolinas (March 2, 2025)** : Widespread evacuations in **South Carolina** and **North Carolina** led to a surge in visits to **[forecast.weather.gov](http://forecast.weather.gov/)**  
  
-
-### ⚡ **Severe Weather in Texas (March 4, 2025)**  
-
-- A **storm complex** caused extensive power outages in Texas.  
+⚡ **Severe Weather in Texas (March 4, 2025)**: A **storm complex** caused extensive power outages in Texas.  
 
 ### 📊 **Impact on Web Analytics:** 
-Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) from **Dallas-Fort Worth, TX**.
 
+Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) from **Myrtle Beach, SC** and from **Dallas-Fort Worth, TX**.
 
 ---
 
 ## **🌎 Geopolitical Events & Trade Policies**  
 
-### 📈 **Implementation of New Tariffs**   
+ 📈 **Implementation of New Tariffs**   
+
   - **Mexico & Canada:** Enforcement of 25% tariffs on imports
   - **China:** Additional tariff hikes  
 
@@ -61,4 +53,4 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
 ## 📢 **Conclusion**  
 This week’s analytics reflect how policy changes, natural disasters, and international economic shifts drive public engagement with U.S. federal websites. 
 
-📌 **Stay updated with real-time analytics:** [[analytics.usa.gov](http://analytics.usa.gov/)](https://analytics.usa.gov/)
+📌 **Stay updated with real-time analytics:** [analytics.usa.gov](http://analytics.usa.gov/)
