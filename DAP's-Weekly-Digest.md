@@ -23,7 +23,7 @@ Recent executive directives have significantly impacted online activity across f
 
 Severe weather conditions have driven increased public engagement with federal government websites. Traffic spikes to emergency and weather-related federal sites confirm the public’s reliance on government resources during natural disasters.
 
- 🔥 **Wildfires in the Carolinas (March 2, 2025)** : Widespread evacuations in **South Carolina** and **North Carolina** led to a surge in visits to **[forecast.weather.gov](http://forecast.weather.gov/)**  
+ 🔥 **Wildfires in the Carolinas (March 2, 2025)** : Widespread evacuations in **South Carolina** and **North Carolina**.
  
 ⚡ **Severe Weather in Texas (March 4, 2025)**: A **storm complex** caused extensive power outages in Texas.  
 
