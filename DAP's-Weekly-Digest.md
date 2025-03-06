@@ -9,7 +9,7 @@ This week's digital analytics report highlights key trends in public engagement 
 Recent executive directives have significantly impacted online activity across federal government websites. The **U.S. Office of Personnel Management(OPM)** published the memo **["Guidance on Agency RIF and Reorganization Plans"](https://opm.gov/policy-data-oversight/latest-memos/guidance-on-agency-rif-and-reorganization-plans-requested-by-implementing-the-president-s-department-of-government-efficiency-workforce-optimization-initiative.pdf)** on **February 26, 2025**, becoming the most accessed federal document over the past 7 days.  
 
  📝 **Memo Overview:**  
-- Directs all executive departments and agencies to develop **Agency RIF and Reorganization Plans (AARP)** 
+- Directs all executive departments and agencies to develop Agency RIF and Reorganization Plans (AARP). 
 
 ### 📊 **Impact on Web Analytics:**   
    
