@@ -41,7 +41,7 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
   - **China:** Additional tariff hikes  
 
 ### 📊 **Impact on Web Analytics:**   
- Increased visits on U.S. federal website users from **Mexico, Canada, and China** 
+ Increased visits on U.S. federal website users from **Mexico, Canada, and China**.
 - 🇺🇸 United States: 879K users  
 - 🇨🇳 China: 49K users  
 - 🇨🇦 Canada: 21K users  
