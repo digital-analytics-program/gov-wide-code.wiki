@@ -3,8 +3,8 @@
 This week's digital analytics report highlights key trends in public engagement with U.S. federal websites, influenced by executive actions, natural disasters, and international policy. 
 
 📊 **Overview**
-Total Users: 283.6 Million (1% increase from previous year)
-Total Page Views:1.4 Billion (5% increase from previous year)
+- **Total Users:** 283.6 Million (**⬆️ 1% YoY**)  
+- **Total Page Views:** 1.4 Billion (**⬆️ 5% YoY**)  
 
 ---
 
@@ -46,11 +46,12 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
 
 ### 📊 **Impact on Web Analytics:**   
  
-Increased visits on U.S. federal website users from **China** in comparison to the same week the previous year. However, the number of users from Canada and Mexico remained fairly stable compared to the previous year.
+There is a significant increase on active users on U.S. federal website users from **China**. Active users from Canada and Mexico remained fairly stable compared to the previous year.
 
-🇨🇳 China: 4.1 M Active Users (Increase of 52% over the same week the previous year)
-🇨🇦 Canada: 5.7M Active Users
-🇲🇽 Mexico: 4.2M Active Users
+📍 **User Activity by Country:**  
+- 🇨🇳 **China:** **4.1M** active users (**⬆️ 52% YoY**)  
+- 🇨🇦 **Canada:** **5.7M** active users  
+- 🇲🇽 **Mexico:** **4.2M** active users 
 
 ---
 
