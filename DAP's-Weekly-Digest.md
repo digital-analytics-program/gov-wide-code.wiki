@@ -41,13 +41,12 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
   
 
 ### 📊 **Impact on Web Analytics:**   
- Increased visits on U.S. federal website users from **Mexico, Canada, and China**.
+ 
+Increased visits on U.S. federal website users from **China** in comparison to the same week the previous year. However, the number of users from Canada and Mexico remained fairly stable compared to the previous year.
 
-* 🇺🇸 United States: 178 M users
-* 🇨🇦 Canada: 4.3 M users
-* 🇲🇽 Mexico: 3.5 M users
-* 🇨🇳 China: 3.2 M users
-
+🇨🇳 China: 4.1 M Active Users (Increase of 52% over the same week the previous year)
+🇨🇦 Canada: 5.7M Active Users
+🇲🇽 Mexico: 4.2M Active Users
 
 ---
 
