@@ -1,6 +1,6 @@
-# **DAP's Weekly Digest: Feb 25, 2025 - March 4, 2025**  
+# **Feb 25, 2025 - March 4, 2025**  
 
-This week's digital analytics report highlights key trends in public engagement with U.S. federal websites, influenced by executive actions, natural disasters, and international policy. 
+This week's key trends in public engagement with U.S. federal websites are executive actions, natural disasters, and international policy.
 
 📊 **Overview**
 - **Total Users:** 283.6 Million (**⬆️ 1% YoY**)  
@@ -10,7 +10,7 @@ This week's digital analytics report highlights key trends in public engagement 
 
 ## **📜 Executive Actions**  
 
-Recent executive directives have significantly impacted online activity across federal government websites. The **U.S. Office of Personnel Management(OPM)** published the memo **["Guidance on Agency RIF and Reorganization Plans"](https://opm.gov/policy-data-oversight/latest-memos/guidance-on-agency-rif-and-reorganization-plans-requested-by-implementing-the-president-s-department-of-government-efficiency-workforce-optimization-initiative.pdf)** on **February 26, 2025**, becoming the most accessed federal document over the past 7 days.  
+Recent executive directives have notably impacted online activity across federal government websites. The **U.S. Office of Personnel Management(OPM)** published the memo **["Guidance on Agency RIF and Reorganization Plans"](https://opm.gov/policy-data-oversight/latest-memos/guidance-on-agency-rif-and-reorganization-plans-requested-by-implementing-the-president-s-department-of-government-efficiency-workforce-optimization-initiative.pdf)** on **February 26, 2025**, becoming the most accessed federal document over the past 7 days.  
 
  📝 **Memo Overview:**  
 - Directs all executive departments and agencies to develop Agency RIF and Reorganization Plans (AARP). 
@@ -33,7 +33,7 @@ Severe weather conditions have driven increased public engagement with federal g
 
 ### 📊 **Impact on Web Analytics:** 
 
-Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) from **Myrtle Beach, SC** and from **Dallas-Fort Worth, TX**.
+There is a significant increase in web traffic to [forecast.weather.gov](http://forecast.weather.gov/) from **Myrtle Beach, SC** and from **Dallas-Fort Worth, TX**.
 
 ---
 
@@ -46,13 +46,16 @@ Increased web traffic on [forecast.weather.gov](http://forecast.weather.gov/) fr
 
 ### 📊 **Impact on Web Analytics:**   
  
-There is a significant increase on active users on U.S. federal website users from **China**. Active users from Canada and Mexico remained fairly stable compared to the previous year.
+There is a significant increase in active users from **China** to  U.S. federal websites. No notable changes in active users from **Canada and Mexico** compared to the previous year.
 
 📍 **User Activity by Country:**  
 - 🇨🇳 **China:** **4.1M** active users (**⬆️ 52% YoY**)  
 - 🇨🇦 **Canada:** **5.7M** active users  
 - 🇲🇽 **Mexico:** **4.2M** active users 
 
+---
+
+## **Technology Trends**  
 ---
 
 #### 📢 **Disclaimer:** The findings in the DAP weekly digest are based on website usage and traffic data collected across all DAP-participating, public-facing government websites. The number of websites participating in DAP can fluctuate weekly, so the directional information presented here should only be used for general insights into online visitor behavior trends.
