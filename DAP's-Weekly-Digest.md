@@ -55,7 +55,6 @@ There is a significant increase on active users on U.S. federal website users fr
 
 ---
 
-#### 📢 **Disclaimer**  
-The findings in the DAP weekly digest are based on website usage and traffic data collected across all DAP-participating, public-facing government websites. The number of websites participating in DAP can fluctuate weekly, so the directional information presented here should only be used for general insights into online visitor behavior trends.
+#### 📢 **Disclaimer:** The findings in the DAP weekly digest are based on website usage and traffic data collected across all DAP-participating, public-facing government websites. The number of websites participating in DAP can fluctuate weekly, so the directional information presented here should only be used for general insights into online visitor behavior trends.
 
 📌 **Stay updated with real-time analytics:** [analytics.usa.gov](http://analytics.usa.gov/)
