@@ -49,7 +49,7 @@ Severe weather conditions have driven increased public engagement with federal w
 - **Minnesota:** ⬆️ **14.8%** 
 - **Arizona:** ⬆️ **11.8%** 
 
-**[Earthquake.usgs.gov](http://earthquake.usgs.gov/)Traffic Surge:** compared to the previous week
+**[Earthquake.usgs.gov](http://earthquake.usgs.gov/) Traffic Surge:** compared to the previous week
 
 - **California:** ⬆️ **117%**  
 
@@ -59,7 +59,7 @@ Severe weather conditions have driven increased public engagement with federal w
 
 **India-United Kingdom Free Trade Agreement (FTA):** 
 
-* A proposed agreement that would increase trade and investment between the two countries. The agreement would also create opportunities in education, healthcare, and technology.
+A proposed agreement that would increase trade and investment between the two countries. The agreement would also create opportunities in education, healthcare, and technology.
 
 
 ### **Impact on Web Analytics** 
