@@ -64,7 +64,7 @@ Severe weather conditions have driven increased public engagement with federal w
 
 ### **Impact on Web Analytics** 
 
-Ongoing negations between **India** and the **UK** drove web traffic from both countries. 
+Ongoing negotiations between **India** and the **UK** drove web traffic from both countries. 
 
 📍 **User Activity by Country:**
  
