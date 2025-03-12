@@ -40,7 +40,7 @@ Severe weather conditions have driven increased public engagement with federal w
 
 ###  📊  **Impact on Web Analytics:** 
 
-** [Forecast.weather.gov](http://forecast.weather.gov/)** traffic spiked compared to last week in affected regions:
+**[Forecast.weather.gov](http://forecast.weather.gov/)** traffic spiked compared to last week in affected regions:
 
 - **Illinois:** ⬆️ **7.9%** 
 - **Texas:** ⬆️ **10.8%** 
