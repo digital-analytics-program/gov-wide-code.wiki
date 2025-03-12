@@ -1,7 +1,7 @@
 # **March 4, 2025 - March 11, 2025**  
 ##  📊 **Overview**
-- **Total Users:** 254 Million ⬆️ 2.4% compared to previous week
-- **Total Page Views:** 1.2 Billion ⬆️ 2.2% compared to previous week 
+- **Total Users:** 254 Million ⬆️ 2.4% from the previous week
+- **Total Page Views:** 1.2 Billion ⬆️ 2.2% from the previous week 
 ---
 ## 📜 **U.S. Citizenship and Immigration Services (USCIS)** 
  
@@ -12,8 +12,8 @@ On **March 8, 2025**, USCIS announced updates to the **[Form I-485, Application 
  ✅ USCIS has **waived the COVID-19 vaccination documentation requirement** on **Form I-693**, simplifying the application process. 
 
 ###  📊 **Impact on Web Analytics:** 
-- 📥 **[Form I-485](https://www.uscis.gov/i-485)** was the **most accessed federal document** over the past week, it was downloaded **74,277** times over the past 7 days. 
-- The form update and policy change likely contributed to the surge in website visits. 
+- 📥 The updated **[Form I-485](https://www.uscis.gov/i-485)** became the **most accessed federal document**, downloaded **74,277** times in the past 7 days. 
+
 
 ---
 
@@ -22,8 +22,7 @@ On **March 8, 2025**, USCIS announced updates to the **[Form I-485, Application 
 On **March 9, 2025**, clocks moved forward one hour for Daylight Saving Time. 
 
 ###  📊 **Impact on Web Analytics:** 
-- **National Institute of Standards and Technology (NIST)** experienced a **75.3% increase** in traffic on Sunday, March 9 compared to Sunday, March 2. 
-
+- **National Institute of Standards and Technology (NIST)** experienced a **75.3% increase** in traffic on Sunday, March 9 compared to the previous Sunday.
 ---
 
 ## 🌦️ **Weather Events**
@@ -41,14 +40,14 @@ Severe weather conditions have driven increased public engagement with federal w
 
 ###  📊  **Impact on Web Analytics:** 
 
-** Increased traffic on [Forecast.weather.gov](http://forecast.weather.gov/)** from users from the following States compared to the previous week;
+** [Forecast.weather.gov](http://forecast.weather.gov/)** traffic spiked compared to last week in affected regions:
 
 - **Illinois:** ⬆️ **7.9%** 
 - **Texas:** ⬆️ **10.8%** 
 - **Minnesota:** ⬆️ **14.8%** 
 - **Arizona:** ⬆️ **11.8%** 
 
-** Increased traffic on [Earthquake.usgs.gov](http://earthquake.usgs.gov/)** from users from California.
+**[Earthquake.usgs.gov](http://earthquake.usgs.gov/)** traffic surged from California users.
 
 - **California:** ⬆️ **117%**  
 
