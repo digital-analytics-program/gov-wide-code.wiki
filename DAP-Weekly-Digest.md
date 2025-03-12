@@ -41,14 +41,14 @@ Severe weather conditions have driven increased public engagement with federal w
 
 ###  📊  **Impact on Web Analytics:** 
 
-**[Forecast.weather.gov](http://forecast.weather.gov/) Traffic Increases:** compared to the previous week
+** Increased traffic on [Forecast.weather.gov](http://forecast.weather.gov/)** from users from the following States compared to the previous week;
 
 - **Illinois:** ⬆️ **7.9%** 
 - **Texas:** ⬆️ **10.8%** 
 - **Minnesota:** ⬆️ **14.8%** 
 - **Arizona:** ⬆️ **11.8%** 
 
-**[Earthquake.usgs.gov](http://earthquake.usgs.gov/) Traffic Surge:** compared to the previous week
+** Increased traffic on [Earthquake.usgs.gov](http://earthquake.usgs.gov/)** from users from California.
 
 - **California:** ⬆️ **117%**  
 
