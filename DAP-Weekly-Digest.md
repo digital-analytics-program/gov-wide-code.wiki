@@ -13,7 +13,7 @@ On **March 8, 2025**, USCIS announced updates to the **[Form I-485, Application 
 
 ###  📊 **Impact on Web Analytics:** 
 - **[Form I-485](https://www.uscis.gov/i-485)** was the **most accessed federal document** over the past week. 
-- 📥 **74,277 downloads** in the past 7 days. 
+- 📥 [Form I-485](https://www.uscis.gov/i-485) was downloaded **74,277** times over the past 7 days. 
 - The form update and policy change likely contributed to the surge in website visits. 
 
 ---
