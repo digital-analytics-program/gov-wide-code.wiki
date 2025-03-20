@@ -53,7 +53,7 @@ Missouri, Arkansas, Alabama, Oklahoma, Texas, Mississippi, Kansas, and North Car
 * **Missouri:**  ⬆️ **6.4%**
 
 ---
-## 🇺🇸 **The Federal Flexible Spending Account Program (FSAFEDS)**
+## 🇺🇲 **The Federal Flexible Spending Account Program (FSAFEDS)**
 
 * Special enrollment period now open for members of the uniformed services March 3, 2025 through March 31, 2025.
 
