@@ -2,8 +2,8 @@
 
 ## 📊**Overview**
 
-**Total Users: 268 Million**
-**Total Page Views: 1.3 Billion** 
+* **Total Users: 268 Million**
+* **Total Page Views: 1.3 Billion** 
 ---
 
 ## 📜 **JFK Assassination Records**
