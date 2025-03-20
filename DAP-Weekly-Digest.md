@@ -18,23 +18,21 @@ On March 18, 2025, the National Archives released all remaining classified recor
 
 ### 📊 **Impact on Web Analytics:**
 
-* 📥 [JFK Assassination Records - 2025 Documents ](https://www.archives.gov/research/jfk/release-2025) had over 8.7 MILLION downloads in the last 7 days.  
+* 📥 [JFK Assassination Records - 2025 Documents ](https://www.archives.gov/research/jfk/release-2025) had over **8.7 MILLION downloads** since the release on March 18, 2025.
 
-* 👀 [Archives.gov](http://archives.gov/) had the highest percentage change of views with an increase of over 613% compared to last week
+* 👀 [Archives.gov](http://archives.gov/) had the highest percentage change of views with an increase of over **613%** compared to the previous week.
 
 ---
 
 ## 🚀**SpaceX Crew-9 Returns**
 
-After spending 286 days (9 months) in space, 278 days longer than originally planned. NASA astronauts Butch Wilmore and Suni Williams returned to Earth aboard SpaceX’s Dragon spacecraft.
+* After spending 286 days (9 months) in space, 278 days longer than originally planned. NASA astronauts Butch Wilmore and Suni Williams returned to Earth aboard SpaceX’s Dragon spacecraft.
 
 ### 📊 **Impact on Web Analytics:**
 
 * 📥The top two videos played this week came from the undocking and splash down of the SpaceX Dragon spacecraft
-[The undocking of the Dragon spacecraft](https://nasa.gov/wp-content/uploads/2025/03/crew-9.mp4) from the International Space Station had 900k views
-* [The splash down of the Dragon spacecraft](https://nasa.gov/wp-content/uploads/2025/03/crew-9-splasdown-broadcast-clip.mp4) in the Gulf of America had 572k views
-
-* ⬆️ +170% change in Total Users compared to the previous week
+[The undocking of the Dragon spacecraft](https://nasa.gov/wp-content/uploads/2025/03/crew-9.mp4) from the International Space Station had **900k views**.
+* [The splash down of the Dragon spacecraft](https://nasa.gov/wp-content/uploads/2025/03/crew-9-splasdown-broadcast-clip.mp4) in the Gulf of America had **572k views**. ⬆️ +170% change in Total Users compared to the previous week
 
 ---
 ## 🌦️ **Weather Events**
@@ -57,13 +55,14 @@ Missouri, Arkansas, Alabama, Oklahoma, Texas, Mississippi, Kansas, and North Car
 ---
 ## 🇺🇸 **The Federal Flexible Spending Account Program (FSAFEDS)**
 
-* Special enrollment period now open for member of the uniformed services March 3, 2025 through March 31, 2025.
+* Special enrollment period now open for members of the uniformed services March 3, 2025 through March 31, 2025.
 
 ### 📊 **Impact on Web Analytics:**
 
-* Increased traffic on [FSAFeds.gov](https://fsafeds.gov/): ⬆️ 17,039.16% compared to the previous week's views!
+* Increased traffic on [FSAFeds.gov](https://fsafeds.gov/): ⬆️ **17,039.16% ** increase in views compared to the previous week!
 
 ## 📢 **Disclaimer**
+
 The findings in this report are based on website usage data collected across DAP-participating, public-facing government websites. The number of participating websites may vary weekly, so this data should be used for general insights into visitor behavior trends.
 
 
