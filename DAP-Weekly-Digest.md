@@ -1,3 +1,75 @@
+# **March 12, 2025 - March 19, 2025**
+
+## 📊**Overview**
+
+**Total Users: 268 Million**
+**Total Page Views: 1.3 Billion** 
+---
+
+## 📜 **JFK Assassination Records**
+
+On March 18, 2025, the National Archives released all remaining classified records related to the John F. Kennedy assassination, following [a directive from President Donald Trump](https://www.whitehouse.gov/fact-sheets/2025/01/fact-sheet-president-donald-j-trump-orders-declassification-of-jfk-rfk-and-mlk-assassination-files/). The records can now be accessed:
+
+✅ Online via the National Archives website. JFK Assassination Records - 2025 Documents 
+
+✅ In person at the National Archives at College Park, Maryland in hard copy or analog media formats.
+
+✅ As digitization progresses, additional records will continue to be uploaded online.
+
+### 📊 **Impact on Web Analytics:**
+
+* 📥 [JFK Assassination Records - 2025 Documents ](https://www.archives.gov/research/jfk/release-2025) had over 8.7 MILLION downloads in the last 7 days.  
+
+* 👀 [Archives.gov](http://archives.gov/) had the highest percentage change of views with an increase of over 613% compared to last week
+
+---
+
+## 🚀**SpaceX Crew-9 Returns**
+
+After spending 286 days (9 months) in space, 278 days longer than originally planned. NASA astronauts Butch Wilmore and Suni Williams returned to Earth aboard SpaceX’s Dragon spacecraft.
+
+### 📊 **Impact on Web Analytics:**
+
+* 📥The top two videos played this week came from the undocking and splash down of the SpaceX Dragon spacecraft
+[The undocking of the Dragon spacecraft](https://nasa.gov/wp-content/uploads/2025/03/crew-9.mp4) from the International Space Station had 900k views
+* [The splash down of the Dragon spacecraft](https://nasa.gov/wp-content/uploads/2025/03/crew-9-splasdown-broadcast-clip.mp4) in the Gulf of America had 572k views
+
+* ⬆️ +170% change in Total Users compared to the previous week
+
+---
+## 🌦️ **Weather Events**
+
+Severe weather conditions have driven increased public engagement with federal websites, particularly for emergency preparedness and response.
+
+⚡**Tornado Outbreak (March 13–17, 2025)**: A widespread and deadly tornado outbreak occurred, marking the second-largest on record for March. Over 120 tornadoes were reported across 11 states, resulting in more than 40 fatalities. 
+* The affected states included:
+Missouri, Arkansas, Alabama, Oklahoma, Texas, Mississippi, Kansas, and North Carolina.
+
+⚡ **Blizzard Conditions (March 18–19, 2025)**: A powerful storm system brought blizzard conditions to parts of the Midwest and Great Plains, leading to road closures and power outages. 
+* The affected states included:Nebraska, Kansas, and Colorado to Wisconsin.
+
+### 📊 **Impact on Web Analytics:**
+[Forecast.weather.gov](http://forecast.weather.gov/) : Traffic increased from the previous week from the following states: 
+* **Arkansas:** ⬆️ 32.4% 
+* **Mississippi:** ⬆️ 6.5%
+* **Missouri:**  ⬆️ 6.4%
+
+---
+## 🇺🇸 ** The Federal Flexible Spending Account Program (FSAFEDS)**
+
+* Special enrollment period now open for member of the uniformed services March 3, 2025 through March 31, 2025.
+
+### 📊 **Impact on Web Analytics:**
+
+* [FSAFeds.gov](https://fsafeds.gov/): ⬆️ 17,039.16% compared to the previous week
+
+## 📢 **Disclaimer**
+The findings in this report are based on website usage data collected across DAP-participating, public-facing government websites. The number of participating websites may vary weekly, so this data should be used for general insights into visitor behavior trends.
+
+
+📌 **Stay updated with real-time analytics: [analytics.usa.gov](http://analytics.usa.gov/)**
+
+
 # **March 4, 2025 - March 11, 2025**  
 ##  📊 **Overview**
 - **Total Users:** 254 Million ⬆️ 2.4% from the previous week
