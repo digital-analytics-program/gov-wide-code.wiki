@@ -59,7 +59,7 @@ Missouri, Arkansas, Alabama, Oklahoma, Texas, Mississippi, Kansas, and North Car
 
 ### 📊 **Impact on Web Analytics:**
 
-* Increased traffic on [FSAFeds.gov](https://fsafeds.gov/): ⬆️ **17,039.16% ** increase in views compared to the previous week!
+* Increased traffic on [FSAFeds.gov](https://fsafeds.gov/): ⬆️ **17,039.16%** increase in views compared to the previous week!
 
 ## 📢 **Disclaimer**
 
