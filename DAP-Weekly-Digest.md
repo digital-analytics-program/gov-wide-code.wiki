@@ -29,7 +29,7 @@ On March 18, 2025, the National Archives released all remaining classified recor
 
 ### 📊 **Impact on Web Analytics:**
 
-* 📥The top two videos played this week came from the undocking and splash down of the SpaceX Dragon spacecraft
+* 📥 The top two videos played this week came from the undocking and splash down of the SpaceX Dragon spacecraft
 [The undocking of the Dragon spacecraft](https://nasa.gov/wp-content/uploads/2025/03/crew-9.mp4) from the International Space Station had **900k views**.
 * [The splash down of the Dragon spacecraft](https://nasa.gov/wp-content/uploads/2025/03/crew-9-splasdown-broadcast-clip.mp4) in the Gulf of America had **572k views**. ⬆️ *170%* change in Total Users compared to the previous week
 
