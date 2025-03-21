@@ -18,7 +18,7 @@ On March 18, 2025, the National Archives released all remaining classified recor
 
 ### 📊 **Impact on Web Analytics:**
 
-* 📥 [JFK Assassination Records - 2025 Documents ](https://www.archives.gov/research/jfk/release-2025) had over **11 MILLION downloads** since the release on March 18, 2025.
+* 📥 [JFK Assassination Records - 2025 Documents ](https://www.archives.gov/research/jfk/release-2025) had more than **11 MILLION downloads** since the release on March 18, 2025.
 
 * 👀 [Archives.gov](http://archives.gov/) had the highest percentage change of views with an increase of over **613%** compared to the previous week.
 
