@@ -10,7 +10,7 @@
 
 On March 18, 2025, the National Archives released all remaining classified records related to the John F. Kennedy assassination, following [a directive from President Donald Trump](https://www.whitehouse.gov/fact-sheets/2025/01/fact-sheet-president-donald-j-trump-orders-declassification-of-jfk-rfk-and-mlk-assassination-files/). The records can now be accessed:
 
-✅ Online via the National Archives website. JFK Assassination Records - 2025 Documents 
+✅ Online via the National Archives website. [JFK Assassination Records - 2025 Documents ](https://www.archives.gov/research/jfk/release-2025)
 
 ✅ In person at the National Archives at College Park, Maryland in hard copy or analog media formats.
 
