@@ -14,7 +14,6 @@ On March 18, 2025, the National Archives released all remaining classified recor
 
 ✅ In person at the National Archives at College Park, Maryland in hard copy or analog media formats.
 
-✅ As digitization progresses, additional records will continue to be uploaded online.
 
 ### 📊 **Impact on Web Analytics:**
 
