@@ -1,4 +1,4 @@
-**DAP Code v8.4 Quick Guide**
+**DAP Code v8.6 Quick Guide**
 
 # Introduction
 
