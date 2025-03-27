@@ -7,6 +7,13 @@
 ---
 ## 🚨 **Key Policy & Regulatory Events**
 
+### 📜 **USDA's $10B in Economic Assistance**
+ 
+The U.S. Department of Agriculture (USDA) expedited distribution of $10 billion in direct economic assistance to agricultural producers. This effort aims to support farmers facing higher costs and market uncertainties. 
+
+* 📊 All of USDA's web traffic increased ⬆️ **270%** from the previous week.
+
+* 📊 Specifically, the website fsis.usda.gov increased ⬆️ **42%** from the previous week.
 ### 📜 **Corporate Transparency Act (CTA)**
 
 Financial Crimes Enforcement Network (FinCEN) has been actively involved in legal proceedings to reinstate the CTA, which mandates companies to disclose their true ownership. Businesses are actively seeking compliance guidance and information.
@@ -27,14 +34,6 @@ The Office of Surface Mining Reclamation and Enforcement (OSMRE) is soliciting p
 
 * 📊 OSMRE's web traffic increased ⬆️ **42%** from the previous week.
 
-### 📜 **USDA's 0B in Economic Assistance**
- 
-The U.S. Department of Agriculture (USDA) expedited distribution of $10 billion in direct economic assistance to agricultural producers. This effort aims to support farmers facing higher costs and market uncertainties. 
-
-* 📊 All of USDA's web traffic increased ⬆️ **270%** from the previous week.
-
-* 📊 Specifically, the website fsis.usda.gov increased ⬆️ **42%** from the previous week.
-
 ---
 
 ## 🌍 **Geopolitical Events**
@@ -53,7 +52,10 @@ For NASA’s Astronomy Picture of the Day on March 24th, NASA released a timelap
 
 The findings in this report are based on website usage data collected across DAP-participating, public-facing government websites. The number of participating websites may vary weekly, so this data should be used for general insights into visitor behavior trends.
 
-📌 Stay updated with real-time analytics: [analytics.usa.gov](http://analytics.usa.gov/)# **March 12, 2025 - March 19, 2025**
+📌 Stay updated with real-time analytics: [analytics.usa.gov](http://analytics.usa.gov/)
+
+---
+# **March 12, 2025 - March 19, 2025**
 
 ---
 ## 📊**Overview**
