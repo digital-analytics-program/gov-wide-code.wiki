@@ -40,7 +40,7 @@ The Office of Surface Mining Reclamation and Enforcement (OSMRE) is soliciting p
 
 ## 🌍 **Geopolitical Events**
 
-🇲🇽 **Mexico**: There was a **16%** ⬆️increase in active users from Mexico compared to the previous week. This may have been influenced by FinCEN’s issuance of the Corporate Transparency Act (CTA), which has heightened interest among Mexican financial institutions and businesses regarding new reporting requirements for money services firms operating along the southwest border.
+🇲🇽 **Mexico**: There was a ⬆️ **16%** increase in active users from Mexico compared to the previous week. This may have been influenced by FinCEN’s issuance of the Corporate Transparency Act (CTA), which has heightened interest among Mexican financial institutions and businesses regarding new reporting requirements for money services firms operating along the southwest border.
 
 
 
