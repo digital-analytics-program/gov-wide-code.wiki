@@ -54,6 +54,24 @@ NASA’s Astronomy Picture of the Day on March 24th featured a stunning timelaps
 * 📊 This video was the highest viewed video for the past week with over 👀 **390,000 views**. 
 
 ---
+## 💸 **Internal Revenue Service (IRS)**
+
+The 2024 tax season is here. With taxes due on April 15, 2025, millions of Americans have visited IRS.gov. Whether to file their tax returns or get their refund status.
+
+💰 The [IRS.gov](https://www.irs.gov/) homepage had the most page views compared to the previous time period. 
+
+📬 The [IRS payments subpages](https://www.irs.gov/payments) saw a ⬆️ 3.14% increase in page views compared to the previous week. 
+
+💲Less Americans are tracking their refund status, though still holding the second spot for the most page views this week. [https://www.irs.gov/wheres-my-refund](https://www.irs.gov/wheres-my-refund) saw a ⬇️ **14.19%** decrease in traffic compared to the previous week.
+
+
+Outside of the JFK assassination records, the IRS holds the top spot for the most files downloaded by users.
+
+
+* The [1040 Form](https://www.irs.gov/pub/irs-pdf/f1040.pdf) had the highest number of downloads with **192,000** downloads over the last 7 days.
+* The [2024 Instruction 1040](https://www.irs.gov/pub/irs-pdf/i1040gi.pdf) saw the second highest number downloads with **181,000** downloads over the last 7 days.
+
+---
 ## 📢 **Disclaimer**
 
 The findings in this report are based on website usage data collected across DAP-participating, public-facing government websites. The number of participating websites may vary weekly, so this data should be used for general insights into visitor behavior trends.
