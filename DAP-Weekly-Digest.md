@@ -11,41 +11,45 @@
  
 The U.S. Department of Agriculture (USDA) expedited distribution of $10 billion in direct economic assistance to agricultural producers. This effort aims to support farmers facing higher costs and market uncertainties. 
 
-* 📊 All of USDA's web traffic increased ⬆️ **270%** from the previous week.
+* 📊 USDA's total web traffic increased ⬆️ **270%** compared to the previous week.
 
-* 📊 Specifically, the website fsis.usda.gov increased ⬆️ **42%** from the previous week.
+* 📊 [fsis.usda.gov](fsis.usda.gov) increased ⬆️ **42%** compared to the previous week.
+
+### 📜 **FERC's 2024 State of the Markets Report**
+
+On March 20, 2025, the Federal Energy Regulatory Commission (FERC) published its 2024 State of the Markets Report, providing an in-depth analysis of energy market trends. The report has attracted significant attention from industry stakeholders and the general public.
+
+* 📊 Overall FERC's web traffic increased ⬆️ **70%** compared to the previous week.
+
+* 📊 [cms.ferc.gov](cms.ferc.gov) web traffic increased ⬆️ **200%** compared to the previous week.
+
 ### 📜 **Corporate Transparency Act (CTA)**
 
 Financial Crimes Enforcement Network (FinCEN) has been actively involved in legal proceedings to reinstate the CTA, which mandates companies to disclose their true ownership. Businesses are actively seeking compliance guidance and information.
 
-*  📊 FinCEN web traffic increased ⬆️ **22%** from the previous week.
+*  📊 FinCEN web traffic increased ⬆️ **22%** compared to the previous week.
 
-### 📜 **FERC's 2024 State of the Markets Report**
-
-Federal Energy Regulatory Commission (FERC) released the 2024 State of the Markets Report on March 20, 2025. This comprehensive analysis of energy market trends has drawn considerable interest from industry stakeholders and the public. 
-
-* 📊 All of FERC's web traffic increased ⬆️ **70%** from the previous week.
-
-* 📊 Specifically, the website cms.ferc.gov web traffic increased ⬆️ **200%** from the previous week.
 
 ### 📜 **OSMRE Public Comment Initiative**
 
 The Office of Surface Mining Reclamation and Enforcement (OSMRE) is soliciting public comments for their upcoming evaluation year. This initiative encourages engagement from citizens, environmental groups, and industry professionals. 
 
-* 📊 OSMRE's web traffic increased ⬆️ **42%** from the previous week.
+* 📊 OSMRE's web traffic increased ⬆️ **42%** compared to the previous week.
 
 ---
 
 ## 🌍 **Geopolitical Events**
 
-🇲🇽 **Mexico**: There was a **16%** ⬆️increase in active users from Mexico compared to the previous week. This may have been influenced by FinCEN’s issuance of the CTA requiring increased reporting for money services businesses on the southwest border. This directive has heightened interest among Mexican financial institutions and businesses. 
+🇲🇽 **Mexico**: There was a **16%** ⬆️increase in active users from Mexico compared to the previous week. This may have been influenced by FinCEN’s issuance of the Corporate Transparency Act (CTA), which has heightened interest among Mexican financial institutions and businesses regarding new reporting requirements for money services firms operating along the southwest border.
+
+
 
 ---
 ## 🌒 **Lunar Eclipse**
 
-For NASA’s Astronomy Picture of the Day on March 24th, NASA released a timelapse video of a lunar eclipse over Uruguay on March 13th. Titled [A Total Lunar Eclipse Over Uruguay](https://apod.nasa.gov/apod/ap250324.html). There will be another partial lunar eclipse visible this Saturday across Europe, western Africa, eastern North America and northern Asia.
+NASA’s Astronomy Picture of the Day on March 24th featured a stunning timelapse video of a total lunar eclipse over Uruguay from March 13, 2025. The video is titled [A Total Lunar Eclipse Over Uruguay](https://apod.nasa.gov/apod/ap250324.html). There will be another partial lunar eclipse visible this Saturday across Europe, western Africa, eastern North America and northern Asia.
 
-* 📊 This video was the highest viewed video for the past week with over 👀 **390k views**. 
+* 📊 This video was the highest viewed video for the past week with over 👀 **390,000 views**. 
 
 ---
 ## 📢 **Disclaimer**
