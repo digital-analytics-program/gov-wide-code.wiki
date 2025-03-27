@@ -1,5 +1,56 @@
-# **March 12, 2025 - March 19, 2025**
+# **March 19, 2025 - March 26, 2025**
+---
+## 📊 **Overview**
 
+* **Total Users: 238 Million**
+* **Total Page Views: 1.2 Billion**
+---
+## 🚨 **Key Policy & Regulatory Events Driving Web Traffic**
+
+### 📜 **Coroparate Transparency Act (CTA)**
+
+Financial Crimes Enforcement Network (FinCEN) has been actively involved in legal proceedings to reinstate the CTA, which mandates companies to disclose their true ownership. This has garnered significant attention from businesses seeking compliance information.
+
+#### 📊 **Impact on Web Analytics:**
+* 📥 FinCEN increase in web traffic: Total Users increased ⬆️ **22%** from the previous week.
+
+### 📜 **State of the Markets Report**
+
+Federal Energy Regulatory Commission (FERC) released the 2024 State of the Markets Report on March 20, 2025. This comprehensive analysis of energy market trends has drawn considerable interest from industry stakeholders and the public. 
+
+#### 📊 **Impact on Web Analytics:**
+* 📥 FERC increase in web traffic: Total Users increase ⬆️ **70%** from the previous week.
+* 📥 cms.ferc.gov: Total Users increased ⬆️ **200%** from the previous week.
+
+### 📜 **Office of Surface Mining Reclamation and Enforcement (OSMRE)**
+
+The Office of Surface Mining Reclamation and Enforcement (OSMRE) is soliciting public comments for their upcoming evaluation year. This initiative encourages engagement from citizens, environmental groups, and industry professionals. 
+
+#### 📊 **Impact on Web Analytics:**
+
+* 📥 OSMRE increase in web traffic: Total Users increased ⬆️ **42%** from the previous week.
+
+### 📜 **U.S. Department of Agriculture (USDA**)
+ 
+The U.S. Department of Agriculture (USDA) expedited distribution of $10 billion in direct economic assistance to agricultural producers. This effort aims to support farmers facing higher costs and market uncertainties. 
+#### 📊 **Impact on Web Analytics:**
+* 📥 USDA overall increase in web traffic: Total Users increased ⬆️ **270%** from the previous week.
+* 📥fsis.usda.gov: Total Users increased ⬆️ **42%** from the previous week.
+---
+## 🌍 **Geopolitical Events**
+
+🇲🇽 **Mexico**: There was a **16%** ⬆️increase in active users from Mexico compared to the previous week. This may have been influenced by FinCEN’s issuance of the CTA requiring increased reporting for money services businesses on the southwest border. This directive has heightened interest among Mexican financial institutions and businesses. 
+---
+## 🌒 **Lunar Eclipse**
+
+For NASA’s Astronomy Picture of the Day on March 24th. NASA released a timelapse video of a lunar eclipse over Uruguay on March 13th. Titled [A Total Lunar Eclipse Over Uruguay](https://apod.nasa.gov/apod/ap250324.html). This video was the highest viewed video for the past week with over 👀 **390k views**. There will be another partial lunar eclipse visible this Saturday across Europe, western Africa, eastern North America and northern Asia.
+---
+## 📢 **Disclaimer**
+
+The findings in this report are based on website usage data collected across DAP-participating, public-facing government websites. The number of participating websites may vary weekly, so this data should be used for general insights into visitor behavior trends.
+
+📌 Stay updated with real-time analytics: [analytics.usa.gov](http://analytics.usa.gov/)# **March 12, 2025 - March 19, 2025**
+---
 ## 📊**Overview**
 
 * **Total Users: 268 Million**
