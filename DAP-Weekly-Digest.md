@@ -33,23 +33,29 @@ The Office of Surface Mining Reclamation and Enforcement (OSMRE) is soliciting p
 ### 📜 **U.S. Department of Agriculture (USDA**)
  
 The U.S. Department of Agriculture (USDA) expedited distribution of $10 billion in direct economic assistance to agricultural producers. This effort aims to support farmers facing higher costs and market uncertainties. 
+
 #### 📊 **Impact on Web Analytics:**
 * 📥 USDA overall increase in web traffic: Total Users increased ⬆️ **270%** from the previous week.
 * 📥fsis.usda.gov: Total Users increased ⬆️ **42%** from the previous week.
+
 ---
+
 ## 🌍 **Geopolitical Events**
 
 🇲🇽 **Mexico**: There was a **16%** ⬆️increase in active users from Mexico compared to the previous week. This may have been influenced by FinCEN’s issuance of the CTA requiring increased reporting for money services businesses on the southwest border. This directive has heightened interest among Mexican financial institutions and businesses. 
+
 ---
 ## 🌒 **Lunar Eclipse**
 
 For NASA’s Astronomy Picture of the Day on March 24th. NASA released a timelapse video of a lunar eclipse over Uruguay on March 13th. Titled [A Total Lunar Eclipse Over Uruguay](https://apod.nasa.gov/apod/ap250324.html). This video was the highest viewed video for the past week with over 👀 **390k views**. There will be another partial lunar eclipse visible this Saturday across Europe, western Africa, eastern North America and northern Asia.
+
 ---
 ## 📢 **Disclaimer**
 
 The findings in this report are based on website usage data collected across DAP-participating, public-facing government websites. The number of participating websites may vary weekly, so this data should be used for general insights into visitor behavior trends.
 
 📌 Stay updated with real-time analytics: [analytics.usa.gov](http://analytics.usa.gov/)# **March 12, 2025 - March 19, 2025**
+
 ---
 ## 📊**Overview**
 
