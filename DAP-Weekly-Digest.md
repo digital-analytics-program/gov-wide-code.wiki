@@ -4,7 +4,7 @@
 
 * **Total Users: 238 Million**
 * **Total Page Views: 1.2 Billion**
-* **Total Files Downloaded: 23. 5 Million**
+* **Total Files Downloaded: 23.5 Million**
 * 📥 [JFK Assassination Records - 2025 Documents ](https://www.archives.gov/research/jfk/release-2025)has a total of more than **13.6 million downloads** since the release on March 18, 2025.
 ---
 ## 🚨 **Key Policy & Regulatory Events**
