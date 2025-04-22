@@ -3,7 +3,7 @@
 The DAP program offers the DAP Code as a means for agencies to participate in DAP while also providing more advanced measurement capabilities for Google Analytics, in an easy-to-install format. The below section lists out advanced features of the DAP Code and links to their reference section for details on how to install it.
 
 ## Set Agency
-This value is required to be implemented for every agency. This enables the DAP team to understand differences in web trends across participating agencies and enables the DAP team to create a filtered view for the agency to use and analyze.
+This **value is required** to be implemented for every agency. This enables the DAP team to understand differences in web trends across participating agencies and enables the DAP team to create a filtered view for the agency to use and analyze.
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-0059ea8c-7fff-a984-895b-519dec6b0879">
 Query String Parameter | Data Type | Default Value | Description | Default Behavior
@@ -12,7 +12,10 @@ agency | String | unspecified:domain.com | Agency custom dimension value | Agenc
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS"></script`>
+**Example: <...agency=HHS">**
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS"></script>
+```
 
 ## Set Sub-Agency
 This value is not required but is recommended to implement when applicable. This enables the DAP team to understand differences in web trends across participating sub-agencies.
@@ -24,7 +27,10 @@ subagency | String | unspecified:domain.com domain.com | Sub-agency custom dimen
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&subagency=FEMA"></script>`
+**Example: <...agency=HHS&subagency=FEMA">**
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&subagency=FEMA"></script>
+```
 
 ## Set Site Topic
 This value is not required but is recommended to implement when applicable. This enables the DAP team to understand differences in web trends across different website topics, such as health or travel.
@@ -36,7 +42,10 @@ sitetopic | String | unspecified:domain.com | Site topic custom dimension value 
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&sitetopic=health"></script>`
+**Example: <...agency=HHS&sitetopic=health">**
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&sitetopic=health"></script>
+```
 
 ## Set Site Platform
 This value is not required but is recommended to implement when applicable. This enables the DAP team to understand differences in web trends across different website platforms, such as Cloud.gov Pages.
@@ -48,7 +57,10 @@ siteplatform | String | unspecified:domain.com | Site platform custom dimension 
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&siteplatform=SitesUSA"></script>`
+**Example: <..agency=HHS&siteplatform=SitesUSA">**
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&siteplatform=SitesUSA"></script>
+```
 
 ## Set Search Tracking
 If your website utilizes a site search engine, you may be able to track the queries your users type into their site searches in your DAP agency reporting. In the examples shown below, assume that the user did a search for “money” and the site search results page had a URL that looks like this: [www.website.com/search?term=money](http://www.website.com/search?term=money)
@@ -63,7 +75,9 @@ sp | Comma separated string | By default, these search parameters are automatica
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&sp=term"></script>`
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&sp=term"></script>
+```
 
 ## Extended Document Download Tracking
 
@@ -82,7 +96,9 @@ exts | Comma |   | Additional download | Only the pre-defined file extensions w
 
 Note: You can add multiple additional file types by setting the exts parameter to multiple values separated by a comma string, such as: exts=psd,png,json
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&exts=psd"></script>`
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&exts=psd"></script>
+```
 
 ## YouTube Tracking
 
@@ -95,7 +111,9 @@ yt | boolean | false | Enable/Disable YouTube Tracker | YouTube videos will not 
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&yt=false"></script>`
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&yt=false"></script>
+```
 
 ## Automatic HTML5 Media Tracking
 
@@ -108,7 +126,9 @@ htmlvideo | boolean | true | Enable/Disable HTML5 Video/AudioTracker | HTML5 med
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>`
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>
+```
 
 ## Configure YouTube video / HTML5 Media Milestones
 
@@ -121,7 +141,9 @@ ytm | Number from preselected values 10,20, or 25 | 25 | Controls the frequency 
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&ytm=20"></script>`
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&ytm=20"></script>
+```
 
 ## Parallel Google Analytics (GA4) Properties
 
@@ -135,7 +157,9 @@ pga4 | Measurement ID |   | Parallel GA4 Trackers | No additional properties ar
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&pga4=G-111111"></script>`
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&pga4=G-111111"></script>
+```
 
 
 ## Parallel Google Analytics (GA4) Property Custom Dimensions
@@ -167,7 +191,9 @@ autotracker | boolean | true | Enable/Disable AutoTracker | Downloads and outbou
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&autotracker=false"></script>`
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&autotracker=false"></script>
+```
 
 ## Set Cookie Expiration Date
 
@@ -180,7 +206,9 @@ cto | Integer (of months) | 24 | Ga cookie expiration in months | GA cookie expi
 
 </b>
 
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&cto=12"></script>`
+```
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&cto=12"></script>
+```
 
 ## Cookie Flags
 
@@ -205,10 +233,12 @@ custurl | Boolean |   | Custom Page Path | No custom path is used
 
 </b>
 
-`<script type="text/javascript">`
-`var custom_dap_data = {url : '/customURL?q=text', title : "custom --- title"};`
-`</script>`
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&custurl=true"></script>`
+```
+<script type="text/javascript">
+var custom_dap_data = {url : '/customURL?q=text', title : "custom --- title"};
+</script>`
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&custurl=true"></script>
+```
 
 ## Report a custom page title
 
@@ -225,10 +255,12 @@ custitle | Boolean |   | Custom Page Title | No custom title is used
 
 </b>
 
-`<script type="text/javascript">`
-`var custom_dap_data = {url : '/customURL?q=text', title : "custom --- title"};`
-`</script>`
-`<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&custitle=true"></script>`
+```
+<script type="text/javascript">
+var custom_dap_data = {url : '/customURL?q=text', title : "custom --- title"};
+</script>
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&custitle=true"></script>
+```
 
 ## Query-string parameters
 
