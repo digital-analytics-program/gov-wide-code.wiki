@@ -75,6 +75,7 @@ sp | Comma separated string | By default, these search parameters are automatica
 
 </b>
 
+**Example: <...agency=HHS&sp=term">**
 ```
 <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&sp=term"></script>
 ```
@@ -96,6 +97,7 @@ exts | Comma |   | Additional download | Only the pre-defined file extensions w
 
 Note: You can add multiple additional file types by setting the exts parameter to multiple values separated by a comma string, such as: exts=psd,png,json
 
+**Example <...agency=HHS&exts=psd">**
 ```
 <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&exts=psd"></script>
 ```
@@ -111,6 +113,7 @@ yt | boolean | false | Enable/Disable YouTube Tracker | YouTube videos will not 
 
 </b>
 
+**Example: <...agency=HHS&yt=false">**
 ```
 <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&yt=false"></script>
 ```
@@ -126,6 +129,7 @@ htmlvideo | boolean | true | Enable/Disable HTML5 Video/AudioTracker | HTML5 med
 
 </b>
 
+**Example: <...agency=HHS&htmlvideo=false">**
 ```
 <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&htmlvideo=false"></script>
 ```
@@ -141,6 +145,7 @@ ytm | Number from preselected values 10,20, or 25 | 25 | Controls the frequency 
 
 </b>
 
+**Example: <...agency=HHS&ytm=20">**
 ```
 <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&ytm=20"></script>
 ```
@@ -157,6 +162,7 @@ pga4 | Measurement ID |   | Parallel GA4 Trackers | No additional properties ar
 
 </b>
 
+**Example: <...agency=HHS&pga4=G-111111">**
 ```
 <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&pga4=G-111111"></script>
 ```
@@ -191,6 +197,7 @@ autotracker | boolean | true | Enable/Disable AutoTracker | Downloads and outbou
 
 </b>
 
+**Example: <...agency=HHS&autotracker=false">**
 ```
 <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&autotracker=false"></script>
 ```
@@ -206,6 +213,7 @@ cto | Integer (of months) | 24 | Ga cookie expiration in months | GA cookie expi
 
 </b>
 
+**Example: <...agency=HHS&cto=12">**
 ```
 <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=HHS&cto=12"></script>
 ```
