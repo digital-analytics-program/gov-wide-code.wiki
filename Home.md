@@ -14,7 +14,7 @@
 * Agencies are required to participate in GSA's government-wide Digital Analytics Program (DAP). Participation in DAP does not preclude agencies from using other web analytics services. _- Office of Management and Budget in M-23-22, Delivering a Digital-First Public Experience_
 
 # Requesting Access to DAP
-* Any federal employee or contractor who works for a participating agency may request access to DAP
+* Any federal employee or contractor who works for a participating agency with a .gov/.mil email address may request access to DAP. Exceptions for .edu and .org account can be made. **No personal accounts**, such as gmail, nor **team shared accounts** are allowed.
 
 * Email dap@gsa.gov to request access to DAP
 
@@ -26,7 +26,7 @@ To register a new website to DAP, agencies need to  follow these steps:
 
 1. [Fill out this form](https://docs.google.com/forms/d/1N9hP9O4q9wjFqtJBB44kppFs3ZUhFArk00Xm9Ymie0c/viewform?edit_requested=true).
 
-2. Follw-up with DAP by emailing dap@gsa.gov to begin implementation of the DAP code.
+2. Follow-up with DAP by emailing dap@gsa.gov to begin implementation of the DAP code.
 
 
 # On Which Pages Should Agencies Install the DAP Code? 
