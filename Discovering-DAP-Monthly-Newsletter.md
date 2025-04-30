@@ -23,6 +23,40 @@ Read our monthly newsletter to stay up to date on the latest announcements and a
 
 ***
 
+## April 2025 Newsletter
+
+### 🛰️ **What's New in DAP?**  
+
+#### 👥 GA4 Audiences
+- DAP has added new Audiences listed below. These have been applied, if applicable, to all CFO Act Agencies and will be added shortly to the rest of the sub-properties.
+     - **Form Starters** - Users who started a form but did not submit
+     - **Form Submitters** - Users who submitted a form
+     - **Video Starters** - Users who started a video but did not complete
+     - **Highly Engaged Video Viewers** - Users who watched a video greater than 75%
+     - **Internal Search Users (Last 30 Days)** - Users who performed a site search at any point in time (30 days)
+- Audiences can be used in report comparisons for better analysis, monitoring and user behavior insights.
+- For further information on GA4 Audiences visit the [Introduction to audiences in Google Analytics](https://support.google.com/analytics/answer/12799087?hl=en) page. 
+- If you would like to add an audience please reach out to the help desk at dap@gsa.gov.
+
+#### 📁 GA4 Filters
+- Some sub-properties have had their domain filters adjusted. This applies to head agencies that have sub-agencies listed in DAP (e.g. DOD -> DOD Army, DOD Marines, etc.). You may notice a drop off in traffic at the head agency level. However, no data as been lost. This is to ensure we are centralizing all relative metrics.
+     - Example: *.marines.mil has been removed from the **DOD Agency** property. All metrics for *.marines.mil will now only exist under the **DOD Marines** sub-property.
+- As always you can use the **GA4 - Gov Wide DAP Property** to view your metrics without a disruption in a time frame between these adjustment periods. 
+     
+⚠️ **Note**: You have a greater chance of sampling under the Gov Wide property. However create an exploration to generate an unsampled report.
+
+#### 📃 Wiki Updates
+- There have been multiple updates within DAP's wiki pages
+     - [DAP Code Capabilities Summary](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Code-Capabilities-Summary): Added examples under features and reformatted the example code to make it easier to copy
+     - [DAP Quick Technical Guide](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Quick-Technical-Guide): General formatting update along with example code formatting update to make it easier to copy
+     - [How to Find Your Agency's Data](https://github.com/digital-analytics-program/gov-wide-code/wiki/GA4-%E2%80%90-Finding-Agency-Specific-Data): Added a How to Find Your Agency's Data section. This is a quick how to, to help users get started in their GA4 journey.
+     - [GA4 ‐ Explorations](https://github.com/digital-analytics-program/gov-wide-code/wiki/GA4-%E2%80%90-Explorations): Updated and added more explanations on GA4 Explorations.
+
+#### 🔍 GSA Google Identity accounts
+- The creation of new GSA Google Identity accounts has been put on pause. Users can still log into GA4 via the typical sign in process.
+
+***
+
 ## February 2025 Newsletter
 
 ### 🚀 **What's New in DAP?**  
