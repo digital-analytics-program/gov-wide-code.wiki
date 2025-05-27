@@ -12,17 +12,39 @@ Here is the breakdown of these values:
 * parameter: Required, should be customized.
 > Must be a object with key value pair.  Example: 'form_name' : 'newsletter'
 
+Below are the currently predefined events:
+* [Virtual Pageview](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#virtual-pageviews)
+* [Download Button Click](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#download-button-click)
+* [Form Start](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#form-start)
+* [Form Progress](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#form-progress)
+* [Form Submit](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#form-submit)
+* [Content View](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#content-view)
+* [Social Share](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#social-share)
+* [Social Click](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#social-click)
+* [Image Click](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#image-click)
+* [Call To Action Click](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#call-to-action-cta-click)
+* [Navigation Click](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#navigation-click)
+* [Was This Page Helpful Submit](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#navigation-click)
+* [FAQ Click](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#faq-click)
+* [Accordion Click](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#accordion-click)
+* [Error](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#error)
+* [Search Filter](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#search-filter)
+* [Search - Sort](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#search---sort)
+
+
 # Virtual Pageviews
  
 A “virtual” pageview is when you send a pageview hit to Google Analytics, even though a full page load has not actually occurred. This is common to do in scenarios where new content is presented to the user without a new page being requested and rendered by the browser. Virtual pageview tracking is not controlled with a parameter, but rather with a function called gas4(). Add the function below to track virtual page view
 
 **Code Snippet:**
 
-`gas4('page_view',`
-`{`
-`'page_location':'<page_location>',`
-`'page_title':'<page_title>'}`
-`);`
+```
+gas4('page_view',`
+{
+'page_location':'<page_location>',
+'page_title':'<page_title>'}
+);
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
@@ -42,15 +64,17 @@ A “virtual” pageview is when you send a pageview hit to Google Analytics, ev
 Add the function below to track when a user downloads a file using Download Button.
 
 **Code Snippet:**
-`gas4('file_download',`
-`{`
-`'link_text':'<link_text>',`
-`'link_domain':'<link_domain>',`
-`'link_url':'<link_url>',`
-`'link_id':'<link_id>',`
-`'file_name':'<file_name>',`
-`'file_extension':'<file_extension>'`
-`});`
+```
+gas4('file_download',
+{
+'link_text':'<link_text>',
+'link_domain':'<link_domain>',
+'link_url':'<link_url>',
+'link_id':'<link_id>',
+'file_name':'<file_name>',
+'file_extension':'<file_extension>'
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
@@ -65,13 +89,15 @@ Add the function below to track when a user downloads a file using Download Butt
 Add the function below to track the first time a user interacts with a form
 
 **Code Snippet**:
-`gas4('form_start',`
-`{`
-`'form_name':'<form_name>',`
-`'form_id':'<form_id>',`
-`'form_destination':'<form_destination>',`
-`'section':'<section>'`
-`});`
+```
+gas4('form_start',
+{
+'form_name':'<form_name>',
+'form_id':'<form_id>',
+'form_destination':'<form_destination>',
+'section':'<section>'
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
@@ -86,15 +112,16 @@ Add the function below to track the first time a user interacts with a form
 Add the function below to track when a user interacts with a form (recommended for multi step form)
 
 **Code Snippet**:
-`gas4('form_progress',`
-`{`
-`'form_name':'<form_name>',`
-`'form_step':'<form_step>',`
-`'form_id':'<form_id>',`
-`'form_destination':'<form_destination>',`
-`'section':'<section>'`
-`});`
-
+```
+gas4('form_progress',
+{
+'form_name':'<form_name>',
+'form_step':'<form_step>',
+'form_id':'<form_id>',
+'form_destination':'<form_destination>',
+'section':'<section>'
+});
+```
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
 <img width="342" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/865a1ddc-677c-4391-9eee-c24580db1c30">
@@ -103,17 +130,43 @@ Add the function below to track when a user interacts with a form (recommended f
 
 <img width="230" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a11fe478-5bea-4dcc-ae97-87110d2c5710">
 
+# Form Submit
+
+Add the function below to track when the user submits a form
+
+**Code Snippet**:
+```
+gas4('form_submit',
+{
+'form_name':'<form_name>',
+'form_step':'<form_step>',
+'form_id':'<form_id>',
+'form_destination':'<form_destination>',
+'form_submit_text':'<form_submit_text>',
+'section':'<section>'
+});
+```
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="353" alt="image" src="https://github.com/user-attachments/assets/1cadf461-bf14-494e-8341-9ba38529cc15" />
+
+**Reporting Configuration Example**:
+
+<img width="242" alt="image" src="https://github.com/user-attachments/assets/71aebb6e-9487-40e9-8e99-aa363062b5ce" />
+
 # Content View
 Add the function below to track when a user view an important content
 
 **Code Snippet**:
-`gas4('content_view',`
-`{`
-`'content_id':'<content_id>',`
-`'content_type':'<content_type>',`
-`'content_name':'<content_name>',`
-`'section':'<section>'`
-`});`
+```
+gas4('content_view',
+{
+'content_id':'<content_id>',
+'content_type':'<content_type>',
+'content_name':'<content_name>',
+'section':'<section>'`
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
@@ -127,17 +180,19 @@ Add the function below to track when a user view an important content
 Add the function below to track when a user shares content on social profile
 
 **Code Snippet**:
-`gas4('social_share',`
-`{`
-`'link_text':'<link_text>',`
-`'link_domain':'<link_domain>',`
-`'link_url':'<link_url>',`
-`'link_id':'<link_id>',`
-`'link_classes':'<link_classes>',`
-`'social_network':'<social_network>',`
-`'content_type':'<content_type>',`
-`'section':'<section>',`
-`});`
+```
+gas4('social_share',
+{
+'link_text':'<link_text>',
+'link_domain':'<link_domain>',
+'link_url':'<link_url>',
+'link_id':'<link_id>',
+'link_classes':'<link_classes>',
+'social_network':'<social_network>',
+'content_type':'<content_type>',
+'section':'<section>',
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
@@ -152,22 +207,23 @@ Add the function below to track when a user shares content on social profile
 Add the function below to track when a user clicks content on social profile
 
 **Code Snippet**:
-`gas4('social_click',`
-`{`
-`'link_text':'<link_text>',`
-`'link_domain':'<link_domain>',`
-`'link_url':'<link_url>',`
-`'link_id':'<link_id>',`
-`'link_classes':'<link_classes>',`
-`'social_network':'<social_network>',`
-`'content_type':'<content_type>',`
-`'section':'<section>'`
-`});`
+```
+gas4('social_click',
+{
+'link_text':'<link_text>',
+'link_domain':'<link_domain>',
+'link_url':'<link_url>',
+'link_id':'<link_id>',
+'link_classes':'<link_classes>',
+'social_network':'<social_network>',
+'content_type':'<content_type>',
+'section':'<section>'
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
 <img width="336" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7ddf5d17-a7f0-478b-b1fe-5d8ddde0003d">
-
 
 **Reporting Configuration Example**:
 
@@ -178,15 +234,17 @@ Add the function below to track when a user clicks content on social profile
 Add the function below to track when a user clicks on a image
 
 **Code Snippet**:
-`gas4('image_click',`
-`{`
-`'link_text':'<link_text>',`
-`'link_domain':'<link_domain>',`
-`'link_url':'<link_url>',`
-`'link_id':'<link_id>',`
-`'link_classes':'<link_classes>',`
-`'section':'<section>'`
-`});`
+```
+gas4('image_click',
+{
+'link_text':'<link_text>',
+'link_domain':'<link_domain>',
+'link_url':'<link_url>',
+'link_id':'<link_id>',
+'link_classes':'<link_classes>',
+'section':'<section>'
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
@@ -201,16 +259,18 @@ Add the function below to track when a user clicks on a image
 Add the function below to track when a user clicks on a call to action
 
 **Code Snippet**:
-`gas4('cta_click',`
-`{`
-`'link_text':'<link_text>',`
-`'link_domain':'<link_domain>',`
-`'link_url':'<link_url>',`
-`'link_id':'<link_id>',`
-`'link_classes':'<link_classes>',`
-`'outbound':'<outbound>',`
-`'section':'<section>'`
-`});`
+```
+gas4('cta_click',
+{
+'link_text':'<link_text>',
+'link_domain':'<link_domain>',
+'link_url':'<link_url>',
+'link_id':'<link_id>',
+'link_classes':'<link_classes>',
+'outbound':'<outbound>',
+'section':'<section>'
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
@@ -225,17 +285,19 @@ Add the function below to track when a user clicks on a call to action
 Add the function below to track when a user click on a navigation menu
 
 **Code Snippet**:
-`gas4('navigation_click',`
-`{`
-`'link_text':'<link_text>',`
-`'link_domain':'<link_domain>',`
-`'link_url':'<link_url>',`
-`'link_id':'<link_id>',`
-`'link_classes':'<link_classes>',`
-`'outbound':'<outbound>',`
-`'section':'<section>',`
-`'menu_type':'<menu_type>'`
-`});`
+```
+gas4('navigation_click',
+{
+'link_text':'<link_text>',
+'link_domain':'<link_domain>',
+'link_url':'<link_url>',
+'link_id':'<link_id>',
+'link_classes':'<link_classes>',
+'outbound':'<outbound>',
+'section':'<section>',
+'menu_type':'<menu_type>'
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
@@ -250,14 +312,14 @@ Add the function below to track when a user click on a navigation menu
 Add the function below to track when a user submit the form Was this page helpful
 
 **Code Snippet**:
-
-`gas4('was_this_helpful_submit',`
-`{`
-`'choice':'<choice>',`
-`'reason':'<reason>',`
-`'section':'<section>'`
-`});`
-
+```
+gas4('was_this_helpful_submit',
+{
+'choice':'<choice>',
+'reason':'<reason>',
+'section':'<section>'
+});
+```
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
 <img width="343" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8e0966e7-b249-4a6e-91e2-ba3bf4e6116f">
@@ -270,12 +332,13 @@ Add the function below to track when a user submit the form Was this page helpfu
 Add the function below to track when a user expands/collapse a Frequently Asked Question in a page
 
 **Code Snippet**:
-`gas4('faq_click',`
-`{`
-`'selection':'<selection>',`
-`'section':'<section>'`
-`});`
-
+```
+gas4('faq_click',
+{
+'selection':'<selection>',
+'section':'<section>'
+});
+```
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
 <img width="338" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/cb50dd86-fc66-4241-b5cb-d8370ef1588f">
@@ -289,12 +352,13 @@ Add the function below to track when a user expands/collapse a Frequently Asked 
 Add the function below to track when a user click on the Accordion
 
 **Code Snippet**:
-`gas4('accordion _click',`
-`{`
-`'selection':'<selection>',`
-`'section':'<section>'`
-`});`
-
+```
+gas4('accordion _click',
+{
+'selection':'<selection>',
+'section':'<section>'
+});
+```
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
 <img width="338" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b93cc67b-4404-47ba-a519-45d34a1ef54c">
@@ -308,12 +372,13 @@ Add the function below to track when a user click on the Accordion
 Add the function below to track when an error thrown for a specific action performed by the user
 
 **Code Snippet**:
-`gas4('error',`
-`{`
-`'error_message':'<error_message>',`
-`'section':'<section>'`
-`});`
-
+```
+gas4('error',
+{
+'error_message':'<error_message>',
+'section':'<section>'
+});
+```
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
 <img width="340" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b54d8e79-4833-4796-baf7-76e652986ae1">
@@ -327,15 +392,18 @@ Add the function below to track when an error thrown for a specific action perfo
 Add the function below to track when a user selects sort option for a search term on the page
 
 **Code Snippet**:
-`gas4('accordion _click',`
-`{`
-`'selection':'<selection>',`
-`'section':'<section>'`
-`});`
+```
+gas4('filter',
+{
+'selection':'<selection>',
+'search_term':'<search_term>'
+});
+
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
-<img width="340" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/d2850a81-e451-44d8-8a7a-4cf0ecb3a09c">
+<img width="353" alt="image" src="https://github.com/user-attachments/assets/cbcece65-6c6c-46b2-8e10-466779f2a1ea" />
 
 **Reporting Configuration Example**:
 
@@ -346,21 +414,48 @@ Add the function below to track when a user selects sort option for a search ter
 Add the function below to track when a user selects a filter for a search term on the page
 
 **Code Snippet**:
-`gas4('filter',`
-`{`
-`'selection':'<selection>',`
-`'search_term':'<search_term>'`
-`});`
+```
+gas4('sort',
+{
+'selection':'<selection>',
+'search_term':'<search_term>'
+});
+```
 
 >  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
 
-<img width="338" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/06e6182c-2dc8-4e29-b01d-2d263fe820a9">
+<img width="352" alt="image" src="https://github.com/user-attachments/assets/36a4e08f-1e63-4adf-8a70-5a36be88d703" />
 
 **Reporting Configuration Example**:
 
 <img width="229" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8ae52c02-f8e9-49bf-ac15-d17a13b54e78">
 
-# Example:gas4()
+# Custom Event - dap_event
+
+Add the function below to track only when a user performed a specific event which does not belong to the list of predefined events above.
+
+**Code Snippet**:
+```
+gas4('dap_event',
+{
+'link_text':'<link_text>',
+'link_domain':'<link_domain>',
+'link_url':'<link_url>',
+'link_id':'<link_id>',
+'link_classes':'<link_classes>',
+});
+
+```
+
+>  Note: Javascript properties that are in red in the image are code examples and should be replaced by DAP users with their respective values.
+
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/db3bda1f-9c29-4da3-a4f7-ac25e1be8ab1" />
+
+**Reporting Configuration Example**:
+
+<img width="241" alt="image" src="https://github.com/user-attachments/assets/3451b8ad-1d27-475f-8a77-89e766aa7e53" />
+
+# Example: gas4()
 
 <img width="762" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b2b14689-ba88-49f1-941f-37b9370f1826">
 
