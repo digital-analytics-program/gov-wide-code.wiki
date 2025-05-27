@@ -12,7 +12,8 @@ Here is the breakdown of these values:
 * parameter: Required, should be customized.
 > Must be a object with key value pair.  Example: 'form_name' : 'newsletter'
 
-Below are the currently predefined events:
+### Predefined Events
+Below are the currently predefined events. Select the event below to review its implementation instructions.
 * [Virtual Pageview](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#virtual-pageviews)
 * [Download Button Click](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#download-button-click)
 * [Form Start](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#form-start)
@@ -31,8 +32,13 @@ Below are the currently predefined events:
 * [Search Filter](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#search-filter)
 * [Search - Sort](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#search---sort)
 
+### Custom Events
+If you would like to track only when a user performed a specific event which does not belong to the list of predefined events above. Use our `dap_event` event. Review our [Custom Event section](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#custom-event---dap_event) below for its implementation instructions
 
-# Virtual Pageviews
+
+# Predefined Events - Implementation Instructions
+
+### Virtual Pageviews
  
 A “virtual” pageview is when you send a pageview hit to Google Analytics, even though a full page load has not actually occurred. This is common to do in scenarios where new content is presented to the user without a new page being requested and rendered by the browser. Virtual pageview tracking is not controlled with a parameter, but rather with a function called gas4(). Add the function below to track virtual page view
 
@@ -60,7 +66,7 @@ gas4('page_view',`
 
 `<a href="#" onclick="gas4('page_view',{'page_location':'/cart/step1.html','page_title':'Cart - Step 1'});"><img src="nextbutton.png"></a>`
 
-# Download Button Click
+### Download Button Click
 Add the function below to track when a user downloads a file using Download Button.
 
 **Code Snippet:**
@@ -84,7 +90,7 @@ gas4('file_download',
 
 <img width="238" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b2c791cd-d6a6-45cb-9b8e-f80e99279000">
 
-# Form Start
+### Form Start
 
 Add the function below to track the first time a user interacts with a form
 
@@ -107,7 +113,7 @@ gas4('form_start',
 
 <img width="234" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/0a758deb-bef0-4ffe-9872-0550ee43a32f">
 
-# Form Progress
+### Form Progress
 
 Add the function below to track when a user interacts with a form (recommended for multi step form)
 
@@ -130,7 +136,7 @@ gas4('form_progress',
 
 <img width="230" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a11fe478-5bea-4dcc-ae97-87110d2c5710">
 
-# Form Submit
+### Form Submit
 
 Add the function below to track when the user submits a form
 
@@ -154,7 +160,7 @@ gas4('form_submit',
 
 <img width="242" alt="image" src="https://github.com/user-attachments/assets/71aebb6e-9487-40e9-8e99-aa363062b5ce" />
 
-# Content View
+### Content View
 Add the function below to track when a user view an important content
 
 **Code Snippet**:
@@ -176,7 +182,7 @@ gas4('content_view',
 
 <img width="230" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/97c6fd65-b513-4142-91a7-8bf796812e1e">
 
-# Social Share
+### Social Share
 Add the function below to track when a user shares content on social profile
 
 **Code Snippet**:
@@ -202,7 +208,7 @@ gas4('social_share',
 
 <img width="227" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/fd501f8f-8c94-434e-94ad-81db2964c81b">
 
-# Social Click
+### Social Click
 
 Add the function below to track when a user clicks content on social profile
 
@@ -229,7 +235,7 @@ gas4('social_click',
 
 <img width="231" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/308d218a-feb3-46c5-9235-e2470f83f125">
 
-# Image Click 
+### Image Click 
 
 Add the function below to track when a user clicks on a image
 
@@ -254,7 +260,7 @@ gas4('image_click',
 
 <img width="228" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/7b1b415c-e884-4db5-90f1-6577dc5d20e5">
 
-# Call to Action (CTA) Click 
+### Call to Action (CTA) Click 
 
 Add the function below to track when a user clicks on a call to action
 
@@ -280,7 +286,7 @@ gas4('cta_click',
 
 <img width="231" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b2b4cba2-f33c-4ce9-a150-8f5c6ff1c55b">
 
-# Navigation Click
+### Navigation Click
 
 Add the function below to track when a user click on a navigation menu
 
@@ -307,7 +313,7 @@ gas4('navigation_click',
 
 <img width="202" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/a312cc61-22f2-464e-bcd4-0dafccd1440c">
 
-# Was this page helpful Submit
+### Was this page helpful Submit
 
 Add the function below to track when a user submit the form Was this page helpful
 
@@ -328,7 +334,7 @@ gas4('was_this_helpful_submit',
 
 <img width="238" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/ecced821-94eb-4949-a345-ed949662e117">
 
-# FAQ Click
+### FAQ Click
 Add the function below to track when a user expands/collapse a Frequently Asked Question in a page
 
 **Code Snippet**:
@@ -347,7 +353,7 @@ gas4('faq_click',
 
 <img width="235" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/5d5af616-f8f2-44c4-b0c8-15d31d59c985">
 
-# Accordion Click
+### Accordion Click
 
 Add the function below to track when a user click on the Accordion
 
@@ -367,7 +373,7 @@ gas4('accordion _click',
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/b853d682-bb32-4ed6-bdf2-60adc49fec3b)
 
-# Error
+### Error
 
 Add the function below to track when an error thrown for a specific action performed by the user
 
@@ -387,7 +393,7 @@ gas4('error',
 
 ![image](https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/3e6b40a0-9170-49d1-b6f4-14a8486b469b)
 
-# Search Filter
+### Search Filter
 
 Add the function below to track when a user selects sort option for a search term on the page
 
@@ -407,9 +413,9 @@ gas4('filter',
 
 **Reporting Configuration Example**:
 
-<img width="233" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/64118644-1c6a-4b46-9e80-6ee28edadb0f">
+<img width="229" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8ae52c02-f8e9-49bf-ac15-d17a13b54e78">
 
-# Search - Sort
+### Search - Sort
 
 Add the function below to track when a user selects a filter for a search term on the page
 
@@ -430,7 +436,9 @@ gas4('sort',
 
 <img width="229" alt="image" src="https://github.com/digital-analytics-program/gov-wide-code/assets/161525037/8ae52c02-f8e9-49bf-ac15-d17a13b54e78">
 
-# Custom Event - dap_event
+# Custom Event - Implementation Instructions
+
+### Custom Event - dap_event
 
 Add the function below to track only when a user performed a specific event which does not belong to the list of predefined events above.
 
