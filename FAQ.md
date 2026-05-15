@@ -16,32 +16,31 @@ You cannot use DAP's tag manager to update which events you send to DAP, because
 
 ## How do we send custom events to DAP?
 
-Custom event tracking is done through the `gas4()` JavaScript function, which the DAP code exposes after it loads. All calls follow this structure:
+Generally speaking, you can't.
+
+DAP is not designed to support the free addition of custom events by our agency customers. DAP has its own schema of events, which are designed to be broadly applicable across the federal government. The DAP
+team adds custom dimensions and metrics to the DAP properties to support the tracking of these events and builds custom reports to display these events. The schema of DAP events consists of:
+- GA4 automatically collected events
+- Some GA4 enhanced measurement events, which are collected automatically (page views, outbound clicks, site search, video_start, video_progress, and video_complete, file_download)
+- Some GA4 recommended events, which are collected automatically (share)
+- CLS, INP and LCP events for [[Core Web Vitals|GA4 ‐ Core Web Vitals]] tracking
+- The [list of events](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Custom-Event-Tracking#predefined-events) defined by the `gas4()` function
+
+The `gas4()` function does offer the catch-all `dap_event` event, which allows you to send a generic event to DAP with arbitrary parameters. However, unlike a true custom event, you cannot control the name of the event and you will not be able to define new custom dimensions and metrics to capture additional parameters.
 
 ```js
-gas4('event_name', { key: 'value' });
-```
-
-DAP provides a library of **predefined events** for common interactions — including form steps, file downloads, video progress, navigation clicks, and more. For example, to track a form submission:
-
-```js
-gas4('form_submit', {
-  'form_name': 'Contact Us',
-  'form_id':   'contact-form',
-  'form_destination': '/thank-you'
-});
-```
-
-If none of the predefined events fit your use case, use the catch-all `dap_event` event:
-
-```js
+// 'Event name' dimension will be 'dap_event'
+// 'link_text' parameter will populate the 'Link Text' dimension because DAP has defined it as a custom dimension
+// 'link_color' parameter will not be available through the Google Analytics UI because DAP has not defined it as a custom dimension
 gas4('dap_event', {
   'link_text': 'Download Report',
-  'link_url':  '/reports/annual-2024.pdf'
+  'link_color':  'green'
 });
 ```
 
-For the full list of predefined events and their parameters, see [[DAP Custom Event Tracking|DAP-Custom-Event-Tracking]].
+If you want to track an event that is not currently in the DAP schema, your best option is to track it in a separate Google Analytics property that you manage yourself. The DAP script can live side-by-side with other gtag or GTM scripts on your site.
+
+If the new event you want to track could be considered 'broadly applicable across the federal government', you are welcome to suggest it to the DAP team, via our [issue tracker](https://github.com/digital-analytics-program/dap-team/issues) or by sending email to [dap@gsa.gov](mailto:dap@gsa.gov).
 
 ## Does DAP provide a Subresource Integrity hash?
 
