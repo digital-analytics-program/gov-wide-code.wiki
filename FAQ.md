@@ -7,11 +7,11 @@
 
 ## What is the relationship between Google Tag Manager and DAP?
 
-If you have a tag manager on your site, you can use it to deploy the DAP code to your site. (For instructions on how to do so, see the [[DAP Quick Technical Guide|DAP-Quick-Technical-Guide#google-tag-manager]].) That is the extent of the relationship.
+If you have Google Tag Manager (GTM) on your site, you can use it to deploy the DAP code to your site. (For instructions on how to do so, see the [[DAP Quick Technical Guide|DAP-Quick-Technical-Guide#google-tag-manager]].) That is the extent of the relationship.
 
-You don't need a tag manager to install DAP. The easiest way to install DAP is to insert a one-line script tag in your site code. The only reason to install DAP with a tag manager is if your site uses additional Google Marketing Platform products, including your own, separate Google Analytics accounts, and you already have a tag manager installed to manage those.
+You don't need a tag manager to install DAP. The easiest way to install DAP is to insert a one-line script tag in your site code. The only reason to install DAP with a tag manager is if your site has its own separate Google Analytics account or uses additional Google Marketing Platform products, and you already have a tag manager installed to manage those.
 
-You cannot use your own tag manager, if you have one, to update which events you send to DAP. Or rather, you kind of can, but it won't work the way you want it to and you shouldn't do so. For an explanation, go here.
+You cannot use your own tag manager, if you have one, to update which events you send to DAP.
 
 You cannot use DAP's tag manager to update which events you send to DAP, because DAP does not use a tag manager. DAP's functionality is exactly that which is defined by the [DAP script](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics.js). The functionality only changes when we release a new version of the DAP script.
 
@@ -47,7 +47,7 @@ If the new event you want to track could be considered 'broadly applicable acros
 
 People ask us this when they want to add DAP to a site that is built with a CMS or a low-code website builder. They might be trying to fill out a form in their site-building tool and the form has a field asking for a Measurement ID. The [instructions](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Quick-Technical-Guide#dap-centrally-hosted-url-implementation-instructions) provided by the DAP team for installing DAP require adding a script tag to your site's code. It may not be clear how to do that if you are using a site-building tool.
 
-We're not going to print the DAP Measurement ID here but it's not hard to find. Measurement IDs, by their nature, are not secret. And, if you do copy our ID into your site-building tool form, you will probably start seeing traffic from your site in DAP and assume everything is working correctly.
+We're not going to print the DAP Measurement ID here but it's not hard to find. Measurement IDs, by their nature, are not secret. And, if you do copy our Measurement ID into your site-building tool form, you will probably start seeing traffic from your site in DAP and assume everything is working correctly.
 
 But please don't do that. Instead, load the DAP code and let it mediate data sent to the DAP analytics property. You may need to talk to a technical person who oversees your CMS or site-building tool to get this done. If you talk to them, you may find (as we have before) that they have already added DAP
 to the template for your site, in which case it is automatically installed on every page. If not, they will know how to do so.
