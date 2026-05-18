@@ -2,6 +2,7 @@
 
 - [What is the relationship between Google Tag Manager and DAP?](#what-is-the-relationship-between-google-tag-manager-and-dap)
 - [How do we send custom events to DAP?](#how-do-we-send-custom-events-to-dap)
+- [What is DAP's Google Measurement ID?](#what-is-daps-google-measurement-id)
 - [Does DAP provide a Subresource Integrity hash?](#does-dap-provide-a-subresource-integrity-hash)
 
 ## What is the relationship between Google Tag Manager and DAP?
@@ -41,6 +42,21 @@ gas4('dap_event', {
 If you want to track an event that is not currently in the DAP schema, your best option is to track it in a separate Google Analytics property that you manage yourself. The DAP script can live side-by-side with other gtag or GTM scripts on your site.
 
 If the new event you want to track could be considered 'broadly applicable across the federal government', you are welcome to suggest it to the DAP team, via our [issue tracker](https://github.com/digital-analytics-program/dap-team/issues) or by sending email to [dap@gsa.gov](mailto:dap@gsa.gov).
+
+## What is DAP's Google Measurement ID?
+
+People ask us this when they want to add DAP to a site that is built with a CMS or a low-code website builder. They might be trying to fill out a form in their site-building tool and the form has a field asking for a Measurement ID. The [instructions](https://github.com/digital-analytics-program/gov-wide-code/wiki/DAP-Quick-Technical-Guide#dap-centrally-hosted-url-implementation-instructions) provided by the DAP team for installing DAP require adding a script tag to your site's code. It may not be clear how to do that if you are using a site-building tool.
+
+We're not going to print the DAP Measurement ID here but it's not hard to find. Measurement IDs, by their nature, are not secret. And, if you do copy our ID into your site-building tool form, you will probably start seeing traffic from your site in DAP and assume everything is working correctly.
+
+But please don't do that. Instead, load the DAP code and let it mediate data sent to the DAP analytics property. You may need to talk to a technical person who oversees your CMS or site-building tool to get this done. If you talk to them, you may find (as we have before) that they have already added DAP
+to the template for your site, in which case it is automatically installed on every page. If not, they will know how to do so.
+
+Reasons you should be using the DAP script:
+1. The DAP script redacts PII from the data sent to DAP. If you send data directly to the DAP property without using the DAP script, you risk sending personally identifiable information (PII), which is a violation of our [data collection policy](https://www.digitalgov.gov/services/digital-analytics-program/data-collection-policy/) and a risk to our status as a FISMA Low system. Also, any data sent to DAP may automatically be published to our public site at [analytics.usa.gov](https://analytics.usa.gov/). You don't want to be responsible for PII appearing on a public government website.
+2. The DAP script adds a number of custom parameters to events, which are used in DAP's custom reports and for mapping events to the correct sub-property. If you send data directly to the DAP property without using the DAP script, your data will lack these parameters and may not show up in reports or even in the correct sub-property.
+3. The DAP script adds automated tracking for different types of events. If you send data directly to the DAP property without using the DAP script, you will miss out on this automated tracking.
+4. The DAP script defines an extended set of events that can be triggered manually through the `gas4()` function. All of these events have corresponding custom dimensions defined in the DAP property and reporting for these events within the Google Analytics UI is guaranteed to work. If you send arbitrary events with arbitrary parameters directly to the DAP property, there is no such guarantee.
 
 ## Does DAP provide a Subresource Integrity hash?
 
