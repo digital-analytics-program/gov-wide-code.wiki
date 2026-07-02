@@ -34,9 +34,11 @@ including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov,etc.) and on-
 
 ## Local Host Implementation Instructions:
 1) Download these **three** files from the DigitalGov.gov DAP implementation page and save them locally:
-*  [Federated.js.map](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Federated.js.map)
-*  [Universal-Federated-Analytics-min.js](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics-Min.js)
 *  [Universal-Federated-Analytics.js](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics.js)
+*  [Universal-Federated-Analytics-min.js](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics-Min.js)
+*  [Universal-Federated-Analytics-Min.js.map](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics-Min.js.map)
+
+
 
 2) Copy the files to the same location as your agency site's other JavaScript files (typically a folder called /scripts or /javascript, etc.). The three files should be on the same server as the site's other files, and all share the same location.
 
