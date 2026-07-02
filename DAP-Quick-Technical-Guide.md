@@ -35,7 +35,7 @@ including sub-domains (e.g.: ed.gov and www.ed.gov and www2.ed.gov,etc.) and on-
 ## Local Host Implementation Instructions:
 1) Download these **three** files from the DigitalGov.gov DAP implementation page and save them locally:
 *  [Universal-Federated-Analytics.js](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics.js)
-*  [Universal-Federated-Analytics-min.js](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics-Min.js)
+*  [Universal-Federated-Analytics-Min.js](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics-Min.js)
 *  [Universal-Federated-Analytics-Min.js.map](https://github.com/digital-analytics-program/gov-wide-code/blob/master/Universal-Federated-Analytics-Min.js.map)
 
 
